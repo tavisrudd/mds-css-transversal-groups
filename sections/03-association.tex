@@ -1,0 +1,138 @@
+\section{Association and fixed-party CSS equivalence}
+\label{sec:association}
+
+A marked configuration of \(2m\) points in \(\PP^{m-1}\) is represented by
+an \(m\)-by-\(2m\) matrix of full rank, modulo row operations and independent
+nonzero column scalings; the labels are fixed.  Its \emph{associate} (Gale
+dual) is represented by a matrix whose row space is the orthogonal complement.
+We restrict throughout this section to the MDS locus, where every maximal
+minor is nonzero.  Choose an ordered generator matrix \(G\) for the code
+\(C\), write \(\Delta_S(G)\) for its minor on the increasing \(m\)-subset
+\(S\), and let \(\epsilon(S)\) be the sign of the concatenation
+\((S,S^c)\).  The \emph{association tensor} is the projective vector
+\[
+ \alpha(C)=\bigl[\epsilon(S)\Delta_S(G)\Delta_{S^c}(G)\bigr]_{|S|=m}.
+\]
+Every coordinate is multiplied by the same nonzero scalar under row operations
+and column rescalings.  The tensor is unchanged projectively by association.
+Frobenius acts coordinatewise on it.
+
+The same coordinates arise in the Hodge-theoretic determinant of
+\emph{The Integral Hodge Conjecture in Codimension at Most Four for Products
+of Elliptic Curves} \cite{RuddEllipticHodge2026}.  Put \(v_i\) equal to
+column \(i\) of \(G\), write \(w_i=(x_i,y_i)\), and order the tensor
+coordinates by the two \(w\)-components.  Laplace expansion gives
+\[
+ \begin{aligned}
+ &\det(v_1\otimes w_1,\ldots,v_{2m}\otimes w_{2m})\\
+ &\quad=\sum_{|S|=m}\epsilon(S)\Delta_S(G)\Delta_{S^c}(G)
+   \prod_{i\in S}x_i\prod_{j\notin S}y_j.
+ \end{aligned}
+\]
+Thus the projective coefficient vector of that determinant is precisely
+\(\alpha(C)\); the formula is algebraic and holds over every field.  This
+connection motivates the tensor independently of its quantum interpretation.
+
+\begin{theorem}[Association classifies marked CSS states]
+\label{thm:association-css}
+Let \(m\geq2\), \(q=p^e\), and let \(C,D\leq\F_q^{2m}\) be linear
+\([2m,m,m+1]_q\) MDS codes.  The following are equivalent:
+\begin{enumerate}
+\item \(\lvert\Psi_C\rangle\) and \(\lvert\Psi_D\rangle\) are equivalent
+  by a product of unitaries with all parties fixed, up to a scalar phase;
+\item \(\alpha(D)=\tau(\alpha(C))\) for some
+  \(\tau\in\operatorname{Gal}(\F_q/\F_p)\);
+\item \(D\) is diagonally equivalent to \(\tau C\) or to
+  \((\tau C)^\perp\) for some such \(\tau\).
+\end{enumerate}
+Thus for prime \(q\), equality of the projective tensors is the exact
+fixed-party LU test.  For prime powers, their Frobenius orbits are the exact
+test.  The statement concerns equal-phase linear CSS states; it neither
+allows party permutations nor classifies arbitrary phase-decorated supports.
+\end{theorem}
+
+We use Loewy's no-cut principal-minor theorem
+\cite[Theorem~1]{Loewy1986}: over any field, if an irreducible
+\(n\)-by-\(n\) matrix with \(n\geq4\) has, for every partition with both
+parts of size at least two, a crossing block of rank at least two, then
+any matrix with the same principal minors is diagonally similar to it or
+to its transpose.  The original article's abstract states this arbitrary-field
+form.  Chatterjee, Ghosh, Gurjar and Raj also state the no-cut consequence
+and prove their general irreducible cut-transpose theorem over any field
+\cite[Section~1 and Theorem~1.1]{ChatterjeeGhoshGurjarRaj2024}.
+
+\begin{proof}
+Fix the first \(m\) coordinates as \(B\), and write \(G=[I\mid A]\).
+All square minors of \(A\) are nonzero.  The same holds for \(A^{-1}\) by
+Jacobi's complementary-minor identity.  Put
+\[
+ M(A)=\begin{pmatrix}0&A\\ A^{-1}&0\end{pmatrix}.
+\]
+For \(I,J\subseteq B\), with the second block indexed by another copy of
+\(B\), set \(S=(B\setminus I)\cup(m+J)\).  If \(|I|=|J|\), expansion of
+the two Pluecker coordinates and Jacobi's identity give
+\begin{equation}\label{eq:association-principal-minor}
+ \frac{\epsilon(S)\Delta_S(G)\Delta_{S^c}(G)}
+ {\epsilon(B)\Delta_B(G)\Delta_{B^c}(G)}
+ =\det M(A)_{I\cup(m+J),I\cup(m+J)}.
+\end{equation}
+The unbalanced principal minors vanish.  Hence equality of the projective
+tensors is exactly equality of all principal minors of the two block matrices.
+
+For a cut with \(a\) indices in the first block and \(b\) in the second,
+the crossing block of \(M(A)\) has rank
+\(\min(a,m-b)+\min(b,m-a)=\min(a+b,2m-a-b)\).  Thus it has rank at
+least two whenever both sides of the cut have size at least two.  The
+matrix is irreducible because both off-diagonal blocks have no zero entry.
+Loewy's theorem therefore gives diagonal similarity of the two matrices,
+possibly after transposition.  In the first case the upper-right block says
+that the two systematic matrices differ by row and column scaling.  In the
+transpose case its upper-right block is \((A^{-1})^T\), which is row and
+column equivalent to the systematic matrix \(-A^{-T}\) of \(C^\perp\).
+This proves the equivalence of items 2 and 3, including Frobenius twisting.
+
+For item 1 implies item 3, imported rigidity
+(Theorem~\ref{thm:lu-lc-rigidity}) makes every local factor Clifford.  Its
+four additive blocks carry \(C\) or \(C^\perp\) into \(D\) or
+\(D^\perp\).  At least one block tuple is nonzero; by the additive
+conductor decomposition in Proposition~\ref{prop:additive-conductor}, a
+nonzero Frobenius sector gives a nonzero ordinary MDS conductor.  The latter
+has full support and gives diagonal equivalence
+(Proposition~\ref{prop:diagonal-multiplier-line}).  Taking duals where
+necessary yields item 3.
+
+Conversely, coordinate multiplication and common Frobenius are local
+permutation Cliffords, while the tensor product of finite-field Fourier
+transforms maps the equal-phase state of a code to that of its dual.  A
+coordinate scaling of the dual completes the other case.  These maps give
+exact state rays; equivalently, any residual stabilizer character is removed
+by the local Pauli correction of Lemma~\ref{lem:pauli-phase-correction}.
+\end{proof}
+
+\begin{remark}[Six-party calculation]\label{rem:association-example}
+Over \(\F_7\), take \(C=\operatorname{row}[I_3\mid A]\), where
+\[
+ A=\begin{pmatrix}2&5&4\\3&2&5\\6&3&2\end{pmatrix},
+ \qquad A_{ij}=(x_i-y_j)^{-1},\quad
+ (x_i)=(0,1,2),\ (y_j)=(3,4,5).
+\]
+The Cauchy determinant formula makes every square minor nonzero.  Here
+\(\det A=2\), \((A^{-1})_{11}=5\), and the normalized tensor coordinate
+for \(S=\{2,3,4\}\) is \(-A_{11}(A^{-1})_{11}=4\).  Swapping \(C\)
+for its dual leaves the entire tensor unchanged and is implemented by six
+local Fourier transforms.  The tensor retains all twenty increasing triples,
+including both orientations of each complementary pair.  The theorem says that this tensor distinguishes
+this state from every other marked equal-phase linear MDS--CSS state over
+\(\F_7\) except its diagonally equivalent code and dual.
+\end{remark}
+
+Association has classical six-point and eight-point precedents:
+Dolgachev and Ortland describe the six-point association involution
+\cite[III, Section~1, Example~4]{DolgachevOrtland1988}, and Howard,
+Millson, Snowden and Vakil identify the degree-one Gale-invariant algebra for
+eight points in their characteristic-zero setting \cite{HowardMillsonSnowdenVakil2012}.
+Galgano and Holweck use symmetric principal minors for graph-state orbits
+\cite{GalganoHolweck2024}.  Ball and Dixon extract a common field
+automorphism in classical code equivalence under alphabet permutations
+\cite{BallDixon2021}; local Clifford blocks can mix code and dual, so the
+additive-conductor argument above supplies the needed quantum bridge.

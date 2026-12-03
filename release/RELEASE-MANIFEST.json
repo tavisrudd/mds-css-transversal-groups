@@ -29,19 +29,19 @@
         "sha256": "49f98d78f6f6f0cdfb8c76f388398efa07f00419f29bdd6940d904ff2cb85a85"
       },
       {
-        "bytes": 5261,
+        "bytes": 5600,
         "path": "main.tex",
-        "sha256": "99401da8f8bc8c9f6d9796c82359b65292cd1f35631f6ea0328849b489b7200c"
+        "sha256": "b03005e7ccb6036ce8bc6af96fdbe089cf4303cb60f013ccbfe09da12521be39"
       },
       {
-        "bytes": 294928,
+        "bytes": 313047,
         "path": "mds-css-transversal-groups.pdf",
-        "sha256": "64c53cb29b5c1db313435572a0cb741ffa19d6d078ae55438d490214bade69f3"
+        "sha256": "b2c85b4eeb222ee72716c737440c4236af7b7a352542fd21d202094ad926a386"
       },
       {
-        "bytes": 23769,
+        "bytes": 25491,
         "path": "refs.bib",
-        "sha256": "d18be34f7c77102e4feba6661255f09fac76096d55c30da407a027ec36791b75"
+        "sha256": "a4ff78416c99724df7f183db77e14a0efe81b8862c3de2010a1f6fdb2aa9b870"
       },
       {
         "bytes": 7646,
@@ -49,9 +49,9 @@
         "sha256": "de5c0d284eb673d72d003b894eee13306d294415c9e236203bef7cb9fc8eb76a"
       },
       {
-        "bytes": 13347,
+        "bytes": 14332,
         "path": "sections/01-introduction.tex",
-        "sha256": "e4cb4d4c8eb6420f52c70dd0fe96763269df2cd69b5526cd02024172ba80594f"
+        "sha256": "6bc451d6f8d620aad440b4d0a75df602948f8631a94915d0fd0e7bfe22d28f02"
       },
       {
         "bytes": 7535,
@@ -59,14 +59,19 @@
         "sha256": "134e64980c72dc9101cc00798d3d8148d1475dcffe4881de51405e3f2af679f9"
       },
       {
+        "bytes": 7446,
+        "path": "sections/03-association.tex",
+        "sha256": "f598e0b2bed6c7d3d94106ce6341407d1881b9c368a29f858ccbb383cf1e329e"
+      },
+      {
         "bytes": 30574,
         "path": "sections/03-diagonal-isoduality.tex",
         "sha256": "fb044d93b9996fed1ebb2e2fbbd6b31975e201395feea7788f01af74b74bfd3b"
       },
       {
-        "bytes": 5702,
+        "bytes": 6412,
         "path": "sections/04-pencil-classification.tex",
-        "sha256": "d5bdada214c6fd52ca1f9bbbc6901ece4803d43dc148376a8125b9f010b0699f"
+        "sha256": "d98b2d075750a71a627e747b907f042fe3b5c87cb7d59ae2229c92d97bbe8533"
       },
       {
         "bytes": 5371,
@@ -79,9 +84,9 @@
         "sha256": "6f1b295cf81e9623c989f2cebdb3eb8a777ee0f2ea4c710748dfa5165a6dd678"
       },
       {
-        "bytes": 2348,
+        "bytes": 2224,
         "path": "sections/07-conclusion.tex",
-        "sha256": "faaef0fe8d9302d341088680bf2d708f539aa8665128d46cd1c218061aa13bde"
+        "sha256": "a8cc274d6d628d32287175561e6f36e2e6796bfbde008d42008b0127d4d4e6a0"
       },
       {
         "bytes": 8014,
@@ -89,14 +94,14 @@
         "sha256": "937218c855ae5dd511e7f1f398b80b25494e12a4faa334b6149e0f5521c993b1"
       },
       {
-        "bytes": 3866,
+        "bytes": 4639,
         "path": "sections/08-verification-boundary.tex",
-        "sha256": "8e6a4e739595d2dfe3159669d67a7b51aa562bafcda84682e75c67f1ba986c28"
+        "sha256": "120603949d5c060454d8fb6ced25c45db4f1fc39cf8fc363e66e93e81a892507"
       },
       {
-        "bytes": 5176,
+        "bytes": 5694,
         "path": "sections/09-party-extensions.tex",
-        "sha256": "396150d410f94e5e92c329c4fbc12468e8e6b00ded2566db333988f4f57be796"
+        "sha256": "1acdd5aa29732987fe6f0679f36101afd3258a723c66e120a4611c3305ea9f72"
       },
       {
         "bytes": 12845,
@@ -114,12 +119,12 @@
         "sha256": "94e73d404623d5f590b760673cd29c7898d8449db0d1b6111f6e99c7d657ffc1"
       },
       {
-        "bytes": 13732,
+        "bytes": 13762,
         "path": "sections/13-pencil-calculations.tex",
-        "sha256": "bfca52c1fa2a1d61279934f7c56aa7e9fbf14ddd40192b024ceb638daa22d679"
+        "sha256": "bcf603247b8d41aeb43442879cd75760917c77dcdfac0b30c7773e695b4a4120"
       }
     ],
-    "tree_sha256": "b8f6c29b3e540608ce090cfa4c61d91bd30f18be1c967d5cc3343768c391d38f"
+    "tree_sha256": "c63bfa0bb0715afa22a6513c8cb80dced0d772e628e4a2446e65733fbd3eea29"
   },
   "formal_companion": {
     "artifacts": [
@@ -354,6 +359,11 @@
         "sha256": "9fa729c33431bea7f6bb2529f9aa90a72062422115dbe300eeaa7c6ade797061"
       },
       {
+        "bytes": 6032,
+        "path": "lean/RelativeConicArcs/AMELU/SystematicFrobeniusOrbit.lean",
+        "sha256": "ed4617d9d6295d0df4083cc83899099689d6559ff38978254a08a3ed2c49c1a3"
+      },
+      {
         "bytes": 15570,
         "path": "lean/RelativeConicArcs/AMELU/TransportDivisor.lean",
         "sha256": "70cd0db6d3026d0d0ae0ed39d78da8f9cc89aaa8f3d829b4583f07414fece42b"
@@ -429,14 +439,14 @@
         "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
       },
       {
-        "bytes": 7147,
+        "bytes": 7192,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-        "sha256": "25786705dc052cd6d4d703416533f7933fc86faeeffcc6412d569120fc99d92f"
+        "sha256": "4546326b5f886959051429b86c355f740bbcee953261e949ce7ccce23609ca85"
       },
       {
-        "bytes": 7894,
+        "bytes": 7876,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometryAxioms.lean",
-        "sha256": "225e5cb1c676a2bca919ef35ca6791562f34123581e8d95bc4a59be370769c67"
+        "sha256": "58f1013dc4d93a4bee15cf0da6676d53933e19ca4eb92b4c7bbe4264ae26673c"
       },
       {
         "bytes": 24547,
@@ -484,6 +494,6 @@
         "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
       }
     ],
-    "tree_sha256": "7b0d6cfc797c22482dd9c434f4915a530f5b34d2dd85c9e9e55fa0e658c49549"
+    "tree_sha256": "1d453a355b4612794cd7c2f3971c30644ecb3a11eff3423a40dc69b8a2eff637"
   }
 }

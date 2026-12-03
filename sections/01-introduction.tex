@@ -98,7 +98,8 @@ the \emph{cross-ratio field} \(K_C\), the smallest field over which \(C\) is
 diagonally equivalent to a code.  Theorem~\ref{thm:additive-label-groups}
 identifies the fixed-coordinate label group as \(\mathrm{GL}_d(K_C)\),
 \(\mathrm{Sp}_{2d}(K_C)\), or \(\mathrm{GU}_{2d}(K_0)\), where
-\(d=[\F_q:K_C]\).  The three cases occur when \(C^\perp\) is diagonally
+\(d=[\F_q:K_C]\), and \(\mathrm{GU}\) denotes the full isometry group of
+the Hermitian form, not its similitude group.  The three cases occur when \(C^\perp\) is diagonally
 equivalent to no Galois conjugate of \(C\), to \(C\) itself, or to a
 conjugate by an automorphism acting on \(K_C\) as an involution with fixed
 field \(K_0\).  With the imported rigidity theorem,
@@ -213,8 +214,20 @@ transition maps transform by the corresponding local trace-symplectic changes
 of basis.
 \end{theorem}
 
-This is the consequence of Section~4 of the cited paper used here.  We do not
-use its quantitative results.
+This is the consequence of Section~4 of the cited paper used here.  We do not use its quantitative results in the proofs here.  A revised
+version of the companion paper also bounds worst-case encoded error from
+average leakage alone, provided the leakage lies below an explicit radius
+\cite[Corollary~6.11]{RuddAMERounding2026}.
+
+\paragraph{Fixed-party state equivalence.}
+For every prime power, Theorem~\ref{thm:association-css} classifies
+fixed-party product-unitary equivalence of the equal-phase linear MDS--CSS
+states.  Signed complementary Pluecker products form a projective tensor;
+its Frobenius orbit identifies exactly the marked code and its associate.
+The reconstruction uses Loewy's principal-minor theorem, while the
+prime-power quantum converse uses additive conductors and stabilizer-AME
+rigidity.  This is a state equivalence result, distinct from the logical
+automorphism group above.
 
 \paragraph{Six-point applications.}
 At length six, the coding-theoretic statement is that
@@ -225,8 +238,8 @@ self-associated.  Its quantum-information consequence is the enlargement of
 the fixed-coordinate logical symplectic image from \(T\) to
 \(\mathrm{SL}_2(q)\).  For an explicit non-GRS pencil, a degree-eight
 invariant \(z\) classifies projective and monomial-code equivalence over odd
-fields.  Over odd prime fields it also classifies local-Clifford and
-local-unitary equivalence.  A worked six-point example, deferred to an
+fields.  Over odd prime powers its Frobenius orbit classifies local-Clifford
+and local-unitary equivalence.  A worked six-point example, deferred to an
 appendix, illustrates the distinction between syndrome geometry and the
 fixed-coordinate transversal group.
 
@@ -241,6 +254,7 @@ replays, but no finite enumeration enters the all-length theorem.
 
 Section~\ref{sec:dictionary} fixes the stabilizer and MDS--CSS conventions.
 Section~\ref{sec:exact-logical} proves the conductor lemma and exact group;
+Section~\ref{sec:association} proves the fixed-party state equivalence test;
 Section~\ref{sec:logical} gives the six-point conic criterion; and
 Section~\ref{sec:pencil} classifies the one-parameter family.
 Section~\ref{sec:invariants} explains the limitation of fixed-copy scalar

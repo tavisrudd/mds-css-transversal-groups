@@ -17,11 +17,18 @@ tensor-product logical implementation is Clifford factor by factor.  The
 linear `SL_2(q)` action has coherent Weil lifts, while its affine extension
 retains the Heisenberg obstruction to scalar splitting.
 
+For fixed parties over any prime power, the Frobenius orbit of the signed
+complementary Pluecker-product tensor classifies equal-phase linear MDS--CSS
+states under local unitaries. The reconstruction imports Loewy’s no-cut
+principal-minor theorem; the quantum converse uses additive conductors and
+the companion rigidity theorem. Lean checks cross-ratio and principal-minor covariance fragments; the
+principal-minor converse and quantum equivalence remain outside that formal coverage.
+
 For six coordinates, nonzero code-to-dual conductor is exactly
 self-association of the six-arc and hence the conic boundary.  On an explicit non-GRS pencil, one
 degree-eight quotient classifies projective and monomial-code equivalence over
-odd fields and local-Clifford and local-unitary equivalence over odd prime
-fields.  A separate worked example distinguishes error-syndrome geometry from
+odd fields and local-Clifford and local-unitary equivalence over odd prime powers up to
+Frobenius.  A separate worked example distinguishes error-syndrome geometry from
 the parity-check conic criterion.  Orbit and double-coset lemmas replace the
 largest finite searches in the pencil and transport arguments; exact
 certificates independently replay the remaining six-point calculations.  The all-length

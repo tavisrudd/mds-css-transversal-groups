@@ -104,8 +104,15 @@ Schreier rewriting with transversal
 \(1\) to \(\langle\widehat u,\widehat v\rangle\).  Hence the generated lift
 group has at most \(6\cdot20=120\) elements.  Its coordinate projection is
 the \(120\)-element group just found, so projection is an isomorphism.  This
-gives the required label-space complement, and the phase-correction lemma
-lifts it to projective Clifford symmetries.  Finally, diagonal local blocks
+gives the required label-space complement.  To lift it coherently, use
+symmetric Weyl operators and the genuine odd-field Weil representation from
+Appendix~\ref{sec:lift-refinements}.  Applying the same local Weil
+representation at every site, together with the coordinate permutation,
+is a homomorphism on the full semidirect product of local symplectic groups
+and permutations.  Exact Egorov covariance preserves the symmetric Weyl
+lift of every label; for CSS labels that lift equals the stabilizer operator
+because \(c\mathbin\cdot h=0\).  Thus this homomorphism preserves the state
+ray and restricts to the constructed complement.  Finally, diagonal local blocks
 centralize \(T\), whereas antidiagonal blocks invert it; for the displayed
 generators this distinction is exactly coordinate-permutation parity.
 \end{proof}

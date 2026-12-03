@@ -40,18 +40,19 @@ The corresponding permutations are the identity, \((5\,6)\),
 \((3\,5)(4\,6)\), and \((3\,5\,4\,6)\).  All denominators and
 determinants are nonzero on \(\mathcal U\).
 
-Conversely, the ten signed products of complementary \(3\)-by-\(3\) brackets
-of \(H_t\) form the multiset
+Conversely, choose an orientation for each complementary pair of triples.
+The ten signed products of brackets of \(H_t\) have values
+\(A\) or \(B\) up to sign, with multiplicities six and four.  Reversing
+one pair changes its sign, so the invariant of the unordered pairs is the
+squared multiset
 \begin{equation}\label{eq:complementary-bracket-multiset}
-\{+A,+A,+A,-A,-A,-A,+B,+B,-B,-B\}.
+ \{A^2,A^2,A^2,A^2,A^2,A^2,B^2,B^2,B^2,B^2\}.
 \end{equation}
-Projectivity and independent column rescaling multiply all ten products by
-one common scalar; a coordinate permutation changes at most their common
-sign.  On \(\mathcal U\), \(A,B\ne0\).  If \(A^2\ne B^2\), the
-multiplicities three and two distinguish the two opposite pairs and recover
-\((B/A)^2=z\).  If \(A^2=B^2\), the multiset collapses to two opposite
-values of multiplicity five, which is equivalent to \(z=1\).  Thus the
-multiset recovers \(z\) in every case.
+Projectivity and independent column rescaling multiply all entries by one
+common nonzero scalar, while coordinate permutations reorder the pairs.
+On \(\mathcal U\), both values are nonzero.  If they differ, their
+multiplicities six and four recover \(z=B^2/A^2\); if they coincide, all
+ten entries coincide and \(z=1\).
 \end{proof}
 
 The map \(t\mapsto z\) has degree eight: the four transformations in
@@ -105,13 +106,12 @@ canonically even when specialization makes families collide.  The holonomy
 data therefore recover \(-1/z\).
 \end{proof}
 
-\subsection{Extension-field caveat}
+\subsection{Frobenius sectors over extension fields}
 
-The projective quotient remains valid over odd extension fields, but the
-prime-field local-Clifford and local-unitary statement does not: Frobenius
-maps are additional local Clifford operations.  The next proposition records
-the scalar conditions for two Frobenius sectors without asserting a complete
-extension-field classification.
+Over odd extension fields, Corollary~\ref{cor:pencil-frobenius-orbits}
+identifies local-unitary state orbits with Galois orbits of the projective
+parameter \(z\).  The next proposition records scalar conditions for two
+Frobenius sectors of individual intertwiners.
 
 \begin{proposition}[Frobenius-sector divisors]
 \label{prop:frobenius-sector-divisors}
@@ -293,6 +293,6 @@ with \(c\in\F_{49}^\times\) and \(\rho\in\{1,\mathrm{Frob}\}\); then
 At the Hermitian points \(D_{\mathrm{Frob}}(t)=0\), four in
 \(\mathcal U(\F_9)\) and twelve in \(\mathcal U(\F_{49})\), the label group
 is \(\mathrm{GU}_2(\sqrt q)\), and all but \(2(q-1)\) of its elements mix
-Galois sectors.  The proposition does not construct a local Clifford from a
-Galois match of \(z\).  Neither a complete extension-field local-Clifford
-nor local-unitary classification is claimed.
+Galois sectors.  The sector statement classifies individual semilinear intertwiners;
+Corollary~\ref{cor:pencil-frobenius-orbits} classifies state orbits without
+assuming that the implementing local Cliffords are semilinear.
