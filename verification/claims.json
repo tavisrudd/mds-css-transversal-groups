@@ -35,10 +35,13 @@
         "RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut",
         "RelativeConicArcs.AMELU.systematicRowCode_equivalent_of_diagonalSimilarity",
         "RelativeConicArcs.AMELU.systematicDualCode_equivalent_of_transposeDiagonalSimilarity",
-        "RelativeConicArcs.AMELU.systematicRowCode_equivalent_or_dual_of_proportional"
+        "RelativeConicArcs.AMELU.systematicRowCode_equivalent_or_dual_of_proportional",
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedEquivalent_or_dual",
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedEquivalent",
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent"
       ],
       "evidence": [],
-      "boundary": "The composed ground-field implication from proportional tensors to marked diagonal equivalence up to orthogonal duality takes Loewy’s universal principal-minor reconstruction theorem as an explicit hypothesis. The two branches from diagonal similarity are proved directly. The passage to common Frobenius orbits and the quantum equivalence uses the manuscript arguments."
+      "boundary": "Lean checks the ground-field biconditional between proportional signed products and marked code equivalence up to Euclidean duality. Only its tensor-to-code direction assumes the universal no-cut principal-minor reconstruction theorem. The common Frobenius twist and the quantum equivalence use the manuscript arguments."
     },
     {
       "label": "eq:association-principal-minor",
@@ -73,6 +76,17 @@
       ],
       "evidence": [],
       "boundary": "The coordinate labelling is any shared bijection. The identity holds in every characteristic and requires only invertibility of A."
+    },
+    {
+      "label": "eq:association-scaling",
+      "statement": "Under row and column diagonal scaling the common factor on the signed systematic association products is det(L) det(R). Under systematic Gale duality it is (−1)^m / det(A)^2.",
+      "route": "lean-unconditional",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.systematicAssociationCoordinate_row_column_scaling",
+        "RelativeConicArcs.AMELU.systematicAssociationCoordinate_galeDual_scaling"
+      ],
+      "evidence": [],
+      "boundary": "The row/column identity requires nonzero row multipliers and permits zero column multipliers. The Gale identity requires an invertible systematic block. The statements concern the raw signed products."
     },
     {
       "label": "prop:diagonal-multiplier-line",

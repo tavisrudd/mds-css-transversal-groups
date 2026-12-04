@@ -113,8 +113,25 @@ Orthogonality to every \((u,uA)\) is the equation \(x^T+Ay^T=0\), so
  C(A)^\perp=C(-A^{-T}).
 \end{equation}
 Absorbing the minus sign in \(L\) gives a coordinate scaling from
-\(C(A)^\perp\) onto \(C(D)\) with the same labels. Applying this argument
-after the common Frobenius twist proves the equivalence of items 2 and 3.
+\(C(A)^\perp\) onto \(C(D)\) with the same labels.
+
+Conversely, evaluating a coordinate scaling on the rows of \([I\mid A]\)
+recovers \(D=LAR\). Write \(p_S(A)\) for the signed complementary
+product of \([I\mid A]\) on \(S,S^c\). In the two branches the factors are
+\begin{equation}\label{eq:association-scaling}
+ p_S(LAR)=(\det L)(\det R)\,p_S(A),\qquad
+ p_S(-A^{-T})=\frac{(-1)^m}{(\det A)^2}\,p_S(A).
+\end{equation}
+For the first identity, write
+\([I\mid LAR]=L[I\mid A]\operatorname{diag}(L^{-1},R)\).
+Each minor contributes \(\det L\) and each column multiplier occurs
+once in the complementary pair. For the second identity, conjugating
+\(M(A)^T\) by \(\operatorname{diag}(I,-I)\) gives \(M(-A^{-T})\).
+Their principal minors agree, so by \eqref{eq:association-principal-minor}
+the normalized coordinates agree. The ratio of base coordinates is
+\(\det(-A^{-T})/\det A\). Both factors are independent of \(S\).
+Applying the ground-field equivalence after the common Frobenius twist
+proves the equivalence of items 2 and 3.
 
 For item 1 implies item 3, imported rigidity
 (Theorem~\ref{thm:lu-lc-rigidity}) makes every local factor Clifford.  Its

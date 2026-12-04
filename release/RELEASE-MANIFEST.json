@@ -34,9 +34,9 @@
         "sha256": "b03005e7ccb6036ce8bc6af96fdbe089cf4303cb60f013ccbfe09da12521be39"
       },
       {
-        "bytes": 315894,
+        "bytes": 317800,
         "path": "mds-css-transversal-groups.pdf",
-        "sha256": "dbff3e68bcd8cdd0c75fe2aa9ae928f228e613925bf0787e906498137b5908d1"
+        "sha256": "dccd7bfef30e7ed9736148276aa8dc6bcbc4203249716f0e1b0ee172e601b851"
       },
       {
         "bytes": 25429,
@@ -59,9 +59,9 @@
         "sha256": "134e64980c72dc9101cc00798d3d8148d1475dcffe4881de51405e3f2af679f9"
       },
       {
-        "bytes": 8942,
+        "bytes": 9822,
         "path": "sections/03-association.tex",
-        "sha256": "92fdafdab9ad5f265dda6691d7dda22fd324665f596c9298b9df4acffd62d6e9"
+        "sha256": "6860854c98799fce339820bf698a852c5d17a336e424f604741dea85acbbd996"
       },
       {
         "bytes": 30574,
@@ -94,9 +94,9 @@
         "sha256": "937218c855ae5dd511e7f1f398b80b25494e12a4faa334b6149e0f5521c993b1"
       },
       {
-        "bytes": 5509,
+        "bytes": 5825,
         "path": "sections/08-verification-boundary.tex",
-        "sha256": "b78cdcc72dfb1454afed22a82fe2e91486b4940e4b1d76c8bbaa76e8df8b7bbd"
+        "sha256": "996484d3912cef6768fefba64a61c50541b348ffa6d1fd8be74f05437b9c33b8"
       },
       {
         "bytes": 5757,
@@ -124,7 +124,7 @@
         "sha256": "bcf603247b8d41aeb43442879cd75760917c77dcdfac0b30c7773e695b4a4120"
       }
     ],
-    "tree_sha256": "3679689b4c314dc52d75b13ee84fa6b6a19c6a96ca629555f173c00ca0e020de"
+    "tree_sha256": "9638c24250267a5048482d2a484c45c223a3682445faa8a0e0c32d4646fcff76"
   },
   "formal_companion": {
     "artifacts": [
@@ -299,6 +299,11 @@
         "sha256": "4667bc14a4cac24a54148468bf139f84ede1053257157d3f17fd01878b46b274"
       },
       {
+        "bytes": 4622,
+        "path": "lean/RelativeConicArcs/AMELU/MarkedAssociationClassification.lean",
+        "sha256": "f70f3bca315ab37f7ebc3c03fdf9dde66b1977cd639258450da7bc1457281f53"
+      },
+      {
         "bytes": 4999,
         "path": "lean/RelativeConicArcs/AMELU/MarkedSystematicCodeEquivalence.lean",
         "sha256": "427a8d1e582695f0388f22f731089aecc2ad7f7f5d50db517026cd0127d1c46a"
@@ -414,6 +419,16 @@
         "sha256": "741306a42b20ffde8a11b7b536ac24b762b6797e03fe203dd0d55e4a5dfaf530"
       },
       {
+        "bytes": 3280,
+        "path": "lean/RelativeConicArcs/AMELU/SystematicAssociationScaling.lean",
+        "sha256": "c959f390bcb2ffb57ef87d11b107d8b5f4626efbedd79eb35dc70252a24bcb75"
+      },
+      {
+        "bytes": 3123,
+        "path": "lean/RelativeConicArcs/AMELU/SystematicDualAssociation.lean",
+        "sha256": "5d78973766c4631d320b0d5cb8910bd772308da49b0a48c06f10ed81973cbcd7"
+      },
+      {
         "bytes": 6032,
         "path": "lean/RelativeConicArcs/AMELU/SystematicFrobeniusOrbit.lean",
         "sha256": "ed4617d9d6295d0df4083cc83899099689d6559ff38978254a08a3ed2c49c1a3"
@@ -437,6 +452,11 @@
         "bytes": 3661,
         "path": "lean/RelativeConicArcs/AMELU/SystematicRowScaling.lean",
         "sha256": "8d6070cc6c1774ca6f56c61f61024a53ab70bfc29ecf06d6c6792d0553625712"
+      },
+      {
+        "bytes": 2267,
+        "path": "lean/RelativeConicArcs/AMELU/SystematicRowScalingConverse.lean",
+        "sha256": "6d263f8355f48da98096ce65c6c28894976c567e0a8cf7bbbe3b4dcc52b5f8ef"
       },
       {
         "bytes": 15570,
@@ -514,14 +534,14 @@
         "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
       },
       {
-        "bytes": 8819,
+        "bytes": 9348,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-        "sha256": "119c874b4bd79f68f7ef4528c41c9a96dd7417561140024a89c48f662898ac83"
+        "sha256": "d2d68c054e2cc799fdd23e9df32ce3204cff589e63c9dff2c5e6aee02e5b0cbe"
       },
       {
-        "bytes": 10073,
+        "bytes": 10667,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometryAxioms.lean",
-        "sha256": "2db5096f7e9fda6e9894d3dfda76434e6a2a601190f4b0ec32539a0910eb896b"
+        "sha256": "c0edf18eedc8c3b6fb91fb51de1625ca9806db041cda4e324b9830ea4f0ade12"
       },
       {
         "bytes": 24547,
@@ -569,6 +589,6 @@
         "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
       }
     ],
-    "tree_sha256": "ed01d12e1f69d6661097552a59de3d94b64fd262efeb5ac30a58d854c190e825"
+    "tree_sha256": "9326cfb725b3f4a8d14fe604011f39494e3392cebaf1d7e5775f4712f2730081"
   }
 }

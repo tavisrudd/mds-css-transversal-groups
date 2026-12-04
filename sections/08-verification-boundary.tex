@@ -57,9 +57,13 @@ With Loewy's reconstruction theorem supplied as a hypothesis, Lean then
 derives marked diagonal equivalence to the original row code or its
 orthogonal dual. Both deductions from diagonal similarity and the dual-code
 identity \eqref{eq:association-dual-code} are checked over an arbitrary
-field. The composed implication compares proportional tensors over that
-field. The common Frobenius twist and the passage to quantum states are
-handled in the text.
+field. For the converse, Lean recovers the diagonal factors from a marked
+scaling and proves \eqref{eq:association-scaling}. This gives both
+directions over the ground field. Only the implication from tensors to
+codes uses Loewy's theorem. The converse applies to arbitrary square
+blocks. A scaling from the dual to a code on the same systematic half
+forces the starting block to be invertible. The common Frobenius twist and the passage
+to quantum states are handled in the text.
 Other checked results include cross-ratio normalization under scaling and
 field automorphisms, and principal-minor covariance under diagonal similarity
 and transpose. The Lean development formalizes the MDS--CSS dictionary, conductor dimension,

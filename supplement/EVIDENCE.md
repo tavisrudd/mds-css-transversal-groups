@@ -92,6 +92,16 @@ All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
   tensors over the ground field before a Frobenius twist. Only the first
   row code needs the MDS hypothesis: the base coordinate forces the
   comparison block to be invertible.
+- In `MarkedAssociationClassification`,
+  `systematicAssociation_proportional_iff_markedEquivalent_or_dual` proves
+  the ground-field biconditional with no-cut reconstruction supplied.
+  `systematicAssociation_proportional_of_markedEquivalent` and
+  `systematicAssociation_proportional_of_markedDualEquivalent` prove the
+  code-to-tensor direction directly for arbitrary square systematic blocks.
+  `systematicAssociationCoordinate_row_column_scaling` and
+  `systematicAssociationCoordinate_galeDual_scaling` give the exact common
+  factors. In the dual case a scaling onto a code on the same systematic
+  half forces the starting block to be invertible.
 - `Dictionary` and `StabilizerDictionary` cover the MDS--CSS and stabilizer
   dictionary, ending in `isAME_equalPhaseState_iff_isMDSCode634`,
   `cssLabelSpace_isPauliLagrangian`, and
