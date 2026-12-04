@@ -21,8 +21,11 @@ For fixed parties over any prime power, the Frobenius orbit of the signed
 complementary Pluecker-product tensor classifies equal-phase linear MDS--CSS
 states under local unitaries. The reconstruction imports Loewy’s no-cut
 principal-minor theorem; the quantum converse uses additive conductors and
-the companion rigidity theorem. Lean checks cross-ratio and principal-minor covariance fragments; the
-principal-minor converse and quantum equivalence remain outside that formal coverage.
+the companion rigidity theorem. Lean proves that equality of projective association
+tensors is equality of all principal minors. From the dimension and minimum distance
+of the systematic code it also proves that each crossing block has rank equal to the
+size of the smaller side. This verifies the irreducibility and rank hypotheses in
+the application of Loewy’s theorem.
 
 For six coordinates, nonzero code-to-dual conductor is exactly
 self-association of the six-arc and hence the conic boundary.  On an explicit non-GRS pencil, one

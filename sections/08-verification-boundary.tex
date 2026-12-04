@@ -49,9 +49,12 @@ proved in the text using Loewy and imported rigidity. Lean checks
 determinant, for every invertible systematic block over a field. Reordering
 either complementary column family preserves the signed product. Lean
 checks that proportionality by one nonzero scalar is equivalent to equality
-of all principal minors. The converse from principal minors to diagonal
-equivalence or duality uses Loewy's theorem; the passage to quantum states
-uses the manuscript's conductor argument and imported rigidity.
+of all principal minors. Starting from the dimension and minimum distance
+of the systematic row code, Lean also proves \eqref{eq:association-cut-rank}.
+Its positivity on proper cuts gives irreducibility, and its value on cuts
+with at least two indices on each side verifies Loewy's rank hypothesis.
+Loewy's theorem supplies reconstruction from principal minors. The passage
+to quantum states uses the conductor argument and imported rigidity.
 Other checked results include cross-ratio normalization under scaling and
 field automorphisms, and principal-minor covariance under diagonal similarity
 and transpose. The Lean development formalizes the MDS--CSS dictionary, conductor dimension,

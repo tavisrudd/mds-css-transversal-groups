@@ -30,10 +30,12 @@
       "statement": "For marked linear half-rate MDS codes, fixed-party local-unitary equivalence of the equal-phase CSS states is equality of the projective association tensors up to a common Frobenius power.",
       "route": "conceptual-with-cited-input",
       "lean_terminals": [
-        "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq"
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq",
+        "RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut",
+        "RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut"
       ],
       "evidence": [],
-      "boundary": "Lean checks the reduction from normalized complementary coordinates to all principal minors. The reconstruction uses Loewy's no-cut theorem. The passage to quantum states uses the conductor argument and the imported rigidity theorem."
+      "boundary": "Lean checks the reduction to equality of all principal minors and derives the irreducibility and crossing ranks required by Loewy's theorem. Reconstruction uses Loewy's theorem. The quantum implication uses the conductor argument and imported rigidity."
     },
     {
       "label": "eq:association-principal-minor",
@@ -46,6 +48,18 @@
       ],
       "evidence": [],
       "boundary": "The column permutation lists the two complementary families in order and supplies their shuffle sign. Every balanced index set occurs. Each unbalanced principal minor vanishes."
+    },
+    {
+      "label": "eq:association-cut-rank",
+      "statement": "For a systematic half-rate MDS generator over a field, the crossing submatrix of the association matrix on any cut has rank equal to the smaller side of the cut.",
+      "route": "lean-unconditional",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.systematicAssociation_cutRank_of_isMDSCode2m",
+        "RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut",
+        "RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut"
+      ],
+      "evidence": [],
+      "boundary": "The rank formula includes the empty and singleton cases and follows from the dimension and minimum distance of the systematic row code under any bijective labelling of its coordinates."
     },
     {
       "label": "prop:diagonal-multiplier-line",

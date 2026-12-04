@@ -73,6 +73,13 @@ All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
   of order in either column list, and
   `systematicAssociation_proportional_iff_principalMinors_eq` expresses
   projective equality by one common nonzero scalar.
+- In `SystematicAssociationCutRank`, `systematicAssociation_restriction_rank`
+  computes the rank for arbitrary row and column sets. For complementary
+  sets, `systematicAssociation_cutRank_of_isMDSCode2m` derives the smaller-side
+  formula from the dimension and minimum distance of the systematic row code.
+  `systematicAssociation_exists_ne_zero_across_cut` and
+  `systematicAssociation_no_rankOne_cut` verify the two cut hypotheses in the
+  application of Loewy's principal-minor theorem.
 - `Dictionary` and `StabilizerDictionary` cover the MDS--CSS and stabilizer
   dictionary, ending in `isAME_equalPhaseState_iff_isMDSCode634`,
   `cssLabelSpace_isPauliLagrangian`, and
