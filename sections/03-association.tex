@@ -69,14 +69,23 @@ Jacobi's complementary-minor identity.  Put
  M(A)=\begin{pmatrix}0&A\\ A^{-1}&0\end{pmatrix}.
 \]
 For \(I,J\subseteq B\), with the second block indexed by another copy of
-\(B\), set \(S=(B\setminus I)\cup(m+J)\).  If \(|I|=|J|\), expansion of
-the two Pluecker coordinates and Jacobi's identity give
+\(B\), set \(T=I\cup(m+J)\) and \(S=(B\setminus I)\cup(m+J)\).
+If \(|I|=|J|\), then
 \begin{equation}\label{eq:association-principal-minor}
  \frac{\epsilon(S)\Delta_S(G)\Delta_{S^c}(G)}
  {\epsilon(B)\Delta_B(G)\Delta_{B^c}(G)}
  =\det M(A)_{I\cup(m+J),I\cup(m+J)}.
 \end{equation}
-The unbalanced principal minors vanish.  Hence equality of the projective
+Indeed, replace the columns of the identity indexed by \(T\) with the
+corresponding columns of \(M(A)\). Expansion along the retained identity
+columns gives the principal minor on \(T\). Left multiplication by
+\(\operatorname{diag}(I,A)\) places the columns of \(G\) on \(S\) in the
+upper block and the remaining columns in the lower block. Ordering the
+columns as \((S,S^c)\) gives a block diagonal matrix. Its two determinants
+give the numerator with the shuffle sign, and the left multiplier has
+determinant \(\det A=\Delta_B(G)\Delta_{B^c}(G)\).
+For an unbalanced \(T\), every determinant term vanishes since no
+permutation can exchange two blocks of unequal sizes. Hence equality of the projective
 tensors is exactly equality of all principal minors of the two block matrices.
 
 For a cut with \(a\) indices in the first block and \(b\) in the second,

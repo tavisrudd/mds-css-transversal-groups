@@ -22,7 +22,7 @@ Frobenius-sector formulas & proved here & direct finite-field algebra & scalar s
 Six-point syndrome example & consequence & syndrome lemma composed with a cited deep-hole theorem & cited conic, count, and orbit result \\
 Scalar separators and transport divisor & proved here & concurrence bounds, double-coset reduction, and representative determinants & independent certificate replay \\
 Coordinate-permutation extensions & one family proved & integral \(S_5\) complement & supplementary finite examples; no general classification \\
-Formalization & partial & Lean kernel checking & hypothesis-explicit interfaces and three trusted finite cardinality evaluations \\
+Formalization & partial & Lean kernel checking & geometric and certificate inputs to the conditional results \\
 \bottomrule
 \end{tabular}
 \caption{Proof and verification status of the main claim families.  A
@@ -44,17 +44,23 @@ run \texttt{python3 supplement/verify.py --replay}.  The present revision adds
 no computational claim to that supplement.
 
 The association classification in Theorem~\ref{thm:association-css} is
-proved in the text using Loewy and imported rigidity.  A Lean fragment checks
-systematic cross-ratio normalization under row and column scaling and field
-automorphisms, and covariance of principal minors under diagonal similarity,
-transpose, and the off-diagonal dual operation.  It does not formalize the
-Pluecker-minor bridge, Loewy's converse, or the quantum equivalence.  The Lean development formalizes the MDS--CSS dictionary, conductor dimension,
+proved in the text using Loewy and imported rigidity. Lean checks
+\eqref{eq:association-principal-minor}, including the shuffle sign and base
+determinant, for every invertible systematic block over a field. Reordering
+either complementary column family preserves the signed product. Lean
+checks that proportionality by one nonzero scalar is equivalent to equality
+of all principal minors. The converse from principal minors to diagonal
+equivalence or duality uses Loewy's theorem; the passage to quantum states
+uses the manuscript's conductor argument and imported rigidity.
+Other checked results include cross-ratio normalization under scaling and
+field automorphisms, and principal-minor covariance under diagonal similarity
+and transpose. The Lean development formalizes the MDS--CSS dictionary, conductor dimension,
 pencil quotient, extension-field formulas, syndrome geometry, contraction and
 transport algebra, and abstract consequences of a supplied
 coordinate-permutation complement.  The finite classifications and explicit
 separators remain certificate inputs to hypothesis-explicit interfaces.
-Three finite graph cardinalities are trusted exhaustive evaluations, and two
-marginal-moment results inherit one of those assumptions.  Repository
+The kernel checks the three six-party graph cardinalities and the two
+marginal-moment results that use the star count. Repository
 documentation records the exact formal entry points, toolchain, and dependency
 audit.
 

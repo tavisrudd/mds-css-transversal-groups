@@ -53,12 +53,15 @@ axiom dependencies of every declaration the paper cites are printed by
 record of that closure — its modules, imports, terminal names, axiom facts,
 exporter digest, and toolchain identity — is kept with the Lean development and
 is summarized in `supplement/EVIDENCE.md`. The dictionary, multiplier-line,
-syndrome, pencil quotient, Frobenius-sector, and abstract party-splitting statements are
-checked by kernel reduction; the exact-carrier, classification, logical-phase,
-separator, and transport terminals derive their conclusions from structures
-whose fields state the inputs the manuscript proves or certifies separately; three six-party graph cardinalities use
-exhaustive native evaluation, and the two marginal-moment terminals proved from
-the star count inherit its evaluation axiom.
+syndrome, pencil quotient, Frobenius-sector, and abstract party-splitting
+statements are kernel-checked. For every invertible systematic block, Lean
+identifies the normalized signed complementary determinants with the balanced
+principal minors and proves that the unbalanced minors vanish. Loewy's
+reconstruction theorem and the passage to quantum equivalence enter in the
+manuscript. The exact-carrier, classification, logical-phase, separator, and
+transport results take their separately proved or certified inputs as explicit
+hypotheses. Three six-party graph cardinalities and the two marginal-moment
+consequences of the star count also have kernel proofs.
 
 The source is licensed under CC BY 4.0. Public identifiers, remote creation,
 push, deposit, and submission remain author decisions.

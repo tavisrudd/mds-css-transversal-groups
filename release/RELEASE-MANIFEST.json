@@ -34,14 +34,14 @@
         "sha256": "b03005e7ccb6036ce8bc6af96fdbe089cf4303cb60f013ccbfe09da12521be39"
       },
       {
-        "bytes": 313047,
+        "bytes": 314307,
         "path": "mds-css-transversal-groups.pdf",
-        "sha256": "b2c85b4eeb222ee72716c737440c4236af7b7a352542fd21d202094ad926a386"
+        "sha256": "7ec7a67452f7536563d33934b091196a7920cc71a65eb52df314c5b12dfce975"
       },
       {
-        "bytes": 25491,
+        "bytes": 25429,
         "path": "refs.bib",
-        "sha256": "a4ff78416c99724df7f183db77e14a0efe81b8862c3de2010a1f6fdb2aa9b870"
+        "sha256": "860b54ad11f4be3ab30e151ae866e87f9fc62eb89627c1efdb01d233aaa0ba49"
       },
       {
         "bytes": 7646,
@@ -59,9 +59,9 @@
         "sha256": "134e64980c72dc9101cc00798d3d8148d1475dcffe4881de51405e3f2af679f9"
       },
       {
-        "bytes": 7446,
+        "bytes": 8031,
         "path": "sections/03-association.tex",
-        "sha256": "f598e0b2bed6c7d3d94106ce6341407d1881b9c368a29f858ccbb383cf1e329e"
+        "sha256": "f3c4cbc572af016e952b59d6454240a6365e31c81f2968f18c759aaacc77ba4e"
       },
       {
         "bytes": 30574,
@@ -94,14 +94,14 @@
         "sha256": "937218c855ae5dd511e7f1f398b80b25494e12a4faa334b6149e0f5521c993b1"
       },
       {
-        "bytes": 4639,
+        "bytes": 4968,
         "path": "sections/08-verification-boundary.tex",
-        "sha256": "120603949d5c060454d8fb6ced25c45db4f1fc39cf8fc363e66e93e81a892507"
+        "sha256": "0058dfa595f0bb453255d1945c631bb81f7d7c07062643e4610cae789567f8bd"
       },
       {
-        "bytes": 5694,
+        "bytes": 5757,
         "path": "sections/09-party-extensions.tex",
-        "sha256": "1acdd5aa29732987fe6f0679f36101afd3258a723c66e120a4611c3305ea9f72"
+        "sha256": "16f8faa639ea13909815571332eb22e98f7b2ac282236676554d97dab31f436a"
       },
       {
         "bytes": 12845,
@@ -124,7 +124,7 @@
         "sha256": "bcf603247b8d41aeb43442879cd75760917c77dcdfac0b30c7773e695b4a4120"
       }
     ],
-    "tree_sha256": "c63bfa0bb0715afa22a6513c8cb80dced0d772e628e4a2446e65733fbd3eea29"
+    "tree_sha256": "24c1502a1742594406a9d971be71e0b36fee37a7fcff2d7adb68ba3e0ba22a32"
   },
   "formal_companion": {
     "artifacts": [
@@ -144,9 +144,24 @@
         "sha256": "e8c2bacdf93f05be2e1c9e3682de247e0d3bc844758db1faa7510f1a97c1477f"
       },
       {
+        "bytes": 8172,
+        "path": "lean/RelativeConicArcs/AMELU/AssociationPrincipalMinor.lean",
+        "sha256": "3da88cfa8f5487256f5d24f493d05113a24912a30eacf510b51b91d3c16801e6"
+      },
+      {
         "bytes": 52538,
         "path": "lean/RelativeConicArcs/AMELU/AutomorphismExactSequence.lean",
         "sha256": "dd4bbb01567ca14e861a1fd0afed2233a91d79e9981f486233c8f971c948d0a8"
+      },
+      {
+        "bytes": 2813,
+        "path": "lean/RelativeConicArcs/AMELU/BalancedColumnShuffle.lean",
+        "sha256": "5f4cebeae2cd8c9ff620c980f293a92ca663a5b48bb2450cee0e80341dc826a2"
+      },
+      {
+        "bytes": 2462,
+        "path": "lean/RelativeConicArcs/AMELU/BalancedExchangeCardinality.lean",
+        "sha256": "d8297ed369d59b4299b6edcb2918162f87b9cfc5b93629ec1d52bd26ca257efc"
       },
       {
         "bytes": 3591,
@@ -289,6 +304,11 @@
         "sha256": "9877d69b592b0d1ee0abe14870863984d5313989eb804695a788d29146fec4ee"
       },
       {
+        "bytes": 4440,
+        "path": "lean/RelativeConicArcs/AMELU/OffDiagonalUnbalancedMinor.lean",
+        "sha256": "838ec91baf8803845c77a7d8ca4de303c2015bb30ca4e99286ba3e8060137fe0"
+      },
+      {
         "bytes": 7479,
         "path": "lean/RelativeConicArcs/AMELU/OrderedFourConjugation.lean",
         "sha256": "1e99f9b1b0901c10488d8cfe2824969b2a283defdef0e619f7b86d5de80406ec"
@@ -314,6 +334,11 @@
         "sha256": "5644d034eaa11f3092bf314abea1626dc0f7d20300d900a0fa028b74aeb45ae2"
       },
       {
+        "bytes": 2365,
+        "path": "lean/RelativeConicArcs/AMELU/PrincipalMinorColumnSelection.lean",
+        "sha256": "a222b4cde753a8e71b2a76a20b9edfa9e829694559b94775a5d9d597604eedfd"
+      },
+      {
         "bytes": 35945,
         "path": "lean/RelativeConicArcs/AMELU/ProductUnitaryAutomorphismGroup.lean",
         "sha256": "e6e5e431e6511d459edb1299b11d81d68c54ae1d825a39be2ebd3c18639efecf"
@@ -329,9 +354,19 @@
         "sha256": "a4fcb8897d09d6697bbd219fa96652af98f138ed641ee3c271e31263a9280c3d"
       },
       {
+        "bytes": 2908,
+        "path": "lean/RelativeConicArcs/AMELU/ProjectiveAssociationCoordinates.lean",
+        "sha256": "8182ebb3ebedce6c58cbed436094b8519d47d509e74ac456ec394ebff88636b6"
+      },
+      {
         "bytes": 14724,
         "path": "lean/RelativeConicArcs/AMELU/ProjectiveClifford.lean",
         "sha256": "2f44c1923f0c63230b4fd12ea47379636d1c734718a24536447f2288a343ed71"
+      },
+      {
+        "bytes": 2713,
+        "path": "lean/RelativeConicArcs/AMELU/SignedComplementaryMinors.lean",
+        "sha256": "adad7208e191a132a566652e736fb8b0aa4ae31a8c69b4522742a3a43a69d8dd"
       },
       {
         "bytes": 22113,
@@ -439,14 +474,14 @@
         "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
       },
       {
-        "bytes": 7192,
+        "bytes": 7935,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-        "sha256": "4546326b5f886959051429b86c355f740bbcee953261e949ce7ccce23609ca85"
+        "sha256": "92b6c294fcef46292bbceb2f08ab66b5fbd6ed467e893adde4c2b7d1f0bcf845"
       },
       {
-        "bytes": 7876,
+        "bytes": 8780,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometryAxioms.lean",
-        "sha256": "58f1013dc4d93a4bee15cf0da6676d53933e19ca4eb92b4c7bbe4264ae26673c"
+        "sha256": "3af52810db5182145d6543c18824891aa59ca05813931aee26f1fd3db2518c2b"
       },
       {
         "bytes": 24547,
@@ -494,6 +529,6 @@
         "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
       }
     ],
-    "tree_sha256": "1d453a355b4612794cd7c2f3971c30644ecb3a11eff3423a40dc69b8a2eff637"
+    "tree_sha256": "374c3b44700cb3a9a627bee0354c1166213b64015e027b26a446da7e7c078785"
   }
 }

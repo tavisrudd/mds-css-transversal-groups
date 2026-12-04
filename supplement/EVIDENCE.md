@@ -61,6 +61,18 @@ semantic roots:
 
 All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
 
+- In `AssociationPrincipalMinor`,
+  `normalizedSystematicAssociationCoordinate_eq_principalMinor` identifies
+  one signed complementary coordinate divided by its base coordinate with
+  the corresponding principal minor.
+  `normalizedSystematicAssociation_eq_iff_principalMinors_eq` proves the
+  equivalence for the entire family of minors. The ambient hypothesis is
+  invertibility of the systematic block over a field.
+  In `ProjectiveAssociationCoordinates`,
+  `signedComplementaryMinorProduct_eq_of_sameColumns` proves independence
+  of order in either column list, and
+  `systematicAssociation_proportional_iff_principalMinors_eq` expresses
+  projective equality by one common nonzero scalar.
 - `Dictionary` and `StabilizerDictionary` cover the MDS--CSS and stabilizer
   dictionary, ending in `isAME_equalPhaseState_iff_isMDSCode634`,
   `cssLabelSpace_isPauliLagrangian`, and
@@ -93,14 +105,12 @@ All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
   residual concrete complements are supplied by the certificates above; the
   integral icosahedral complement is manuscript-only.
 
-Trust route.  The three six-party graph cardinalities `card_marginalTriples`,
-`card_marginalStars`, and `card_perfectMatchings` are discharged by exhaustive
-native evaluation and expose declaration-local implementation axioms of the
-pinned toolchain; `rankFourMultiplicity_eq_sixty_add_concurrency` and
-`not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences` are proved from
-the star count and inherit its evaluation axiom.  Every other cited declaration
-depends on no more than `propext`, `Classical.choice`, and `Quot.sound`.  The
-axiom audit module is the record of that.  A hypothesis-explicit terminal
+The kernel checks the graph cardinalities `card_marginalTriples`,
+`card_marginalStars` and `card_perfectMatchings`, as well as the consequences
+`rankFourMultiplicity_eq_sixty_add_concurrency` and
+`not_locallyUnitaryEquivalent_of_ten_vs_atMostSix_concurrences`.
+The axiom audit records at most `propext`, `Classical.choice` and
+`Quot.sound` for the cited declarations. A hypothesis-explicit terminal
 checks only the deduction from its stated inputs: it does not prove the finite
 rank, orbit, propagation, or geometric facts those inputs assert, which is why
 the certificates in this supplement and the manuscript proofs remain load

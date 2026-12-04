@@ -26,6 +26,28 @@
       "boundary": "The Clebsch/GRS separation certificate covers the displayed AME(6,11) state against all six-point GRS-derived states; it classifies no other non-GRS state."
     },
     {
+      "label": "thm:association-css",
+      "statement": "For marked linear half-rate MDS codes, fixed-party local-unitary equivalence of the equal-phase CSS states is equality of the projective association tensors up to a common Frobenius power.",
+      "route": "conceptual-with-cited-input",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq"
+      ],
+      "evidence": [],
+      "boundary": "Lean checks the reduction from normalized complementary coordinates to all principal minors. The reconstruction uses Loewy's no-cut theorem. The passage to quantum states uses the conductor argument and the imported rigidity theorem."
+    },
+    {
+      "label": "eq:association-principal-minor",
+      "statement": "For any invertible systematic block A over a field, each signed complementary coordinate of [I | A], divided by the base coordinate det A, equals the corresponding balanced principal minor of the matrix with off-diagonal blocks A and its inverse.",
+      "route": "lean-unconditional",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.normalizedSystematicAssociationCoordinate_eq_principalMinor",
+        "RelativeConicArcs.AMELU.normalizedSystematicAssociation_eq_iff_principalMinors_eq",
+        "RelativeConicArcs.AMELU.signedComplementaryMinorProduct_eq_of_sameColumns"
+      ],
+      "evidence": [],
+      "boundary": "The column permutation lists the two complementary families in order and supplies their shuffle sign. Every balanced index set occurs. Each unbalanced principal minor vanishes."
+    },
+    {
       "label": "prop:diagonal-multiplier-line",
       "statement": "For a linear [2m,m,m+1]_q MDS code the space of diagonal code-to-dual multipliers has dimension zero or one; a nonzero multiplier has full support and is unique up to a unit scalar.",
       "route": "lean-unconditional",
@@ -220,7 +242,7 @@
         "evidence/2026-07-23-h3-ame-uniform-lu-separation.json",
         "evidence/2026-07-23-h3-pentad-orientation-lu.json"
       ],
-      "boundary": "Bad and GRS reductions are excluded. The three graph cardinalities are exhaustive native evaluations, and the multiplicity identity and separator inherit the star-count evaluation axiom; the incidence and rank bridges are structure fields."
+      "boundary": "Bad and GRS reductions are excluded. The kernel checks the three graph cardinalities and the two results using the star count. The incidence and rank assumptions are explicit structure fields."
     },
     {
       "label": "thm:q13-lu",
