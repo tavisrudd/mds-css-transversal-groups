@@ -104,19 +104,19 @@ matrix is irreducible. When each side has size at least two, both crossing
 blocks have rank at least two, by applying the formula to \(T\) and \(T^c\).
 Loewy's theorem therefore gives diagonal similarity of the two matrices,
 possibly after transposition. Write \(C(A)=\{(u,uA):u\in\mathbb F_q^m\}\).
-In the direct case the upper-right block of the comparison matrix has the
-form \(D=LAR\) for invertible diagonal \(L,R\). The coordinate scaling
-\((x,y)\mapsto(xL^{-1},yR)\) sends \(C(A)\) onto \(C(D)\).
+Write \(D=C(A')\) on the same systematic half. In the direct case the
+upper-right block has the form \(A'=LAR\) for invertible diagonal \(L,R\). The coordinate scaling
+\((x,y)\mapsto(xL^{-1},yR)\) sends \(C(A)\) onto \(D\).
 In the transpose case the upper-right block of \(M(A)^T\) is \(A^{-T}\).
 Orthogonality to every \((u,uA)\) is the equation \(x^T+Ay^T=0\), so
 \begin{equation}\label{eq:association-dual-code}
  C(A)^\perp=C(-A^{-T}).
 \end{equation}
 Absorbing the minus sign in \(L\) gives a coordinate scaling from
-\(C(A)^\perp\) onto \(C(D)\) with the same labels.
+\(C(A)^\perp\) onto \(D\) with the same labels.
 
 Conversely, evaluating a coordinate scaling on the rows of \([I\mid A]\)
-recovers \(D=LAR\). Write \(p_S(A)\) for the signed complementary
+recovers \(A'=LAR\). Write \(p_S(A)\) for the signed complementary
 product of \([I\mid A]\) on \(S,S^c\). In the two branches the factors are
 \begin{equation}\label{eq:association-scaling}
  p_S(LAR)=(\det L)(\det R)\,p_S(A),\qquad
@@ -130,8 +130,22 @@ once in the complementary pair. For the second identity, conjugating
 Their principal minors agree, so by \eqref{eq:association-principal-minor}
 the normalized coordinates agree. The ratio of base coordinates is
 \(\det(-A^{-T})/\det A\). Both factors are independent of \(S\).
-Applying the ground-field equivalence after the common Frobenius twist
-proves the equivalence of items 2 and 3.
+Fix \(0\le j<e\) and put \(\tau(x)=x^{p^j}\). Determinants commute with
+\(\tau\), so \(p_S(\tau A)=\tau(p_S(A))\). Applying \(\tau\) to a graph word
+\((u,uA)\) gives \((\tau u,(\tau u)(\tau A))\). Thus \(C(\tau A)=\tau C(A)\)
+in the original coordinates, with the same MDS parameters.
+The base coordinate on the first half is \(\det A\). Dividing by the base
+coordinate on each side gives the following test for this particular \(j\):
+\begin{equation}\label{eq:association-frobenius-witness}
+ \frac{p_S(A')}{\det A'}
+ =\left(\frac{p_S(A)}{\det A}\right)^{p^j}
+ \qquad\text{for every }S.
+\end{equation}
+By the ground-field equivalence applied to \(\tau A,A'\), this test holds
+exactly when \(D\) is diagonally equivalent to \(\tau C(A)\) or its
+dual. These \(e\) exponents run through the prime-field Galois group,
+which proves the equivalence of items 2 and 3. For \(e=1\) the sole test
+is equality of the normalized coordinates.
 
 For item 1 implies item 3, imported rigidity
 (Theorem~\ref{thm:lu-lc-rigidity}) makes every local factor Clifford.  Its

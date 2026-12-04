@@ -30,7 +30,11 @@ diagonal equivalence to the systematic row code or its Euclidean dual. Both bran
 from matrix similarity are checked directly, including the dual generator
 `[I | −A⁻ᵀ]`. The converse recovers a single scalar for every complementary coordinate
 from a marked scaling of the code or its dual. Together these give the
-ground-field biconditional. Only the implication from tensors to codes uses Loewy’s theorem.
+ground-field biconditional. Over a finite field, Lean also proves that each
+specified Frobenius power satisfies the projective tensor test exactly when
+that same power satisfies the marked code test, allowing duality. Dividing
+by the base coordinates gives one test per exponent below the field degree.
+Only the implication from tensors to codes uses Loewy’s theorem.
 
 For six coordinates, nonzero code-to-dual conductor is exactly
 self-association of the six-arc and hence the conic boundary.  On an explicit non-GRS pencil, one

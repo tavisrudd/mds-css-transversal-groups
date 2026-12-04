@@ -102,6 +102,19 @@ All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
   `systematicAssociationCoordinate_galeDual_scaling` give the exact common
   factors. In the dual case a scaling onto a code on the same systematic
   half forces the starting block to be invertible.
+- In `MarkedAssociationFrobeniusOrbit`,
+  `systematicAssociation_galoisOrbit_iff_markedTwistEquivalentOrDual` gives
+  the prime-field Galois orbit criterion for the two classical conditions.
+  `systematicAssociation_normalizedFrobenius_iff_markedTwistEquivalentOrDual`
+  compares the normalized signed coordinates for a specified bounded power.
+  `systematicAssociation_boundedFrobenius_iff_markedGaloisEquivalentOrDual`
+  ranges over all such powers, and
+  `systematicAssociation_primeFieldOrbit_iff_proportional` gives the
+  prime-field reduction. In `FieldTwistDualCode`, `fieldTwistCode_dualCode`
+  identifies the twist of the Euclidean dual with the dual of the twist.
+  The code-to-tensor direction for an individual
+  automorphism applies over any field. The tensor-to-code direction uses
+  the MDS source and the explicit no-cut reconstruction input.
 - `Dictionary` and `StabilizerDictionary` cover the MDS--CSS and stabilizer
   dictionary, ending in `isAME_equalPhaseState_iff_isMDSCode634`,
   `cssLabelSpace_isPauliLagrangian`, and

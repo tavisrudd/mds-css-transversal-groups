@@ -38,10 +38,12 @@
         "RelativeConicArcs.AMELU.systematicRowCode_equivalent_or_dual_of_proportional",
         "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_markedEquivalent_or_dual",
         "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedEquivalent",
-        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent"
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent",
+        "RelativeConicArcs.AMELU.systematicAssociation_galoisOrbit_iff_markedTwistEquivalentOrDual",
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedTwistEquivalentOrDual"
       ],
       "evidence": [],
-      "boundary": "Lean checks the ground-field biconditional between proportional signed products and marked code equivalence up to Euclidean duality. Only its tensor-to-code direction assumes the universal no-cut principal-minor reconstruction theorem. The common Frobenius twist and the quantum equivalence use the manuscript arguments."
+      "boundary": "Lean checks the equivalence of the two classical conditions in a common systematic chart for each common Frobenius power and after taking prime-field Galois orbits. Only the tensor-to-code implication assumes the no-cut principal-minor theorem. The equivalence to fixed-party local-unitary equivalence uses the conductor argument and imported rigidity in the text."
     },
     {
       "label": "eq:association-principal-minor",
@@ -87,6 +89,18 @@
       ],
       "evidence": [],
       "boundary": "The row/column identity requires nonzero row multipliers and permits zero column multipliers. The Gale identity requires an invertible systematic block. The statements concern the raw signed products."
+    },
+    {
+      "label": "eq:association-frobenius-witness",
+      "statement": "For each exponent below the finite field degree, normalized comparison coordinates equal the corresponding Frobenius powers of the source coordinates exactly when the marked comparison code is diagonally equivalent to that twist of the source or its Euclidean dual.",
+      "route": "conceptual-with-cited-input",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.systematicAssociation_normalizedFrobenius_iff_markedTwistEquivalentOrDual",
+        "RelativeConicArcs.AMELU.systematicAssociation_boundedFrobenius_iff_markedGaloisEquivalentOrDual",
+        "RelativeConicArcs.AMELU.systematicAssociation_primeFieldOrbit_iff_proportional"
+      ],
+      "evidence": [],
+      "boundary": "The tensor-to-code implication takes the universal no-cut principal-minor theorem as an explicit hypothesis. A common exponent is applied to all coordinates and both codes retain their marks. Over the prime field the orbit test reduces to ordinary proportionality."
     },
     {
       "label": "prop:diagonal-multiplier-line",

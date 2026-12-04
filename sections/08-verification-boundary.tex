@@ -62,8 +62,12 @@ scaling and proves \eqref{eq:association-scaling}. This gives both
 directions over the ground field. Only the implication from tensors to
 codes uses Loewy's theorem. The converse applies to arbitrary square
 blocks. A scaling from the dual to a code on the same systematic half
-forces the starting block to be invertible. The common Frobenius twist and the passage
-to quantum states are handled in the text.
+forces the starting block to be invertible. Lean proves the equivalence of
+items 2 and 3 of Theorem~\ref{thm:association-css} in a common systematic
+chart for each specified prime-field automorphism. In \eqref{eq:association-frobenius-witness}, the
+same bounded exponent acts at every coordinate and on the marked row code.
+The equivalence with item 1 uses the conductor argument and imported
+rigidity in the text.
 Other checked results include cross-ratio normalization under scaling and
 field automorphisms, and principal-minor covariance under diagonal similarity
 and transpose. The Lean development formalizes the MDS--CSS dictionary, conductor dimension,
