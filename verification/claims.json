@@ -40,10 +40,12 @@
         "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedEquivalent",
         "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedDualEquivalent",
         "RelativeConicArcs.AMELU.systematicAssociation_galoisOrbit_iff_markedTwistEquivalentOrDual",
-        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedTwistEquivalentOrDual"
+        "RelativeConicArcs.AMELU.systematicAssociation_proportional_of_markedTwistEquivalentOrDual",
+        "RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_markedTwistEquivalentOrDual",
+        "RelativeConicArcs.AMELU.fixedPartyUnitaryTransport_of_systematicAssociation_galoisOrbit"
       ],
       "evidence": [],
-      "boundary": "Lean checks the equivalence of the two classical conditions in a common systematic chart for each common Frobenius power and after taking prime-field Galois orbits. Only the tensor-to-code implication assumes the no-cut principal-minor theorem. The equivalence to fixed-party local-unitary equivalence uses the conductor argument and imported rigidity in the text."
+      "boundary": "Lean checks the classical equivalence in a common systematic chart for each common Frobenius power and over its Galois orbit; tensor-to-code uses the no-cut principal-minor theorem. Lean constructs fixed-party product unitaries from a marked twist or dual twist for any half-dimensional linear code over a finite field, with no MDS hypothesis. The tensor-orbit-to-unitary composition additionally assumes source MDS parameters and no-cut reconstruction. The reverse quantum implication uses the manuscript conductor argument and imported rigidity."
     },
     {
       "label": "eq:association-principal-minor",
@@ -68,6 +70,16 @@
       ],
       "evidence": [],
       "boundary": "The rank formula includes the empty and singleton cases and follows from the dimension and minimum distance of the systematic row code under any bijective labelling of its coordinates."
+    },
+    {
+      "label": "eq:association-fourier-dual",
+      "statement": "For any m-dimensional linear code in F_q^(2m), the tensor product of normalized positive-character Fourier matrices maps its equal-phase state exactly to that of its Euclidean dual; its amplitude is q^(-3m/2) times the character sum over the code.",
+      "route": "lean-unconditional",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.genericLocalAction_fourier_equalPhaseState_dual"
+      ],
+      "evidence": [],
+      "boundary": "Every finite field and half-dimensional linear code; no MDS assumption. The local character is nontrivial, the sign in the Fourier matrix is positive, and equality has phase one."
     },
     {
       "label": "eq:association-dual-code",

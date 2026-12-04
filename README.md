@@ -34,7 +34,11 @@ ground-field biconditional. Over a finite field, Lean also proves that each
 specified Frobenius power satisfies the projective tensor test exactly when
 that same power satisfies the marked code test, allowing duality. Dividing
 by the base coordinates gives one test per exponent below the field degree.
-Only the implication from tensors to codes uses Loewy’s theorem.
+Only the implication from tensors to codes uses Loewy’s theorem. Lean constructs
+the fixed-party product unitary from a marked twist or dual twist and proves the
+Fourier dual-state identity for every half-dimensional linear code over a finite
+field; this direction needs no MDS hypothesis. The reverse quantum implication
+uses the manuscript’s conductor and rigidity arguments.
 
 For six coordinates, nonzero code-to-dual conductor is exactly
 self-association of the six-arc and hence the conic boundary.  On an explicit non-GRS pencil, one

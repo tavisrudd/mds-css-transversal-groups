@@ -115,6 +115,17 @@ All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
   The code-to-tensor direction for an individual
   automorphism applies over any field. The tensor-to-code direction uses
   the MDS source and the explicit no-cut reconstruction input.
+- In `EqualPhaseFourierDuality`, `genericLocalAction_fourier_equalPhaseState_dual`
+  proves the normalized positive-character Fourier transform carries an
+  equal-phase state to the state of its Euclidean dual, exactly, for every
+  half-dimensional linear code over a finite field. In
+  `MarkedCodeStateLocalEquivalence`,
+  `fixedPartyUnitaryTransport_of_markedTwistEquivalentOrDual` constructs the
+  fixed-party product unitary for a marked twist or dual twist without an MDS
+  assumption. `fixedPartyUnitaryTransport_of_systematicAssociation_galoisOrbit`
+  composes this with the systematic tensor-orbit criterion, assuming source
+  MDS parameters and the no-cut reconstruction theorem. The reverse quantum
+  implication remains the manuscript conductor and rigidity argument.
 - `Dictionary` and `StabilizerDictionary` cover the MDS--CSS and stabilizer
   dictionary, ending in `isAME_equalPhaseState_iff_isMDSCode634`,
   `cssLabelSpace_isPauliLagrangian`, and

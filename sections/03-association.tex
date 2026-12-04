@@ -158,11 +158,21 @@ has full support and gives diagonal equivalence
 necessary yields item 3.
 
 Conversely, coordinate multiplication and common Frobenius are local
-permutation Cliffords, while the tensor product of finite-field Fourier
-transforms maps the equal-phase state of a code to that of its dual.  A
-coordinate scaling of the dual completes the other case.  These maps give
-exact state rays; equivalently, any residual stabilizer character is removed
-by the local Pauli correction of Lemma~\ref{lem:pauli-phase-correction}.
+permutation Cliffords. Choose a nontrivial additive character \(\chi\) of
+\(\F_q\), and let the local Fourier matrix have entries
+\(F_{y,x}=q^{-1/2}\chi(xy)\). For any \(m\)-dimensional linear subspace
+\(C\leq\F_q^{2m}\), its tensor power acts on the equal-phase state by
+\begin{equation}\label{eq:association-fourier-dual}
+ (F^{\otimes 2m}\Psi_C)(y)
+ =q^{-3m/2}\sum_{x\in C}\chi(x\cdot y)
+ =\Psi_{C^\perp}(y).
+\end{equation}
+For \(y\in C^\perp\), the sum is \(q^m\). Otherwise the nonzero
+\(\F_q\)-linear functional \(x\mapsto x\cdot y\) maps \(C\) onto
+\(\F_q\), so the pullback of \(\chi\) is nontrivial and the sum is zero.
+The equality is exact, with phase one, and uses no MDS hypothesis. A coordinate
+scaling completes the dual case, proving item 3 implies item 1. The reverse implication uses the conductor and rigidity
+arguments above.
 \end{proof}
 
 \begin{remark}[Six-party calculation]\label{rem:association-example}

@@ -66,8 +66,13 @@ forces the starting block to be invertible. Lean proves the equivalence of
 items 2 and 3 of Theorem~\ref{thm:association-css} in a common systematic
 chart for each specified prime-field automorphism. In \eqref{eq:association-frobenius-witness}, the
 same bounded exponent acts at every coordinate and on the marked row code.
-The equivalence with item 1 uses the conductor argument and imported
-rigidity in the text.
+Lean also checks the exact Fourier identity
+\eqref{eq:association-fourier-dual} for every half-dimensional linear code
+over a finite field, and constructs fixed-party local unitaries for item 3
+implies item 1 without an MDS hypothesis. In the common systematic chart,
+the tensor-orbit-to-unitary implication additionally assumes Loewy's
+reconstruction theorem and the source MDS parameters. The reverse implication
+from item 1 uses the conductor argument and imported rigidity in the text.
 Other checked results include cross-ratio normalization under scaling and
 field automorphisms, and principal-minor covariance under diagonal similarity
 and transpose. The Lean development formalizes the MDS--CSS dictionary, conductor dimension,
