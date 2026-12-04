@@ -103,11 +103,18 @@ Every nonempty proper cut has a nonzero entry directed across it, so the
 matrix is irreducible. When each side has size at least two, both crossing
 blocks have rank at least two, by applying the formula to \(T\) and \(T^c\).
 Loewy's theorem therefore gives diagonal similarity of the two matrices,
-possibly after transposition.  In the first case the upper-right block says
-that the two systematic matrices differ by row and column scaling.  In the
-transpose case its upper-right block is \((A^{-1})^T\), which is row and
-column equivalent to the systematic matrix \(-A^{-T}\) of \(C^\perp\).
-This proves the equivalence of items 2 and 3, including Frobenius twisting.
+possibly after transposition. Write \(C(A)=\{(u,uA):u\in\mathbb F_q^m\}\).
+In the direct case the upper-right block of the comparison matrix has the
+form \(D=LAR\) for invertible diagonal \(L,R\). The coordinate scaling
+\((x,y)\mapsto(xL^{-1},yR)\) sends \(C(A)\) onto \(C(D)\).
+In the transpose case the upper-right block of \(M(A)^T\) is \(A^{-T}\).
+Orthogonality to every \((u,uA)\) is the equation \(x^T+Ay^T=0\), so
+\begin{equation}\label{eq:association-dual-code}
+ C(A)^\perp=C(-A^{-T}).
+\end{equation}
+Absorbing the minus sign in \(L\) gives a coordinate scaling from
+\(C(A)^\perp\) onto \(C(D)\) with the same labels. Applying this argument
+after the common Frobenius twist proves the equivalence of items 2 and 3.
 
 For item 1 implies item 3, imported rigidity
 (Theorem~\ref{thm:lu-lc-rigidity}) makes every local factor Clifford.  Its

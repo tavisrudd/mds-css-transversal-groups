@@ -25,7 +25,11 @@ the companion rigidity theorem. Lean proves that equality of projective associat
 tensors is equality of all principal minors. From the dimension and minimum distance
 of the systematic code it also proves that each crossing block has rank equal to the
 size of the smaller side. This verifies the irreducibility and rank hypotheses in
-the application of Loewy’s theorem.
+the application of Loewy’s theorem. Given that theorem, Lean derives fixed-coordinate
+diagonal equivalence to the systematic row code or its Euclidean dual. Both branches
+from matrix similarity are checked directly, including the dual generator
+`[I | −A⁻ᵀ]`. The composed implication compares proportional tensors over the
+ground field.
 
 For six coordinates, nonzero code-to-dual conductor is exactly
 self-association of the six-arc and hence the conic boundary.  On an explicit non-GRS pencil, one

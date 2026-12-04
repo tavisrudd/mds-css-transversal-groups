@@ -32,10 +32,13 @@
       "lean_terminals": [
         "RelativeConicArcs.AMELU.systematicAssociation_proportional_iff_principalMinors_eq",
         "RelativeConicArcs.AMELU.systematicAssociation_no_rankOne_cut",
-        "RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut"
+        "RelativeConicArcs.AMELU.systematicAssociation_exists_ne_zero_across_cut",
+        "RelativeConicArcs.AMELU.systematicRowCode_equivalent_of_diagonalSimilarity",
+        "RelativeConicArcs.AMELU.systematicDualCode_equivalent_of_transposeDiagonalSimilarity",
+        "RelativeConicArcs.AMELU.systematicRowCode_equivalent_or_dual_of_proportional"
       ],
       "evidence": [],
-      "boundary": "Lean checks the reduction to equality of all principal minors and derives the irreducibility and crossing ranks required by Loewy's theorem. Reconstruction uses Loewy's theorem. The quantum implication uses the conductor argument and imported rigidity."
+      "boundary": "The composed ground-field implication from proportional tensors to marked diagonal equivalence up to orthogonal duality takes Loewy’s universal principal-minor reconstruction theorem as an explicit hypothesis. The two branches from diagonal similarity are proved directly. The passage to common Frobenius orbits and the quantum equivalence uses the manuscript arguments."
     },
     {
       "label": "eq:association-principal-minor",
@@ -60,6 +63,16 @@
       ],
       "evidence": [],
       "boundary": "The rank formula includes the empty and singleton cases and follows from the dimension and minimum distance of the systematic row code under any bijective labelling of its coordinates."
+    },
+    {
+      "label": "eq:association-dual-code",
+      "statement": "For an invertible systematic block A over a field, the Euclidean dual of the row code of [I | A] is the row code of [I | −(A⁻¹)ᵀ] on the same marked coordinates.",
+      "route": "lean-unconditional",
+      "lean_terminals": [
+        "RelativeConicArcs.AMELU.systematicRowCode_neg_inv_transpose_eq_dualCode"
+      ],
+      "evidence": [],
+      "boundary": "The coordinate labelling is any shared bijection. The identity holds in every characteristic and requires only invertibility of A."
     },
     {
       "label": "prop:diagonal-multiplier-line",

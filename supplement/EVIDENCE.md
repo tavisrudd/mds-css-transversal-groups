@@ -80,6 +80,18 @@ All declaration names below are in the `RelativeConicArcs.AMELU` namespace.
   `systematicAssociation_exists_ne_zero_across_cut` and
   `systematicAssociation_no_rankOne_cut` verify the two cut hypotheses in the
   application of Loewy's principal-minor theorem.
+- In `MarkedSystematicCodeEquivalence`,
+  `systematicRowCode_equivalent_of_diagonalSimilarity` and
+  `systematicDualCode_equivalent_of_transposeDiagonalSimilarity` turn
+  invertible diagonal conjugation into fixed-coordinate code equivalence.
+  In `SystematicGaleRowCode`, `systematicRowCode_neg_inv_transpose_eq_dualCode`
+  identifies the transpose branch's signed generator with the Euclidean dual.
+  `systematicRowCode_equivalent_or_dual_of_proportional` composes the
+  principal-minor, cut-rank and code-equivalence steps. It takes the universal
+  no-cut principal-minor theorem as an explicit argument and compares
+  tensors over the ground field before a Frobenius twist. Only the first
+  row code needs the MDS hypothesis: the base coordinate forces the
+  comparison block to be invertible.
 - `Dictionary` and `StabilizerDictionary` cover the MDS--CSS and stabilizer
   dictionary, ending in `isAME_equalPhaseState_iff_isMDSCode634`,
   `cssLabelSpace_isPauliLagrangian`, and

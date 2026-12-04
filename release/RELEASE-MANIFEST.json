@@ -34,9 +34,9 @@
         "sha256": "b03005e7ccb6036ce8bc6af96fdbe089cf4303cb60f013ccbfe09da12521be39"
       },
       {
-        "bytes": 315170,
+        "bytes": 315894,
         "path": "mds-css-transversal-groups.pdf",
-        "sha256": "b6cb4195b70c9e5cd65b6fbc08ac06e3792828a497763e7038660f7f31a727ae"
+        "sha256": "dbff3e68bcd8cdd0c75fe2aa9ae928f228e613925bf0787e906498137b5908d1"
       },
       {
         "bytes": 25429,
@@ -59,9 +59,9 @@
         "sha256": "134e64980c72dc9101cc00798d3d8148d1475dcffe4881de51405e3f2af679f9"
       },
       {
-        "bytes": 8590,
+        "bytes": 8942,
         "path": "sections/03-association.tex",
-        "sha256": "0bbce72ff60b006b5dfd6d2be41dfa4a5ea5b5fb9552e0d0902be6c611d8b488"
+        "sha256": "92fdafdab9ad5f265dda6691d7dda22fd324665f596c9298b9df4acffd62d6e9"
       },
       {
         "bytes": 30574,
@@ -94,9 +94,9 @@
         "sha256": "937218c855ae5dd511e7f1f398b80b25494e12a4faa334b6149e0f5521c993b1"
       },
       {
-        "bytes": 5200,
+        "bytes": 5509,
         "path": "sections/08-verification-boundary.tex",
-        "sha256": "f36afd89e90c38b41e84dcf6065789fca7dcc478cb4866379cff0a0d9389ca90"
+        "sha256": "b78cdcc72dfb1454afed22a82fe2e91486b4940e4b1d76c8bbaa76e8df8b7bbd"
       },
       {
         "bytes": 5757,
@@ -124,7 +124,7 @@
         "sha256": "bcf603247b8d41aeb43442879cd75760917c77dcdfac0b30c7773e695b4a4120"
       }
     ],
-    "tree_sha256": "f1f4af75b1777c7ccc61b462977c2863735608cd1fc440bf01ac0f3e90b76144"
+    "tree_sha256": "3679689b4c314dc52d75b13ee84fa6b6a19c6a96ca629555f173c00ca0e020de"
   },
   "formal_companion": {
     "artifacts": [
@@ -299,6 +299,11 @@
         "sha256": "4667bc14a4cac24a54148468bf139f84ede1053257157d3f17fd01878b46b274"
       },
       {
+        "bytes": 4999,
+        "path": "lean/RelativeConicArcs/AMELU/MarkedSystematicCodeEquivalence.lean",
+        "sha256": "427a8d1e582695f0388f22f731089aecc2ad7f7f5d50db517026cd0127d1c46a"
+      },
+      {
         "bytes": 18114,
         "path": "lean/RelativeConicArcs/AMELU/NonabelianExtensionInvariant.lean",
         "sha256": "9877d69b592b0d1ee0abe14870863984d5313989eb804695a788d29146fec4ee"
@@ -342,6 +347,11 @@
         "bytes": 2365,
         "path": "lean/RelativeConicArcs/AMELU/PrincipalMinorColumnSelection.lean",
         "sha256": "a222b4cde753a8e71b2a76a20b9edfa9e829694559b94775a5d9d597604eedfd"
+      },
+      {
+        "bytes": 4101,
+        "path": "lean/RelativeConicArcs/AMELU/PrincipalMinorReconstruction.lean",
+        "sha256": "bc724b1e28cea5ef70e66bc080450df57ed297dde767ccc18858019f598ec818"
       },
       {
         "bytes": 35945,
@@ -409,6 +419,11 @@
         "sha256": "ed4617d9d6295d0df4083cc83899099689d6559ff38978254a08a3ed2c49c1a3"
       },
       {
+        "bytes": 3563,
+        "path": "lean/RelativeConicArcs/AMELU/SystematicGaleRowCode.lean",
+        "sha256": "a6dfd41ecdcd628bae6ae5cb68a0132588820399cb7b2e6d1496ead5501c7473"
+      },
+      {
         "bytes": 3512,
         "path": "lean/RelativeConicArcs/AMELU/SystematicGeneratorMinors.lean",
         "sha256": "292885d6a56b2fdc1bdff9eb1e8880516f689843c670ab5f37ee9450665f2adb"
@@ -417,6 +432,11 @@
         "bytes": 4742,
         "path": "lean/RelativeConicArcs/AMELU/SystematicMDSRank.lean",
         "sha256": "5cbb3cdc9605e20ba869e159dabe9cc66adf3fbe2598986782165d6c4d90b962"
+      },
+      {
+        "bytes": 3661,
+        "path": "lean/RelativeConicArcs/AMELU/SystematicRowScaling.lean",
+        "sha256": "8d6070cc6c1774ca6f56c61f61024a53ab70bfc29ecf06d6c6792d0553625712"
       },
       {
         "bytes": 15570,
@@ -494,14 +514,14 @@
         "sha256": "3006156e4313495f52ee50c302d576d667ab1d40c396f90fbac9ccd1742d752e"
       },
       {
-        "bytes": 8279,
+        "bytes": 8819,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometry.lean",
-        "sha256": "81a7037abfb2321c6ce5618f380700b02ba0941d239fb21c3ba54aa9636ce791"
+        "sha256": "119c874b4bd79f68f7ef4528c41c9a96dd7417561140024a89c48f662898ac83"
       },
       {
-        "bytes": 9408,
+        "bytes": 10073,
         "path": "lean/RelativeConicArcs/Gates/MDSCSSTransversalGeometryAxioms.lean",
-        "sha256": "f36c1c91a37d7e3e0fb783e7a3062bcfb716f545fc5fd262b5ffe070d05e5a85"
+        "sha256": "2db5096f7e9fda6e9894d3dfda76434e6a2a601190f4b0ec32539a0910eb896b"
       },
       {
         "bytes": 24547,
@@ -549,6 +569,6 @@
         "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed"
       }
     ],
-    "tree_sha256": "ddc0c152b9c38b0feab1dd36a2da02893bb87036fc1af0d67fa62647f71bf4af"
+    "tree_sha256": "ed01d12e1f69d6661097552a59de3d94b64fd262efeb5ac30a58d854c190e825"
   }
 }

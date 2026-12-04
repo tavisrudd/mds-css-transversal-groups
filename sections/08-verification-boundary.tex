@@ -53,8 +53,13 @@ of all principal minors. Starting from the dimension and minimum distance
 of the systematic row code, Lean also proves \eqref{eq:association-cut-rank}.
 Its positivity on proper cuts gives irreducibility, and its value on cuts
 with at least two indices on each side verifies Loewy's rank hypothesis.
-Loewy's theorem supplies reconstruction from principal minors. The passage
-to quantum states uses the conductor argument and imported rigidity.
+With Loewy's reconstruction theorem supplied as a hypothesis, Lean then
+derives marked diagonal equivalence to the original row code or its
+orthogonal dual. Both deductions from diagonal similarity and the dual-code
+identity \eqref{eq:association-dual-code} are checked over an arbitrary
+field. The composed implication compares proportional tensors over that
+field. The common Frobenius twist and the passage to quantum states are
+handled in the text.
 Other checked results include cross-ratio normalization under scaling and
 field automorphisms, and principal-minor covariance under diagonal similarity
 and transpose. The Lean development formalizes the MDS--CSS dictionary, conductor dimension,
