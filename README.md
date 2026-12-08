@@ -1,6 +1,6 @@
 # Exact transversal logical groups of quantum MDS--CSS codes
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21766797-blue.svg)](https://doi.org/10.5281/zenodo.21766797)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21766797-blue.svg)](https://doi.org/10.5281/zenodo.21766797) · Originally published 2026-08-03 ([10.5281/zenodo.21766798](https://doi.org/10.5281/zenodo.21766798))
 
 This source tree contains *Exact Transversal Logical Groups of Quantum
 MDS--CSS Codes* and its paper-local verification package.
