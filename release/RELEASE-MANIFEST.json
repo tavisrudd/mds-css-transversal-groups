@@ -29,14 +29,14 @@
         "sha256": "49f98d78f6f6f0cdfb8c76f388398efa07f00419f29bdd6940d904ff2cb85a85"
       },
       {
-        "bytes": 5600,
+        "bytes": 5589,
         "path": "main.tex",
-        "sha256": "b03005e7ccb6036ce8bc6af96fdbe089cf4303cb60f013ccbfe09da12521be39"
+        "sha256": "3eeda1a0bde141f3618bd7bb9ca1426f49a4756139ec4fdbc586093c3deb29a5"
       },
       {
-        "bytes": 320758,
+        "bytes": 320748,
         "path": "mds-css-transversal-groups.pdf",
-        "sha256": "290ce8cdee92b15aef0e0ffd983ca6dcee6178a17a8a077871dda7939017b6da"
+        "sha256": "b6b4a6bf4f0d39daf0926d8da72f0f32a3ed738db2b0d42e8ed6d062f02540d5"
       },
       {
         "bytes": 25429,
@@ -124,7 +124,7 @@
         "sha256": "bcf603247b8d41aeb43442879cd75760917c77dcdfac0b30c7773e695b4a4120"
       }
     ],
-    "tree_sha256": "8e6257108d392d5f73da60e0db72935172b8275d9606e942136d55a1d821be15"
+    "tree_sha256": "531b6dab8023f3902954588d83a25f2e0fa3e340c5be266f045d0d77ee103d9c"
   },
   "formal_companion": {
     "artifacts": [

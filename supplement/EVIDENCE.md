@@ -7,7 +7,7 @@ single full replay command is
 python3 verify.py --replay
 ```
 
-It first checks the byte count and SHA-256 digest of every load-bearing file,
+It first checks the byte count and SHA-256 digest of every file the claims depend on,
 then invokes each generator with `--check`.  Each generator reconstructs its
 canonical JSON certificate in memory and requires byte-for-byte equality with
 the tracked certificate.  No randomness, floating point, network access, or

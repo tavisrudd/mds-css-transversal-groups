@@ -24,6 +24,6 @@ python3 verify.py --replay
 
 Both commands use only Python 3's standard library.  The full replay is
 deterministic and may take several minutes.  The manifest also includes the
-hash-pinned pencil-arithmetic module because it is a load-bearing input to the
-holonomy-completeness certificate, though it is not itself an adopted paper
+hash-pinned pencil-arithmetic module because the
+holonomy-completeness certificate uses it as an input, though it is not itself an adopted paper
 result.
