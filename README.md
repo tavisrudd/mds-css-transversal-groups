@@ -5,7 +5,7 @@
 This source tree contains *Exact Transversal Logical Groups of Quantum
 MDS--CSS Codes* and its paper-local verification package.
 
-[Read the paper (PDF).](mds-css-transversal-groups.pdf)
+[Read the paper (PDF).](https://tavisrudd.github.io/mds-css-transversal-groups/mds-css-transversal-groups.pdf)
 
 For an odd-prime linear `[2m,m,m+1]_q` MDS code, the paper proves that the
 code conductor `Cond(C,C⊥) = (C^(star 2))⊥` has dimension zero or one and that
