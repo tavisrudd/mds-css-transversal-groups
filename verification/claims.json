@@ -321,9 +321,10 @@
         "RelativeConicArcs.AMELU.q13_zFour_not_locallyUnitaryEquivalent_zTwelve"
       ],
       "evidence": [
-        "evidence/2026-07-23-ame-perfect-tensor-physics.json"
+        "evidence/2026-07-23-ame-perfect-tensor-physics.json",
+        "evidence/2026-12-23-transport-rank-replay.json"
       ],
-      "boundary": "The manuscript derives the two orbit sums from the transport double-coset theorem: over F_13, z=12 is the z=4/9 component and z=4 is off the divisor. The Lean terminal takes the two sums as inputs, and the certificate independently replays them."
+      "boundary": "The manuscript derives the two orbit sums from cor:transport-characteristics, whose counts hold at every regular parameter: over F_13, z=12 is the z=4/9 component and z=4 is off the divisor. The Lean terminal takes the two sums as inputs, and the certificate independently replays them."
     },
     {
       "label": "thm:fixed-copy-boundary",
@@ -337,7 +338,7 @@
     },
     {
       "label": "thm:transport-divisor",
-      "statement": "The reduced four-copy transport operator drops rank exactly on (z-2)(9z-4), with the two components merging in characteristic seven.",
+      "statement": "The reduced four-copy transport operator drops rank exactly on (z-2)(9z-4) at every regular parameter in every odd characteristic. Outside characteristic 7 the multiplicities at every regular point are 96 above z=2 and 192 above z=4/9; characteristic 3 has no regular point on either component.",
       "route": "lean-interface",
       "lean_terminals": [
         "RelativeConicArcs.AMELU.negativeSignedCyclePolynomial_factor",
@@ -357,9 +358,21 @@
       ],
       "evidence": [
         "evidence/2026-07-23-four-copy-cover-holonomy.json",
-        "evidence/2026-07-23-contraction-rank-drop-divisor.json"
+        "evidence/2026-07-23-contraction-rank-drop-divisor.json",
+        "evidence/2026-12-23-transport-determinant-factorization.json"
       ],
-      "boundary": "The manuscript proves the systematic rank bridge, gives explicit double-coset decompositions, and evaluates one representative determinant per coset. In Lean these enter as structure fields; the certificates independently replay them."
+      "boundary": "The manuscript proves the systematic rank bridge and rests the criterion and the multiplicities on the factorization of all 720 transport determinants proved with cor:transport-characteristics. The double cosets of lem:transport-double-cosets identify the assignments and carry no step of this proof. The determinants in the Lean records and in the four-copy certificate are those of the fixed systematic block with permuted copy actions; they agree with the manuscript operators up to units on the regular locus. In Lean these enter as structure fields; the certificates independently replay them."
+    },
+    {
+      "label": "cor:transport-characteristics",
+      "statement": "On the regular locus characteristic 3 has no rank-drop component, characteristic 5 loses only z=4/9, the two components merge in characteristic 7 with 288 assignments of rank 20, and both remain in every other odd characteristic. Components are taken over an algebraic closure. The multiplicities 96 and 192 of the components that are present hold at every regular point, and at every regular point on neither component all 720 assignments have rank 21.",
+      "route": "conceptual-with-independent-replay",
+      "lean_terminals": [],
+      "evidence": [
+        "evidence/2026-12-23-transport-determinant-factorization.json",
+        "evidence/2026-12-23-transport-rank-replay.json"
+      ],
+      "boundary": "The manuscript proves the corollary from a factorization of all 720 transport determinants over Z[y] with y=(t-1)^2/t, which it reduces to 17 printed determinants. The first certificate checks the factorization for every assignment. The second computes the ranks directly over the finite fields it lists."
     },
     {
       "label": "thm:h3-party-extension",

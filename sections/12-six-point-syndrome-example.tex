@@ -1,5 +1,5 @@
 \section{Syndrome geometry of a six-point example}
-\label{sec:six-point-example}
+\label{sec:six-point-example}\ReaderCites{RuddClebsch2026}
 
 This appendix changes from transversal gates to translated-state error
 geometry.  Its conic lies in an error-syndrome plane and must not be confused
@@ -10,7 +10,7 @@ in the pencil of Section~\ref{sec:pencil}: over \(\F_{11}\), the parameter
 dictionary.
 
 \begin{lemma}[Coset states and three-party syndrome charts]
-\label{lem:coset-syndrome-charts}
+\label{lem:coset-syndrome-charts}\uses{sec:dictionary}
 Let \(H\) be a rank-three parity-check matrix whose six columns form an
 arc, put \(C=\ker H\), and set
 \[
@@ -49,7 +49,7 @@ three coordinates.
 \end{proof}
 
 \begin{proposition}[Extremal \(X\)-syndrome conic]
-\label{prop:clebsch-x-syndrome}
+\label{prop:clebsch-x-syndrome}\uses{sec:six-point-example,sec:logical}
 Let \(H\) be a parity-check matrix whose columns are the Clebsch six-arc
 in \(\PP^2(\F_{11})\), put \(C=\ker H\), and write
 \[
@@ -68,7 +68,7 @@ transitive on the twelve rays with point stabilizer \(C_5\), and
 Nevertheless, the defining six-arc is nonconic, so the fixed-coordinate
 logical symplectic image of every encoder view is the split torus \(T\),
 not \(\mathrm{SL}_2(11)\).
-\end{proposition}
+\end{proposition}\ReaderCites{RuddClebsch2026}
 
 \begin{proof}
 Lemma~\ref{lem:coset-syndrome-charts} identifies minimum \(X\)-support
@@ -78,11 +78,11 @@ radius as three and the twelve projective maximum-distance syndromes with a
 nonsingular conic; it also gives the transitive \(C_{10}\times A_5\) action
 \cite[Proposition~6.2, Corollary~6.3, and Proposition~6.4]{RuddClebsch2026}.
 Finally, the defining arc is non-GRS and hence nonconic.  The last assertion
-is therefore Theorem~\ref{thm:logical-phase} at \(q=11\).
+is therefore Theorem~\ref{thm:logical-phase} at \(q=11\).\uses{lem:coset-syndrome-charts,thm:logical-phase}
 \end{proof}
 
 \begin{remark}[Error symmetry without fixed-coordinate duality]
-\label{rem:clebsch-x-syndrome-boundary}
+\label{rem:clebsch-x-syndrome-boundary}\uses{prop:clebsch-x-syndrome,thm:lu-lc-rigidity}
 The one-per-support statement means that the same extremal translated state
 can be created by a minimum \(X\)-operator on either side of every balanced
 \(3\mid3\) cut.  The conic belongs to the \(X\)-error syndrome plane; it
@@ -99,7 +99,7 @@ statement: every product-unitary intertwiner from this tensor to a stabilizer
 AME tensor is Clifford factor by factor.
 \end{remark}
 
-\begin{remark}[Coordinate permutations]
+\begin{remark}[Coordinate permutations]\label{rem:syndrome-coordinate-permutations}\uses{thm:h3-party-extension,thm:diagonal-isodual-transversal-group}
 For this icosahedral family, Theorem~\ref{thm:h3-party-extension} identifies
 the larger realized coordinate image as \(S_5\).  Odd coordinate motion
 inverts the fixed split torus \(T\).  This party-moving symmetry is separate

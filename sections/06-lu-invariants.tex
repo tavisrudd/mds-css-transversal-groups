@@ -26,7 +26,7 @@ families, and a dense open subset is what remains after excluding the common
 zero locus of finitely many nonzero polynomial conditions.  Thus
 ``generically constant'' means constant away from such rank-jump conditions.
 
-\begin{proposition}[Generic constancy of fixed-copy invariants]\label{thm:fixed-copy-boundary}
+\begin{proposition}[Generic constancy of fixed-copy invariants]\label{thm:fixed-copy-boundary}\uses{sec:invariants,eq:permutation-contraction,eq:equal-phase-css-state}
 Fix \(r\) and a field \(k\) of cardinality \(q\), which is also the local
 Hilbert-space dimension under the code--state dictionary.  Fix an
 irreducible reduced parameter variety \(X\) over \(k\), and a regular
@@ -39,7 +39,7 @@ linear combinations.  After evaluating the states as vectors in
 scalar LU-invariant of bidegree \((r,r)\) is generically constant in this
 sense.  For a reducible family, the statement holds separately on each
 irreducible component.
-\end{proposition}
+\end{proposition}\ReaderCites{CollinsSniady2006}
 
 \begin{proof}
 Formula~\eqref{eq:permutation-contraction} depends only on the rank of a
@@ -53,10 +53,10 @@ first fundamental theorem for unitary invariants says that local
 copy-permutation diagrams span the bidegree-\((r,r)\) invariants; when the
 local Hilbert-space dimension \(q\) is at least \(r\), there are no
 additional dimension relations among these diagrams
-\cite[Section~2]{CollinsSniady2006}.
+\cite[Section~2]{CollinsSniady2006}.\uses{eq:permutation-contraction}
 \end{proof}
 
-\begin{remark}[Finite-field points]
+\begin{remark}[Finite-field points]\label{rem:finite-field-points}\uses{thm:fixed-copy-boundary}
 The dense open subscheme \(U\) need not contain a \(k\)-rational point.  If
 \(U(k)=\varnothing\), the corresponding pointwise statement over the finite
 field is vacuous; the geometric generic-rank statement remains valid.

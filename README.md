@@ -45,8 +45,8 @@ self-association of the six-arc and hence the conic boundary.  On an explicit no
 degree-eight quotient classifies projective and monomial-code equivalence over
 odd fields and local-Clifford and local-unitary equivalence over odd prime powers up to
 Frobenius.  A separate worked example distinguishes error-syndrome geometry from
-the parity-check conic criterion.  Orbit and double-coset lemmas replace the
-largest finite searches in the pencil and transport arguments; exact
+the parity-check conic criterion.  An orbit lemma and a factorization of the
+transport determinants replace the largest finite searches; exact
 certificates independently replay the remaining six-point calculations.  The all-length
 multiplier and group theorems are conceptual.
 
@@ -85,9 +85,8 @@ push, deposit, and submission remain author decisions.
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
-Anthropic Claude. Under the author's direction, the systems assisted
-with proof exploration, literature research, symbolic and finite computation,
-code and formal-proof development, verification, and manuscript drafting and
-revision. The author checked the resulting arguments, computations, code, and
-cited sources, reviewed and edited all AI-assisted material, and assumes
-responsibility for all content.
+Anthropic Claude. Under the author's direction, the systems assisted with proof
+exploration, literature research, exact computation, verification, and
+manuscript drafting and revision. The author checked the resulting arguments,
+computations, code, and cited sources, reviewed and edited all AI-assisted
+material, and assumes responsibility for all content.

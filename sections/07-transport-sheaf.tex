@@ -1,12 +1,13 @@
 \section{Transport calculation for the four-copy witness}\label{sec:transport}
 
-We now explain the rank jump behind \eqref{eq:q13-values}.  Fix the six copy
+\ReaderScope{passage:cover}{The four-sheeted cover}We now explain the rank jump behind \eqref{eq:q13-values}.  Fix the six copy
 permutations
 \[
 \boldsymbol\sigma=(1,(03)(12),(23),(02)(13),(01)(23),(021)).
 \]
 Let \(V\) be the three-dimensional message space and let
-\(g_i:V\to k\) be the six coordinate covectors.  Form a bipartite
+\(g_1,\ldots,g_6:V\to k\) be the six coordinate covectors, numbered as the
+coordinates of the code.  Form a bipartite
 four-sheeted cover with vertices \(L_a,R_b\), \(0\leq a,b<4\), and a
 color-\(i\) edge from \(L_a\) to \(R_{\sigma_i(a)}\).  Put \(V\) at each
 vertex and \(k\) at each edge, using \(g_{\eta(i)}\) as both restriction
@@ -15,11 +16,12 @@ system: each edge equation requires the vertex data at its two ends to agree
 after applying the corresponding coordinate functional.  A solution is a tuple
 \((x_a,y_b)\in V^8\) satisfying
 \begin{equation}\label{eq:transport-section}
- g_{\eta(i)}(x_a-y_{\sigma_i(a)})=0 .
+ g_{\eta(i)}(x_a-y_{\sigma_i(a)})=0
 \end{equation}
 on all \(24\) edges.  The three-dimensional constant-section space is
-always present.  Gauging it away leaves the \(24\)-by-\(21\) matching
-matrix in \eqref{eq:permutation-contraction}.
+always present.  Gauging it away, by setting one of the \(y_b\) to
+zero, leaves a \(24\)-by-\(21\) matching matrix with the same rank as the system in
+\eqref{eq:permutation-contraction}.\ReaderScopeEnd
 
 Let \(U=k^4/k(1,1,1,1)\), and let \(\rho_i\) be the action of
 \(\sigma_i\) on \(U\).  For each \(\eta\), the MDS property makes
@@ -42,30 +44,62 @@ a=-2(t-1)^2,&b=-(t^2-t+1),\\
 c=-(t^2-3t+1),&d=-2(t-1).
 \end{array}
 \]
-If \(Y_k\in U\) are the three free copy vectors, then
-\eqref{eq:transport-section} reduces
-to the \(9\)-by-\(9\) block transport operator
+The \(9\)-by-\(9\) block transport operator on \(U^3\) is
 \begin{equation}\label{eq:transport-operator}
  \widetilde T_\eta
  =\bigl((\widetilde Q_\eta)_{ik}(\rho_i-\rho_{3+k})\bigr)_{i,k=0}^2.
 \end{equation}
-The dimension identity
+\ReaderScope{passage:rank-bridge}{The rank bridge}Let \(G(t)\) be the generator matrix of \(C_t\) with columns
+\(g_1,\ldots,g_6\).  For a permutation \(\pi\) that sends colors to
+coordinates, put \((\pi\boldsymbol\sigma)_i=\sigma_{\pi^{-1}(i)}\), as in the
+proof of Theorem~\ref{thm:q13-lu}.  Then \(M_{\pi\boldsymbol\sigma}(G(t))\) is
+the system \eqref{eq:transport-section} with \(\eta=\pi\), and over the field
+\(k\)
 \begin{equation}\label{eq:transport-rank-bridge}
  21-\rank M_{\pi\boldsymbol\sigma}(G(t))
-   =9-\rank\widetilde T_\eta
+   =9-\rank\widetilde T_\eta .
 \end{equation}
-holds over the field \(k\), where \(\eta=\pi\) in the convention of
-Section~\ref{sec:invariants}.  It follows by quotienting the
-three-dimensional constant-section kernel and then eliminating the three
-free systematic coordinates.  Multiplying the resulting operator by
-the unit \(2(t-1)\) does not change its rank.  All steps are invertible
-on the regular non-GRS six-arc locus.
 
-The remaining calculation has an internal group symmetry.  The next lemma
-reduces the \(720\) coordinate assignments to four double cosets for each
-rank-drop question.  Cycles act on the coordinate labels \(1,\ldots,6\).
+To prove this, let \(\mathcal O\) be a commutative ring in which \(2\) and the
+\(3\)-by-\(3\) minors of the matrix \((g_1,\ldots,g_6)\) are invertible.  Here
+\(\mathcal O=k\), and another ring is used below.  For \(0\leq k<3\) put
+\[
+ X_k=\bigl(g_{\eta(3+k)}(x_a)\bigr)_a,\qquad
+ Y_k=\bigl(g_{\eta(3+k)}(y_b)\bigr)_b
+\]
+in \(\mathcal O^4\).  These vectors are coordinates for all unknowns.  Let
+\(P_i\) act on \(\mathcal O^4\) by \((P_iY)_a=Y_{\sigma_i(a)}\); it induces
+\(\rho_i\) on \(U=\mathcal O^4/\mathcal O(1,1,1,1)\).  The equations of the colors
+\(3,4,5\) are \(X_k=P_{3+k}Y_k\), and they eliminate the twelve entries of the
+\(X_k\) with pivots \(1\).  By \eqref{eq:transport-systematic}, the equations of
+the colors \(0,1,2\) become
+\[
+ \sum_{k=0}^2(Q_\eta)_{ik}(P_{3+k}-P_i)Y_k=0\qquad(0\leq i<3).
+\]
+Since \(4\) is invertible, \(\mathcal O^4\) is the direct sum of the constant
+vectors and the vectors of coordinate sum zero, and the second summand maps
+isomorphically to \(U\).  Each \(P_{3+k}-P_i\) vanishes on the constant vectors
+and takes values of coordinate sum zero.  Hence invertible row and column
+operations over \(\mathcal O\) turn the \(24\)-by-\(24\) system into the block sum
+of an identity matrix of size \(12\), the operator
+\(\bigl((Q_\eta)_{ik}(\rho_i-\rho_{3+k})\bigr)\) and a zero matrix of size
+\(3\).  Over \(k\) the second block is \(\widetilde T_\eta\) divided by the unit
+\(2(t-1)\).  So the system has rank \(12+\rank\widetilde T_\eta\), which is
+\eqref{eq:transport-rank-bridge}.\ReaderScopeEnd
 
-\begin{lemma}[Double-coset reduction]\label{lem:transport-double-cosets}
+The assignments that drop rank form double cosets in \(S_6\), which the next
+lemma describes.  Its rank statement rests on the determinant factorization in
+the proof of Corollary~\ref{cor:transport-characteristics}, and that proof does
+not use the lemma.
+
+An assignment \(\eta\) sends colors to coordinates.  In the lemma and its proof
+the colors \(0,\ldots,5\) are renumbered \(1,\ldots,6\), so that \(\eta\) is a
+permutation of \(1,\ldots,6\).  The cycle \((456)\) sends \(4\) to \(5\), \(5\) to
+\(6\) and \(6\) to \(4\), and products are composed from right to left.  A word
+such as \(123564\) lists the values of \(\eta\) in order, so that
+\(123564=(456)\).
+
+\begin{lemma}[Double cosets of rank drop]\label{lem:transport-double-cosets}\uses{sec:pencil,eq:regular-pencil-locus,sec:transport,eq:transport-operator}
 Define
 \[
 \begin{aligned}
@@ -77,56 +111,78 @@ K_a&=\langle(36),(23)(46),(15)\rangle.
 \]
 Then \((|H_s|,|K_s|)=(24,48)\) and
 \((|H_a|,|K_a|)=(48,16)\).  The signed double cosets
-\[
- H_s\backslash S_6/K_s
- \quad\text{have representatives}\quad
- 1,(56),(456),(235)
-\]
-have sizes \(192,192,288,48\), respectively.  The axial double cosets
-\[
- H_a\backslash S_6/K_a
- \quad\text{have representatives}\quad
- 1,(456),(2345),(235)
-\]
-have sizes \(384,192,96,48\), respectively.
+\(H_s\backslash S_6/K_s\) have representatives \(1,(56),(456),(235)\) and sizes
+\(192,192,288,48\), in this order.  The axial double cosets
+\(H_a\backslash S_6/K_a\) have representatives \(1,(456),(2345),(235)\) and sizes
+\(384,192,96,48\), in this order.
 
-At a generic point of \(3B-2A=0\), the reduced transport operator has rank
-eight exactly on \(H_sK_s\).  At a generic point of \(3B+2A=0\), it has
-rank eight exactly on \(H_s(56)K_s\).  At a generic point of
-\(B^2-2A^2=0\), it has rank eight exactly on
-\(H_a(2345)K_a\).  On all other double cosets its rank is nine.
+Suppose that the characteristic is not \(7\).  At every point of \(\mathcal U\)
+with \(3B-2A=0\), the transport operator \(\widetilde T_\eta\) has rank eight
+exactly for \(\eta\in H_sK_s\).  At every point with \(3B+2A=0\), it has rank eight
+exactly for \(\eta\in H_s(56)K_s\).  At every point with \(B^2-2A^2=0\), it has rank
+eight exactly for \(\eta\in H_a(2345)K_a\).  At each of these points it has rank
+nine for every other assignment.
 \end{lemma}
 
 \begin{proof}
-The displayed generators act on \(\widetilde T_\eta\) by invertible row and
-column operations on the indicated divisor, so rank is constant on the
-corresponding double cosets.  Multiplying the generators gives subgroup
-orders \(24,48,48,16\).  Their intersections at the listed representatives
-have orders \(6,6,4,24\) in the signed case and \(2,4,8,16\) in the axial
-case.  The formula
+Multiplying the generators shows that \(H_a\) is the stabilizer of the
+partition \(12|34|56\) of the coordinates, that \(K_s\) is the stabilizer of the
+partition \(15|24|36\) of the colors, and that
+\(K_a\) consists of the elements of \(K_s\) preserving the block \(15\).  An
+element of \(H_a\) lies in \(H_s\) exactly when its sign equals the sign of the
+permutation it induces on the three blocks.  This gives the orders
+\(24,48,48,16\).  The intersections \(H\cap rKr^{-1}\) at the listed
+representatives \(r\) have orders \(6,6,4,24\) in the signed case and
+\(2,4,8,16\) in the axial case, so the formula
 \[
  |HrK|=|H||K|/|H\cap rKr^{-1}|
 \]
-therefore gives the displayed sizes; in each case the four sizes sum to
-\(|S_6|=720\), so the lists are exhaustive.
+gives the displayed sizes.  The double cosets of \(1\) and \((56)\) are distinct
+by the last part of the proof, and all others in one list differ in size.  In
+each case the four sizes sum to \(|S_6|=720\), so the lists are exhaustive.
 
-It remains to evaluate one \(9\)-by-\(9\) operator per double coset.  Using
-\(a=b+c\), \(d^2=-2a\), \(A=a(c-b)\), and \(B=bc\), fraction-free
-elimination gives, at the three rank-dropping representatives,
+For the rank statement, let \(F_-\), \(F_+\) and \(F_0\) be the sets of assignments
+with factor \(f_-\), \(f_+\) and \(f_0\) in \eqref{eq:transport-factorization}.
+They have \(192\), \(192\) and \(96\) elements.  The proof of
+Corollary~\ref{cor:transport-characteristics} shows that an assignment has rank
+eight at a point of \(\mathcal U\) exactly when its factor vanishes there, and
+that no two of \(f_-,f_+,f_0\) vanish together outside characteristic \(7\).
+Hence the assignments of rank eight are those of \(F_-\), \(F_+\) and \(F_0\) on the
+three divisors, respectively, and it remains to identify these sets.
+
+Let \(\Lambda\) and \(\mathrm K\) be the groups in that proof.  There the colors
+are numbered \(0,\ldots,5\), and \(\mathrm K\) is generated by \((04)\) and
+\((13)\).  In the present numbering \(\mathrm K=\langle(15),(24)\rangle\), so
+\(\mathrm K\leq K_a\leq K_s\).  Moreover \(\Lambda\leq H_a\).  The subgroup
+\(\Lambda_0=\Lambda\cap H_s=\langle(12)(34),(12)(56),(3546)\rangle\) has order
+eight.  Its elements belong to the substitutions \(y\mapsto y\) and
+\(y\mapsto-y^{-1}\), which fix \(f_-\) up to units.  In the table at the end of that
+proof, consider the six sets \(\Lambda\eta\mathrm K\) with factor \(f_-\) or
+\(f_+\).  Since \(\Lambda=\Lambda_0\cup(12)\Lambda_0\) and \((12)\) exchanges
+\(F_-\) with \(F_+\), the set \(F_-\) is the union of the six sets
+\(\Lambda_0\eta\mathrm K\) of the representatives with factor \(f_-\).  These
+representatives lie in \(H_sK_s\), because
 \[
 \begin{aligned}
-\det\widetilde T_1&=64d^3AB(3B-2A),\\
-\det\widetilde T_{(56)}&=64d^3AB(3B+2A),\\
-\det\widetilde T_{(2345)}&=64d^3A(B^2-2A^2).
+156234&=(3645)\,(24),&156342&=(3546)\,(2346),&561234&=(153)(264),\\
+516324&=(3645)\,(1452),&516432&=(3546)\,(134562),&561423&=(1526)\,(36),
 \end{aligned}
 \]
-The representative determinants on the other double cosets are nonzero
-modulo the corresponding factor.  A nonzero \(8\)-minor remains on each of
-the three components, so every stated rank drop is exactly from nine to
-eight.
+with the first factor in \(H_s\) and the second in \(K_s\); the third word lies in
+\(H_s\).  So \(F_-\subseteq H_sK_s\), and both sets have \(192\) elements.  The
+permutation \((56)\) normalizes \(H_s\) and exchanges \(F_-\) with \(F_+\).  Hence
+\(F_+=(56)H_sK_s=H_s(56)K_s\).  In the same way \(F_0\) is the union of the three
+sets \(\Lambda\eta\mathrm K\) of the representatives with factor \(f_0\).  With
+\(r=(2345)\),
+\[
+ 156324=(35)(46)\,r,\qquad 312546=(13)(24)\,r,\qquad
+ 315642=(1324)\,r\,(2346),
+\]
+so \(F_0\subseteq H_a(2345)K_a\), and both sets have \(96\)
+elements.\uses{sec:transport,eq:transport-factorization,cor:transport-characteristics}
 \end{proof}
 
-\begin{theorem}[Transport rank-drop locus]\label{thm:transport-divisor}
+\begin{theorem}[Transport rank-drop locus]\label{thm:transport-divisor}\uses{sec:pencil,eq:regular-pencil-locus,sec:transport,eq:transport-section,eq:transport-rank-bridge}
 For a parameter on the regular odd non-GRS pencil, there exists a coordinate
 assignment \(\eta\in S_6\) for which the transport system
 \eqref{eq:transport-section} has a nonconstant
@@ -138,35 +194,108 @@ or equivalently
 \begin{equation}\label{eq:transport-divisor}
  (z-2)(9z-4)=0.
 \end{equation}
-At a generic point above \(z=2\), exactly \(96\) coordinate assignments have
-rank \(20\); at a generic point above \(z=4/9\), exactly \(192\) do.
+Suppose that the characteristic is not \(7\).  At every regular point above
+\(z=2\), exactly \(96\) coordinate assignments have rank \(20\); at every regular
+point above \(z=4/9\), in characteristic other than \(3\), exactly \(192\) do.
 Every other assignment has rank \(21\).
 \end{theorem}
 
 \begin{proof}
-Lemma~\ref{lem:transport-double-cosets} shows that the only generic rank-drop
-components are \(3B\pm2A=0\) and \(B^2-2A^2=0\).  The first two are the two
-sheets \(B/A=\mp2/3\) above \(z=4/9\), and each supports \(192\) coordinate
-assignments.  The last is \(z=2\) and supports \(96\) assignments.  The
-nonzero \(8\)-minors make every reduced kernel one-dimensional.
-Equation~\eqref{eq:transport-rank-bridge} turns these kernels into rank
-\(20\) of the matching matrix and gives rank \(21\) everywhere else.
+The theorem follows from Corollary~\ref{cor:transport-characteristics}, whose
+proof rests on the factorization \eqref{eq:transport-factorization} and uses
+neither this theorem nor Lemma~\ref{lem:transport-double-cosets}.  In every odd
+characteristic and at every point of \(\mathcal U\), it shows that some assignment
+has rank \(20\) exactly when \eqref{eq:transport-divisor} holds, and that all
+other assignments have rank \(21\).  By \eqref{eq:transport-rank-bridge}, rank
+\(20\) means that a nonconstant section exists.  Outside characteristic \(7\) the
+corollary also gives the counts \(96\) and
+\(192\).\uses{cor:transport-characteristics,eq:transport-rank-bridge}
 \end{proof}
 
 The exceptional arithmetic belongs to this detector, not to
 Theorem~\ref{thm:lu-lc-rigidity}.
 
-\begin{corollary}[Exceptional characteristics]\label{cor:transport-characteristics}
-On the regular locus, characteristic \(3\) has no rank-drop component.  In
+\begin{corollary}[Exceptional characteristics]\label{cor:transport-characteristics}\uses{sec:pencil,eq:regular-pencil-locus,sec:transport}
+Call the loci \(z=2\) and \(z=4/9\) in \(\mathcal U\) the rank-drop components,
+taken over an algebraic closure; over a given field a component may have no
+point.  On the regular locus, characteristic \(3\) has no rank-drop component.  In
 characteristic \(5\), only the \(z=4/9\) component disappears, because it is
 GRS.  In characteristic \(7\), the two components merge; exactly \(288\)
-assignments then have rank \(20\), and the remaining \(432\) have rank
-\(21\).  In every other odd characteristic the two components and their
-generic multiplicities remain as in Theorem~\ref{thm:transport-divisor}.
+assignments then have rank \(20\) at every point of \(\mathcal U\) on the merged
+component, and the remaining \(432\) have rank \(21\).  In every other odd
+characteristic the two components are present and disjoint.  In every odd
+characteristic other than \(7\), exactly \(96\) assignments have rank \(20\) at
+every point with \(z=2\), exactly \(192\) at every point of the component
+\(z=4/9\), and all others have rank \(21\).  At every point of \(\mathcal U\) on
+neither component, all \(720\) assignments have rank \(21\).
 \end{corollary}
 
 \begin{proof}
-The identity \(4B^2+A^2=4G^2\) specializes to
+We factor every transport determinant in the coordinate \(y=(t-1)^2/t\) of
+Section~\ref{sec:pencil}.  On the regular locus \(z\) is unramified over the
+\(y\)-line, so all zeros of these determinants are simple there, and a simple
+zero lowers the rank by exactly one.
+
+\emph{The coordinate \(y\).}  Since \(t^2-t+1=t(y+1)\) and
+\(t^2-3t+1=t(y-1)\),
+\[
+ A=-4t^2y,\qquad B=t^2(y^2-1),\qquad G=t^2(y^2+1).
+\]
+Thus \(t\ne0\) lies in \(\mathcal U\) exactly when
+\(y(y^2-1)(y^2+1)\ne0\).  Because \((a,b,c)=-t(2y,y+1,y-1)\), rescaling the
+six coordinate covectors turns them into the columns
+\begin{equation}\label{eq:transport-linear-generator}
+ (g_1,\ldots,g_6)=
+ \begin{pmatrix}
+  2y&2y&1&1&0&0\\
+  y+1&y-1&1&0&1&0\\
+  y-1&y+1&1&0&0&1
+ \end{pmatrix}.
+\end{equation}
+Let \(T_\eta\) be the operator \eqref{eq:transport-operator} formed from these
+columns, without the factor \(2(t-1)\).  The rescaling multiplies block rows
+and block columns by units, so \(\rank\widetilde T_\eta\) at \(t\) equals
+\(\rank T_\eta\) at \(y\).  Every \(3\)-by-\(3\) minor of
+\eqref{eq:transport-linear-generator} is, up to sign, one of
+\(1,2,2y,4y,y+1,y-1\).  Hence \(T_\eta\) has entries in the ring
+\[
+ R=\mathbb Z\bigl[y,\tfrac12,\tfrac1{y(y^2-1)(y^2+1)}\bigr],
+\]
+whose inverted elements vanish at no point of \(\mathcal U\).
+
+\emph{The factorization.}  Put
+\[
+ f_-=3y^2+8y-3,\qquad f_+=3y^2-8y-3,\qquad f_0=y^4-34y^2+1,
+\]
+so that \(3B\mp2A=t^2f_\mp\) and \(B^2-2A^2=t^4f_0\).  We show at the end of
+the proof that for every \(\eta\in S_6\)
+\begin{equation}\label{eq:transport-factorization}
+ \det T_\eta=u_\eta f_\eta,\qquad u_\eta\in R^\times,\qquad
+ f_\eta\in\{1,f_-,f_+,f_0\},
+\end{equation}
+and that the four values of \(f_\eta\) occur for \(240\), \(192\), \(192\) and
+\(96\) assignments, respectively.
+
+\emph{The rank at a zero.}  From \(z=(y-y^{-1})^2/16\),
+\[
+ f_-f_+=16y^2(9z-4),\qquad f_0=16y^2(z-2),\qquad
+ \frac{dz}{dy}=\frac{(y^2-1)(y^2+1)}{8y^3}.
+\]
+Let \(k\) be a field of characteristic other than two, let \(t\in k\) be a point of
+\(\mathcal U\), and let \(y_0\in k\) be its \(y\)-coordinate.  The derivative does not
+vanish at \(y_0\).  Hence \(z-2\) has at most a simple zero there, and so does
+\(9z-4\), which is the constant \(-4\) in characteristic \(3\).  By
+\eqref{eq:transport-factorization}, \(\det T_\eta\) vanishes at \(y_0\) to
+order at most one.  Over the principal ideal domain \(k[y]_{(y-y_0)}\), the
+matrix \(T_\eta\) is equivalent to a diagonal matrix, and at most one diagonal
+entry can vanish at \(y_0\).  Its rank at \(y_0\) is therefore eight if
+\(f_\eta(y_0)=0\) and nine otherwise.  By \eqref{eq:transport-rank-bridge},
+at every point of \(\mathcal U\) the assignments of rank \(20\) are exactly
+those with \(f_\eta(y_0)=0\), and all others have rank \(21\).  If
+\((z-2)(9z-4)\ne0\) at the point, then \(f_-\), \(f_+\) and \(f_0\) do not
+vanish there, and all \(720\) assignments have rank \(21\).
+
+\emph{The characteristics.}  The identity \(4B^2+A^2=4G^2\) specializes to
 \[
 \begin{aligned}
 \operatorname{char}k=3:&\quad
@@ -176,17 +305,100 @@ B^2-2A^2=G^2,\qquad 9B^2-4A^2=-A^2;\\
 9B^2-4A^2=2(B^2-2A^2).
 \end{aligned}
 \]
-The regular-locus exclusions give the first two claims.  In characteristic
-\(7\), the disjoint \(96\)- and \(192\)-element double cosets of
-Lemma~\ref{lem:transport-double-cosets} give the stated histogram.  The only
-other primes in the resultants of the representative determinants with the
-excluded boundary factors are \(11,13,41\); direct reduction of the displayed
-nonzero \(8\)-minors shows that these cause ramification but no further rank
-drop.
+The regular-locus exclusions show that neither component is present in
+characteristic \(3\) and that \(z=4/9\) is absent in characteristic \(5\).
+Otherwise a component is present over the algebraic closure.  Indeed
+\(f_-f_+\) takes the values \(9,-64,100\) and \(f_0\) the values
+\(1,-32,36\) at \(y=0\), \(y=\pm1\), \(y^2=-1\), so a zero of either is regular
+as soon as the characteristic exceeds \(5\), and a zero of \(f_0\) also in
+characteristic \(5\).
+
+At a regular point \(f_-\) and \(f_+\) do not both vanish, since
+\(f_--f_+=16y\).  Hence \(192\) assignments have rank \(20\) above \(z=4/9\)
+and \(96\) above \(z=2\).  The two values of \(z\) agree only if \(14=0\) in
+\(k\).  In characteristic \(7\) the two disjoint sets of assignments together
+give \(96+192=288\).
+
+\emph{Ramification in \(t\).}  The derivative \(dy/dt=1-t^{-2}\) vanishes on
+\(\mathcal U\) only at \(t=-1\), where \(y=-4\) and
+\[
+ 9z-4=\frac{7\cdot11\cdot13}{2^8},\qquad z-2=-\frac{7\cdot41}{2^8}.
+\]
+So in characteristics \(7,11,13,41\), and in no others, a component passes
+through \(t=-1\) and its equation in \(t\) has a double zero there.  The
+argument above uses \(y\) and applies at this point without change.
+
+\emph{Proof of \eqref{eq:transport-factorization}.}  Two groups reduce the
+\(720\) determinants to \(17\).  The first acts on the coordinate labels.  Up
+to nonzero scalars, linear maps of \(V^*\) and a substitution for \(y\) permute
+the columns of \eqref{eq:transport-linear-generator} as follows, where
+\(e_1,e_2,e_3\) are its last three columns:
+\[
+\begin{array}{c|c|c}
+\text{permutation}&\text{linear map}&\text{substitution}\\ \hline
+(12)&\text{identity}&y\mapsto-y\\
+(12)(56)&e_1\mapsto e_1,\ e_2\mapsto e_3,\ e_3\mapsto e_2&y\mapsto y\\
+(12)(34)&e_1\mapsto e_1+e_2+e_3,\ e_2\mapsto-e_2,\ e_3\mapsto-e_3&y\mapsto y\\
+(35)(46)&e_1\mapsto-e_3,\ e_2\mapsto e_1+e_2+e_3,\ e_3\mapsto-e_1&y\mapsto y^{-1}
+\end{array}
+\]
+These permutations generate a group \(\Lambda\) of order \(16\).  Replacing
+\(\eta\) by \(\lambda\eta\) with \(\lambda\in\Lambda\) changes \(\det T_\eta\)
+by a unit of \(R\) and the substitution belonging to \(\lambda\).  Up to units,
+\(y\mapsto-y\) and \(y\mapsto y^{-1}\) each exchange \(f_-\) with \(f_+\) and
+fix \(f_0\).
+
+The second group acts on the colors, numbered \(0,\ldots,5\) in this proof.  With
+\(\alpha=(01)\) and \(\kappa=(13)\), or \(\alpha=(0213)\) and
+\(\kappa=(04)\), one has
+\[
+ \sigma_{\kappa(i)}=\alpha\sigma_i^{-1}\alpha\qquad(0\leq i\leq5).
+\]
+Hence each \(\kappa\) comes from a relabeling of the four-sheeted cover that
+interchanges the vertices \(L_a\) and \(R_b\).  Replacing \(\eta\) by
+\(\eta\kappa\) therefore permutes, up to signs, the equations and unknowns of
+\eqref{eq:transport-section}.  The proof of \eqref{eq:transport-rank-bridge}
+applies with \(\mathcal O=R\) and the columns
+\eqref{eq:transport-linear-generator}, whose \(3\)-by-\(3\) minors are units of
+\(R\).  It turns the system into the block sum of an identity matrix, \(T_\eta\)
+and a zero matrix of size \(3\).  The \(21\)-by-\(21\) minors of the system
+therefore generate the ideal \((\det T_\eta)\), and \(\det T_\eta\) changes only
+by a unit.  The two
+permutations \(\kappa\) generate a group \(\mathrm K\) of order four.
+
+Write \(\eta\) as the word \(\eta(0)\ldots\eta(5)\) of the coordinates assigned
+to the six colors.  The \(17\) sets \(\Lambda\eta\mathrm K\) of the following
+representatives are disjoint, and their sizes sum to \(720\).  The table is a
+finite computation: it consists of the \(17\) sets and of one determinant of a
+\(9\)-by-\(9\) matrix over \(R\) for each, given up to sign.  It is replayed by
+\texttt{2026-12-23-transport-\allowbreak determinant-\allowbreak factorization.py}
+in the directory \texttt{evidence} of the supplement.
+\[
+\begin{array}{ccl@{\qquad\qquad}ccl}
+\eta&|\Lambda\eta\mathrm K|&\pm\det T_\eta&
+\eta&|\Lambda\eta\mathrm K|&\pm\det T_\eta\\ \hline\\[-2.2ex]
+156234&64&2^2y(y^2-1)f_-&123564&64&2^{10}y^2(y^2-1)\\
+156342&64&2^2y(y^2-1)f_-&561342&32&2^4y^2(y^2-1)\\
+561234&64&2^2y(y^2-1)f_-&132456&32&2^{12}y^3\\
+516324&64&2^4y^2f_-&516234&32&2^6y^3\\
+516432&64&2^4y^2f_-&354612&32&y^{-3}\\
+561423&64&2^4y^2f_-&135426&16&2^{10}y(y-1)^{-6}(y^2+1)^2\\
+156324&32&2^2yf_0&315246&16&2^{10}y(y-1)^{-6}(y^2+1)^2\\
+312546&32&2^8yf_0&351642&16&2^{10}y(y-1)^{-6}(y^2+1)^2\\
+315642&32&2^8y(y-1)^{-6}f_0&&&
+\end{array}
+\]
+This proves \eqref{eq:transport-factorization}.  The factor \(f_0\) belongs to
+\(3\cdot32=96\) assignments and the factor \(1\) to \(240\).  In the first six
+sets left multiplication by \((12)\) exchanges the assignments with factor
+\(f_-\) and those with factor \(f_+\), so each factor belongs to
+\(6\cdot32=192\).\uses{sec:transport,eq:transport-section,eq:transport-operator,eq:transport-rank-bridge,sec:pencil,eq:regular-pencil-locus}
 \end{proof}
 
-The paper-local certificate independently replays the representative
-determinants and their reductions.
+The paper-local certificates check \eqref{eq:transport-factorization} for each
+of the \(720\) assignments and, by a separate method, the ranks of the matching
+matrix over finite fields, including the point \(t=-1\) in characteristics
+\(7,11,13,41\).
 
 The divisor records where one scalar contraction changes rank.  It is
 not an LU-orbit boundary and, by

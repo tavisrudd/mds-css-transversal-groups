@@ -8,7 +8,7 @@ Section~\ref{sec:pencil}; the formulas below make that reduction auditable.
 \subsection{The projective quotient}
 
 \begin{proposition}[Residual orbit and bracket recovery]
-\label{prop:pencil-projective-recovery}
+\label{prop:pencil-projective-recovery}\uses{sec:pencil,eq:regular-pencil-locus}
 For \(t,u\in\mathcal U\), equality \(z(t)=z(u)\) holds exactly when
 \(y(u)\in\{\pm y(t)^{\pm1}\}\).  Every such relation is realized by a
 projectivity and a coordinate permutation, while the complementary-bracket
@@ -52,20 +52,20 @@ Projectivity and independent column rescaling multiply all entries by one
 common nonzero scalar, while coordinate permutations reorder the pairs.
 On \(\mathcal U\), both values are nonzero.  If they differ, their
 multiplicities six and four recover \(z=B^2/A^2\); if they coincide, all
-ten entries coincide and \(z=1\).
+ten entries coincide and \(z=1\).\uses{eq:regular-pencil-locus}
 \end{proof}
 
-The map \(t\mapsto z\) has degree eight: the four transformations in
+\ReaderScope{passage:signed-refinement}{Degree and signed refinement}The map \(t\mapsto z\) has degree eight: the four transformations in
 \eqref{eq:pencil-y-orbit}, followed by the quadratic relation
 \(t+t^{-1}=y+2\), account for its eight sheets.  The signed refinement
 \(w=B/A\), \(z=w^2\), is not quantum data.  Both even and odd explicit
 coordinate permutations reverse \(w\), and their projectivities lift to
-monomial local Cliffords.
+monomial local Cliffords.\ReaderScopeEnd
 
 \subsection{Recovery from minimum-support transitions}
 
 \begin{proposition}[Holonomy recovery]
-\label{prop:pencil-holonomy-recovery}
+\label{prop:pencil-holonomy-recovery}\uses{sec:pencil,eq:regular-pencil-locus,thm:minimum-support-transitions}
 For prime \(q\), the projective conjugacy invariants of the
 minimum-support transition loops of \(\Psi_t\), counted with multiplicity,
 determine \(z(t)\) on \(\mathcal U\).
@@ -103,10 +103,10 @@ Lemma~\ref{lem:holonomy-orbit-formula} derives the complete spectrum from ten
 orbits of the natural paired-coordinate symmetry group.  In particular, one
 family has value \(-1/z\), and its multiplicity identifies that value
 canonically even when specialization makes families collide.  The holonomy
-data therefore recover \(-1/z\).
+data therefore recover \(-1/z\).\uses{thm:minimum-support-transitions,lem:holonomy-orbit-formula,sec:dictionary,sec:holonomy-certificate}
 \end{proof}
 
-\subsection{Frobenius sectors over extension fields}
+\subsection{Frobenius sectors over extension fields}\label{subsec:frobenius-sectors}\ReaderFocus{prop:frobenius-sector-divisors}
 
 Over odd extension fields, Corollary~\ref{cor:pencil-frobenius-orbits}
 identifies local-unitary state orbits with Galois orbits of the projective
@@ -114,7 +114,7 @@ parameter \(z\).  The next proposition records scalar conditions for two
 Frobenius sectors of individual intertwiners.
 
 \begin{proposition}[Frobenius-sector divisors]
-\label{prop:frobenius-sector-divisors}
+\label{prop:frobenius-sector-divisors}\uses{sec:pencil,eq:regular-pencil-locus}
 Let \(\sigma\) be an automorphism of a finite field of odd order and let
 \(t\in\mathcal U\).  Put
 \[
@@ -159,10 +159,10 @@ If \(E_\sigma(t)=0\), then either \(\sigma(t)=t\) or
 multiplying \(D_\sigma(t)\) by \(t^2\) gives \(G(t)\).  Membership in
 \(\mathcal U\) excludes \(t=0\) and \(G(t)=0\), proving
 \eqref{eq:frobenius-sector-disjointness}.  The equivariance statements follow
-by applying \(\sigma\) to the defining polynomial and rational expressions.
+by applying \(\sigma\) to the defining polynomial and rational expressions.\uses{eq:regular-pencil-locus}
 \end{proof}
 
-Over \(\F_{p^e}\), the basis permutation
+\ReaderScope{passage:frobenius-example}{Frobenius on the pencil}Over \(\F_{p^e}\), the basis permutation
 \(\lvert x\rangle\mapsto\lvert x^p\rangle\) is a local Clifford and sends
 \(\Psi_t\) to \(\Psi_{t^p}\), while \(z(t^p)=z(t)^p\) need not equal
 \(z(t)\).  For example, in \(\F_{25}=\F_5[s]/(s^2-2)\), both \(s\) and
@@ -173,10 +173,10 @@ Over \(\F_{p^e}\), the basis permutation
 Proposition~\ref{prop:frobenius-sector-divisors} gives the collision and
 diagonal-equivalence divisors relating \(t\) to \(\sigma(t)\).  The next
 proposition shows that the second divisor is exact, and identifies the
-cross-ratio field of Section~\ref{subsec:additive-labels} on the pencil.
+cross-ratio field of Section~\ref{subsec:additive-labels} on the pencil.\ReaderScopeEnd
 
 \begin{proposition}[Cross-ratio field and Hermitian--Gale locus]
-\label{prop:pencil-hermitian-gale}
+\label{prop:pencil-hermitian-gale}\uses{subsec:additive-labels,sec:pencil,eq:regular-pencil-locus,prop:frobenius-sector-divisors,eq:frobenius-gale-sector}
 Let \(q=p^e\) be odd, let \(t\in\mathcal U\), and let
 \(\tau\in\mathrm{Gal}(\F_q/\F_p)\).
 \begin{enumerate}
@@ -232,7 +232,7 @@ solution is a full-support multiplier with \(w\star C_t^\perp=\tau C_t\).
 Item~3 follows from item~2 and Proposition~\ref{prop:additive-conductor}:
 the nonzero Galois sectors of \(\Cond_{\F_p}(C_t,C_t^\perp)\) are the
 \(\tau\) with \(\tau C_t\sim C_t^\perp\), each of \(\F_p\)-dimension \(e\),
-and their restrictions to \(K_{C_t}=\F_p(y)\) square to the identity.
+and their restrictions to \(K_{C_t}=\F_p(y)\) square to the identity.\uses{eq:regular-pencil-locus,eq:frobenius-gale-sector,prop:diagonal-multiplier-line,prop:additive-conductor}
 \end{proof}
 
 Thus \(D_\tau\) cuts out the Hermitian points of the pencil exactly: by
@@ -245,7 +245,7 @@ the sense of Section~\ref{subsec:additive-labels} precisely when
 \(\F_q\) can occur, and only when \(e\) is even.
 
 \begin{proposition}[Semilinear additive intertwiners]
-\label{prop:pencil-semilinear-intertwiners}
+\label{prop:pencil-semilinear-intertwiners}\uses{prop:frobenius-sector-divisors,sec:pencil,eq:regular-pencil-locus,subsec:additive-labels}
 Let \(q=p^e\) be odd, and let \(t\in\mathcal U\) satisfy
 \(E_\sigma(t)\ne0\) for every \(\sigma\ne1\) and \(D_\tau(t)\ne0\) for
 every \(\tau\).  Then every local Clifford intertwiner from
@@ -274,10 +274,10 @@ for \(\tau_3\) were both nonzero, the same comparison would give
 \(\tau_3^{-1}\tau_1\), which
 Proposition~\ref{prop:pencil-hermitian-gale} excludes because
 \(D_\rho(t)\ne0\) for every \(\rho\).  Hence the intertwiner is either block
-diagonal or block antidiagonal, with one automorphism throughout.
+diagonal or block antidiagonal, with one automorphism throughout.\uses{prop:pencil-hermitian-gale,prop:additive-conductor,lem:cross-ratio-field}
 \end{proof}
 
-Both hypotheses are needed.  At \(t=2a+1\in\F_{49}=\F_7[a]/(a^2+6a+3)\),
+\ReaderScope{passage:zero-type-example}{Examples over extension fields}Both hypotheses are needed.  At \(t=2a+1\in\F_{49}=\F_7[a]/(a^2+6a+3)\),
 \(t\) generates \(\F_{49}\) but \(E_{\mathrm{Frob}}(t)=0\), so
 \(K_{C_t}=\F_7\), and \(C_t\) is of zero type by
 \eqref{eq:frobenius-sector-disjointness}.
@@ -295,4 +295,4 @@ At the Hermitian points \(D_{\mathrm{Frob}}(t)=0\), four in
 is \(\mathrm{GU}_2(\sqrt q)\), and all but \(2(q-1)\) of its elements mix
 Galois sectors.  The sector statement classifies individual semilinear intertwiners;
 Corollary~\ref{cor:pencil-frobenius-orbits} classifies state orbits without
-assuming that the implementing local Cliffords are semilinear.
+assuming that the implementing local Cliffords are semilinear.\ReaderScopeEnd

@@ -1,4 +1,4 @@
-\section{Stabilizer AME states and MDS--CSS models}\label{sec:dictionary}
+\section{Stabilizer AME states and MDS--CSS models}\label{sec:dictionary}\ReaderCites{DehaeneDeMoor2003,HostensDehaeneDeMoor2005,KetkarKlappeneckerKumarSarvepalli2006}
 
 Let \(q=p^e\) and fix the additive character
 \(\chi(a)=\exp(2\pi i\,\Tr_{\F_q/\F_p}(a)/p)\).  On the standard basis of
@@ -20,7 +20,7 @@ normalizer has the standard exact sequence
 \begin{equation}\label{eq:projective-clifford-sequence}
  1\longrightarrow \F_p^{2e}\longrightarrow
  \operatorname{PCliff}(q)\longrightarrow
- \operatorname{Sp}_{2e}(\F_p)\longrightarrow1.
+ \operatorname{Sp}_{2e}(\F_p)\longrightarrow1,
 \end{equation}
 including \(p=2\): the kernel is the projective Pauli group, and every
 trace-symplectic \(\F_p\)-linear label map has a Clifford lift
@@ -52,17 +52,17 @@ In particular, \(\rho^\psi_A\) is maximally mixed exactly when
 when it has no nonidentity stabilizer label supported on at most \(m\)
 parties.
 
-For a linear code \(C\leq\F_q^{2m}\), the equal-phase state
+\ReaderScope{passage:css-lifts}{Stabilizers of the code state}For a linear code \(C\leq\F_q^{2m}\), the equal-phase state
 \eqref{eq:equal-phase-css-state} has the exact stabilizer lifts
 \[
  W_{(c,h)}=X(c)Z(h)=\bigotimes_{i=1}^{2m}X(c_i)Z(h_i),
  \qquad(c,h)\in C\oplus C^\perp .
 \]
 They commute and multiply without a residual phase because
-\(h\mathbin\cdot c=0\).
+\(h\mathbin\cdot c=0\).\ReaderScopeEnd
 
 \begin{proposition}[MDS--CSS AME dictionary]
-\label{prop:mds-css-ame-dictionary}
+\label{prop:mds-css-ame-dictionary}\uses{sec:dictionary,eq:equal-phase-css-state}
 Let \(C\leq\F_q^{2m}\) be a linear \([2m,m,m+1]_q\) MDS code.  Then
 \(\lvert\Psi_C\rangle\) is a minimal-support stabilizer
 \(\AME(2m,q)\) state with projective Pauli-label Lagrangian
@@ -82,7 +82,7 @@ partial trace, equality on the complementary \(m\) coordinates forces
 equality of the codewords, while projection to the retained coordinates runs
 once through \(\F_q^m\).  The reduction is therefore \(q^{-m}I\); smaller
 reductions are maximally mixed by tracing again.  The computational support
-has size \(q^m\), which is minimal for an \(\AME(2m,q)\) state.
+has size \(q^m\), which is minimal for an \(\AME(2m,q)\) state.\uses{eq:equal-phase-css-state}
 \end{proof}
 
 The rigidity and minimum-support transition theorems use only
@@ -97,7 +97,7 @@ three-column minor of \(H\) is nonzero.  Consequently
 \[
  C=\ker H\leq\F_q^6
 \]
-is an \([6,3,4]_q\) MDS code, and its dual
+is a \([6,3,4]_q\) MDS code, and its dual
 \(C^\perp=\operatorname{rowspace}H\) is MDS with the same parameters.
 Conversely, a parity-check matrix of such a code supplies a six-arc.
 Projectivities, independent rescaling of columns, and permutation of
@@ -107,7 +107,7 @@ a six-arc the five joining lines are distinct, so \(q+1\geq5\).  For
 \(q=4\), a conic together with its nucleus is a six-arc; for \(q\geq5\),
 any six points of a nonsingular conic form a six-arc.
 
-\begin{proposition}[Arc--AME dictionary]\label{thm:dictionary}
+\begin{proposition}[Arc--AME dictionary]\label{thm:dictionary}\uses{sec:dictionary,eq:equal-phase-css-state}
 For a six-arc with kernel \(C\), the state \(\lvert\Psi_C\rangle\) in
 \eqref{eq:equal-phase-css-state} is a minimal-support stabilizer
 \(\AME(6,q)\) state.  Its
@@ -136,7 +136,7 @@ dimension three is the exact \([6,3,4]_q\) parameter set.
 A column multiplier \(x\mapsto ax\) is a single-party Clifford operation:
 it sends \(X(b)\) to \(X(ab)\) and \(Z(b)\) to \(Z(a^{-1}b)\).
 Projective row operations do not change the kernel, and column
-permutations permute parties.  This proves the last assertion.
+permutations permute parties.  This proves the last assertion.\uses{prop:mds-css-ame-dictionary,eq:reduced-stabilizer-state}
 \end{proof}
 
 For a party set \(S\), let

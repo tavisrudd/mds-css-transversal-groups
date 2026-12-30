@@ -51,7 +51,7 @@ configurations after independent column rescaling and coordinate permutation;
 products of one-qudit Clifford or unitary operators, respectively.
 
 \begin{theorem}[Projective and Clifford quotient]
-\label{thm:lc-pencil}
+\label{thm:lc-pencil}\uses{sec:pencil,eq:regular-pencil-locus}
 For \(t,u\in\mathcal U\), the following are equivalent:
 \[
 H_t\sim_{\mathrm{proj}}H_u,\qquad
@@ -59,10 +59,10 @@ C_t\sim_{\mathrm{mon}}C_u,\qquad z(t)=z(u),
 \]
 allowing arbitrary relabelings of the six coordinates.  If \(q\) is prime, these are
 also equivalent to \(\Psi_t\sim_{\LC}\Psi_u\).
-\end{theorem}
+\end{theorem}\uses{prop:pencil-projective-recovery,prop:pencil-holonomy-recovery,thm:minimum-support-transitions,lem:holonomy-orbit-formula,sec:dictionary,thm:dictionary}
 
 \begin{corollary}[Quantum classification on the regular locus]
-\label{cor:lu-lc-pencil}
+\label{cor:lu-lc-pencil}\uses{sec:pencil,eq:regular-pencil-locus}
 If \(q\) is an odd prime and \(t,u\in\mathcal U\), then
 \[
  H_t\sim_{\mathrm{proj}}H_u
@@ -73,9 +73,9 @@ If \(q\) is an odd prime and \(t,u\in\mathcal U\), then
 \]
 where the code and point relabeling is the corresponding tensor-factor
 permutation for the quantum states.
-\end{corollary}
+\end{corollary}\uses{thm:lc-pencil,thm:lu-lc-rigidity}
 
-\AMEFigureSix
+\ReaderFigure{Three horizontal lines for the parameters t, y and z, joined from top to bottom by two arrows. The first arrow is y = (t-1)²/t and is two to one, the second is z = (y - 1/y)²/16 and is four to one. Five open circles on the t-line stand for the five excluded factors. On the z-line an open circle marks the excluded GRS boundary -1/4 and a filled dot marks the bracket collision at 1. A box lists the four maps y to y, -y, 1/y and -1/y with the coordinate permutations that realize them: the identity, (5 6), (3 5)(4 6) and (3 5 4 6).}\AMEFigureSix
 
 \begin{proof}[Proof of Theorem~\ref{thm:lc-pencil}]
 The proof has two independent recovery steps.  First, equality of \(z\) is
@@ -119,7 +119,7 @@ between \(\Psi_t\) and \(\Psi_u\) into a product-Clifford intertwiner.
 \end{proof}
 
 \begin{corollary}[Extension-field pencil orbits]
-\label{cor:pencil-frobenius-orbits}
+\label{cor:pencil-frobenius-orbits}\uses{sec:pencil,eq:regular-pencil-locus}
 Let \(q\) be an odd prime power and \(t,u\in\mathcal U\).  Allow party
 permutations.  The states \(\Psi_t\) and \(\Psi_u\) are local-unitary
 (or equivalently local-Clifford) equivalent if and only if
@@ -136,7 +136,7 @@ complementary pairs removes their orientation signs.  The multiset
 \(z(u)=z(\tau(t))\), and \(\tau(t)\in\mathcal U\).  The projective part
 of Theorem~\ref{thm:lc-pencil} gives a monomial equivalence from
 \(C_{\tau(t)}\) to \(C_u\).  Common Frobenius and that monomial map lift
-to local Cliffords and the corresponding party permutation.
+to local Cliffords and the corresponding party permutation.\uses{thm:association-css,eq:complementary-bracket-multiset,prop:frobenius-sector-divisors,thm:lc-pencil}
 \end{proof}
 
 Appendix~\ref{sec:pencil-calculations} records the Frobenius-sector

@@ -1,0 +1,82 @@
+{
+ "context": "A gate on a quantum code is transversal when it acts on each physical system separately, so that it does not carry an error directly from one system to another. [Eastin and Knill](source:eastin-knill) proved that a quantum code that detects errors on single systems never allows a universal set of such gates. Which ones does a given code allow? This paper answers the question for the [quantum codes built from half-rate MDS codes](term:mds-css) over a field with an odd prime number of elements. The [logical group](term:logical-group) is one of two groups, and a single space of vectors, the [conductor](term:conductor), tells which. That no other product of gates works rests on a rigidity theorem from a [companion paper](https://tavisrudd.github.io/math-papers-summary/paper/ame-lu/).",
+ "figure": {
+  "title": "Do six points lie on a conic?",
+  "text": "Six points of a finite plane, no three on a line, give a code of length six. Its [conductor](term:conductor) is nonzero exactly when they [lie on one conic](result:lem:six-arc-self-association). Start with \\(q=17\\) and \\(t=2\\). The sixth point misses the conic through the other five, so only diagonal matrices occur in the [linear part](term:linear-part). Move \\(t\\) to 8, 15 or 16 and predict what changes."
+ },
+ "results": [
+  [
+   "thm:diagonal-isodual-transversal-group",
+   "The two possible groups, for an odd prime \\(q\\)."
+  ],
+  [
+   "thm:association-css",
+   "When a product of unitaries carries the state built from one such code to the state built from another, for every prime power \\(q\\)."
+  ]
+ ],
+ "matters": [
+  "The test is one computation in linear algebra. The conductor consists of the vectors orthogonal to every coordinatewise product of two codewords, and its dimension is [never more than one](result:prop:diagonal-multiplier-line).",
+  "In the larger case a gate generally has to look different at different sites. The ratios of the entries of a conductor vector [give the block at each site](result:prop:site-dependent-realization).",
+  "Over a field with \\(p^e\\) elements more symmetries can appear. The [action on the Pauli labels](term:linear-part) is then a [general linear, symplectic or unitary group](result:thm:additive-label-groups) over a field that can be read off from the code."
+ ],
+ "terms": {
+  "mds-css": {
+   "title": "MDS–CSS code",
+   "text": "Start with a linear code \\(C\\) of length \\(2m\\) and dimension \\(m\\) over the field \\(\\F_q\\) in which two different words differ in at least \\(m+1\\) places. This is the largest distance possible, and such a code is called maximum distance separable, or MDS. Add up the basis states of all its words with equal weights. In the resulting state of \\(2m\\) systems, every \\(m\\) of them are maximally mixed. Treat one system as the input. The state then encodes one system into the other \\(2m-1\\), with distance \\(m\\).",
+   "pictures": [],
+   "more": {
+    "text": "MDS codes on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Singleton_bound#MDS_codes"
+   }
+  },
+  "logical-group": {
+   "title": "Transversal logical group",
+   "text": "A product of gates, one on each physical system, may carry the space of encoded states onto itself. It then acts on the encoded system as one unitary operator. The transversal logical group consists of all operators that arise in this way. Two operators that differ only by a global phase count as the same. The physical systems stay in place, so permutations of them are not used.",
+   "pictures": [],
+   "more": {
+    "text": "Eastin–Knill theorem on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eastin%E2%80%93Knill_theorem"
+   }
+  },
+  "linear-part": {
+   "title": "Pauli translations and linear part",
+   "text": "The Pauli operators \\(X(a)Z(b)\\) on one system are labelled by pairs \\((a,b)\\) in \\(\\F_q^2\\). A Clifford gate permutes them, up to phases, when it acts by conjugation. For an odd prime \\(q\\) its action on the labels is a two-by-two matrix of determinant one, the linear part of the gate. The gates whose linear part is the identity are the Pauli operators themselves. Once phases are divided out, they form the group \\(\\F_q^2\\) of translations. Diagonal matrices keep the \\(X\\)-labels and the \\(Z\\)-labels apart. A general matrix in \\(\\mathrm{SL}_2(q)\\) mixes them.",
+   "pictures": [],
+   "more": {
+    "text": "Clifford group on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clifford_group"
+   }
+  },
+  "conductor": {
+   "title": "Conductor from a code to its dual",
+   "text": "All vectors \\(s\\) with this property: multiply any word of \\(C\\) by \\(s\\), coordinate by coordinate, and the result is orthogonal to every word of \\(C\\). For an MDS code of length \\(2m\\) and dimension \\(m\\) there are two cases. Either only \\(s=0\\) has the property, or the solutions are the multiples of one vector without a zero entry. In the second case this vector carries \\(C\\) exactly onto its dual.",
+   "pictures": [],
+   "more": {
+    "text": "Couvreur, Márquez-Corbella and Pellikaan, on products and conductors of codes",
+    "url": "https://doi.org/10.1109/TIT.2017.2712636"
+   }
+  }
+ },
+ "related": [
+  {
+   "paper": "ame-lu",
+   "relation": "Proves the rigidity theorem used here. For stabilizer states of \\(2m\\ge4\\) systems in which every \\(m\\) systems are maximally mixed, a product of unitaries that carries one to another is a Clifford gate at every site."
+  },
+  {
+   "paper": "css-local-equivalence",
+   "relation": "Asks when local unitaries relate two CSS codes in prime dimension. This paper does not use it."
+  },
+  {
+   "paper": "clebsch-rigidity",
+   "relation": "Studies the code that the six-point family gives for \\(q=11\\) and \\(t=2\\)."
+  }
+ ],
+ "sources": {
+  "eastin-knill": {
+   "url": "https://doi.org/10.1103/PhysRevLett.102.110502",
+   "title": "Restrictions on Transversal Encoded Quantum Gate Sets",
+   "citation": "B. Eastin and E. Knill, Physical Review Letters 102 (2009), 110502",
+   "text": "No quantum code that detects errors on single systems has a universal set of transversal gates."
+  }
+ }
+}

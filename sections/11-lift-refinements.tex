@@ -1,5 +1,5 @@
 \section{Physical realizations and lift refinements}
-\label{sec:lift-refinements}
+\label{sec:lift-refinements}\ReaderCites{Gerardin1976}
 
 This appendix refines the projective classification of
 Section~\ref{sec:exact-logical}.  None of its results is needed to identify
@@ -34,7 +34,7 @@ classification; it answers whether the site-dependent actions can be made
 identical by changing the local Clifford frame at each coordinate.
 
 \begin{proposition}[Uniform local frames]
-\label{prop:uniform-local-frames}
+\label{prop:uniform-local-frames}\uses{prop:site-dependent-realization}
 The realization in Proposition~\ref{prop:site-dependent-realization} can be
 made uniform by fixed local Clifford frame changes if and only if every ratio
 \(t_i=s_i/s_j\) is a square.  Equivalently, the obstruction is the collection
@@ -59,12 +59,12 @@ outer automorphism.  Equivalently, the obstruction is the relative class of
  \cong\F_q^\times/(\F_q^\times)^2.
 \]
 Here \(\mathrm{PGL}_2(q)=\mathrm{GL}_2(q)/\F_q^\times\), and
-\(\mathrm{PSL}_2(q)\) is the image of \(\mathrm{SL}_2(q)\) in that quotient.
+\(\mathrm{PSL}_2(q)\) is the image of \(\mathrm{SL}_2(q)\) in that quotient.\uses{prop:site-dependent-realization}
 \end{proof}
 
 \subsection{Coherent lifts and the affine obstruction}
 
-The projective classification records the action on Pauli labels.  We next
+\ReaderScope{passage:coherent-lifts}{Coherent lifts}The projective classification records the action on Pauli labels.  We next
 ask whether unitary representatives can be phased coherently so that they
 respect multiplication exactly.
 
@@ -100,9 +100,9 @@ unitary Clifford group.  The coherent lift is therefore
 \(H_q\rtimes\mathrm{SL}_2(q)\), not a section of
 \(\F_q^2\rtimes\mathrm{SL}_2(q)\) through the scalar quotient.  This is the
 Heisenberg central extension, not a residual metaplectic or Schur-multiplier
-obstruction on \(\mathrm{SL}_2(q)\).
+obstruction on \(\mathrm{SL}_2(q)\).\ReaderScopeEnd
 
-\begin{remark}[Coordinate permutations]
+\begin{remark}[Coordinate permutations]\label{rem:lift-coordinate-permutations}\uses{sec:party-extensions}
 Neither lift question decides what happens when physical coordinates may be
 permuted.  That is a separate extension of the fixed-coordinate projective
 group by the realized coordinate-permutation group.  Appendix

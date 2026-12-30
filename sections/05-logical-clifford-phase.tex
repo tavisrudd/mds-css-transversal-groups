@@ -28,11 +28,11 @@ equivalent to the columns of \(H\) without permuting their labels.  The next
 lemma identifies this condition with the conic locus.
 
 \begin{lemma}[Fixed-label self-association]
-\label{lem:six-arc-self-association}
+\label{lem:six-arc-self-association}\uses{sec:dictionary}
 Let \(H\) be a rank-three \(3\times6\) matrix whose columns are a six-arc,
 and put \(C=\ker H\).  There is a nonsingular diagonal matrix \(S\) with
 \(SC=C^\perp\) if and only if the six columns of \(H\) lie on a conic.
-\end{lemma}
+\end{lemma}\ReaderCites{HowardMillsonSnowdenVakil2008}
 
 \begin{proof}
 Let \(G\) be a \(3\times6\) generator matrix for \(C\).  Its columns are
@@ -73,11 +73,11 @@ diagonal equivalence \(SC=C^\perp\) gives
 through the six columns.  The conic is irreducible because the columns form
 an arc.  This is the finite-field fixed-label form of the classical
 six-point self-association theorem
-\cite[Section~2.3]{HowardMillsonSnowdenVakil2008}.
+\cite[Section~2.3]{HowardMillsonSnowdenVakil2008}.\uses{sec:logical}
 \end{proof}
 
 \begin{theorem}[Six-point transversal-group criterion]
-\label{thm:logical-phase}
+\label{thm:logical-phase}\uses{sec:logical,sec:dictionary,eq:equal-phase-css-state}
 For an equal-phase CSS state from a six-arc over an odd prime field, the
 fixed-coordinate logical symplectic image is
 \begin{equation}\label{eq:six-point-linear-logical-group}
@@ -95,7 +95,7 @@ image is the split torus.
 Theorem~\ref{thm:diagonal-isodual-transversal-group} gives
 \(\mathrm{SL}_2(q)\) exactly when \(C\) is diagonally equivalent to its dual,
 and \(T\) otherwise.  Lemma~\ref{lem:six-arc-self-association} identifies
-this condition with the conic locus.
+this condition with the conic locus.\uses{thm:diagonal-isodual-transversal-group,lem:six-arc-self-association}
 \end{proof}
 
 Adding logical Paulis recovers the exact fixed-coordinate projective logical

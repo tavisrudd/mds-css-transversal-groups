@@ -50,7 +50,7 @@ The repeated \(H_3\) rows are reductions of one integral construction, so
 they admit a theorem rather than a field-by-field census.
 
 \begin{theorem}[Uniform \(H_3\) coordinate-permutation extension]
-\label{thm:h3-party-extension}
+\label{thm:h3-party-extension}\uses{sec:party-extensions,thm:lu-h3-grs,thm:diagonal-isodual-transversal-group}
 Let \(k\) be an odd prime field containing
 \(\tau\) with \(\tau^2=\tau+1\), and suppose the reduction of the integral
 sextuple in Theorem~\ref{thm:lu-h3-grs} is a non-GRS six-arc.  Its realized
@@ -69,8 +69,10 @@ Put \(\bar\tau=1-\tau\) and
 \]
 The identities \(\tau\bar\tau=-1\) and
 \((\tau-2)(\tau+1)=-1\) put all three matrices in
-\(\mathrm{SL}_2(k)\).  In the semidirect-product convention of this
-appendix, consider
+\(\mathrm{SL}_2(k)\).  An element \((\pi;g_1,\ldots,g_6)\) applies \(g_i\)
+to the label at coordinate \(i\) and moves the result to coordinate
+\(\pi(i)\).  In this proof products are composed from left to right, so the
+left factor acts first.  Consider
 \[
  \widehat x=((34)(56);-I,-I,I,I,I,I),\qquad
  \widehat y=((1\,2\,3\,4\,6\,5);J,J,J,K,K,L).
@@ -114,7 +116,7 @@ lift of every label; for CSS labels that lift equals the stabilizer operator
 because \(c\mathbin\cdot h=0\).  Thus this homomorphism preserves the state
 ray and restricts to the constructed complement.  Finally, diagonal local blocks
 centralize \(T\), whereas antidiagonal blocks invert it; for the displayed
-generators this distinction is exactly coordinate-permutation parity.
+generators this distinction is exactly coordinate-permutation parity.\uses{thm:lu-h3-grs,eq:block-preservation,sec:lift-refinements,subsec:marginal-moments}
 \end{proof}
 
 \phantomsection\label{supplementary-party-splitting-examples}%

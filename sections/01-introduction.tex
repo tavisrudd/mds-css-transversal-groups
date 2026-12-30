@@ -1,4 +1,4 @@
-\section{Introduction}
+\section{Introduction}\label{sec:introduction}\ReaderCites{EastinKnill2009,RainsNonbinary1999,CouvreurMarquezCorbellaPellikaan2017,MirandolaZemor2015,TansuwannontTakadaFujii2025,DasuBurton2025,SayginelEtAl2025,PrakashSinghal2026,Albert2026,AdriaensenBall2023,Tan2026,RuddAMEStabilizerRigidity2026}
 
 A logical gate acts on encoded quantum information.  A transversal
 implementation acts independently on the physical subsystems, so an error on
@@ -32,7 +32,7 @@ coordinatewise conductor ratios.  Logical groups are projective, so global
 scalar phases are divided out.  Permutations of physical coordinates are not
 included unless stated explicitly.
 
-The classification is controlled by a standard coding-theoretic object.  For
+\ReaderScope{passage:conductor}{Definition of the conductor}The classification is controlled by a standard coding-theoretic object.  For
 linear codes \(E,F\leq\F_q^n\), their \emph{conductor} is
 \[
  \Cond(E,F)=\{s\in\F_q^n:s\star E\subseteq F\}.
@@ -47,10 +47,10 @@ the Schur square.  The definition of the conductor asks only for inclusion.  Pro
 \ref{prop:diagonal-multiplier-line} shows that the MDS property upgrades every
 nonzero inclusion to the equality \(s\star C=C^\perp\).  It also shows that
 the conductor has dimension zero or one.  In the latter case, \(C\) is
-diagonally equivalent to its dual with the coordinate order fixed.
+diagonally equivalent to its dual with the coordinate order fixed.\ReaderScopeEnd
 
 \begin{theorem}[Exact transversal logical group]
-\label{thm:diagonal-isodual-transversal-group}
+\label{thm:diagonal-isodual-transversal-group}\uses{sec:introduction}
 Let \(q\) be an odd prime, let \(m\geq2\), and let
 \(C\leq\F_q^{2m}\) be a linear \([2m,m,m+1]_q\) MDS code.  Then
 \(\dim\Cond(C,C^\perp)\) is zero or one, and the projective group of
@@ -67,7 +67,7 @@ T=\{\diag(a,a^{-1}):a\in\F_q^\times\}.
 \]
 The second case is equivalent to \(SC=C^\perp\) for a nonsingular diagonal
 matrix \(S\).
-\end{theorem}
+\end{theorem}\ReaderInteractive{conic}\uses{prop:diagonal-multiplier-line,prop:two-endomorphism-algebras,eq:diagonal-duality-witness,eq:duality-shears,lem:pauli-phase-correction,cor:transversal-clifford,sec:exact-logical,sec:dictionary}
 
 Thus the exact transversal group is determined by one nullity computation on
 the classical code.  In both branches, \(\F_q^2\) acts by logical Pauli
@@ -89,7 +89,7 @@ imported rigidity theorem below shows that an arbitrary product-unitary
 implementation is Clifford at every site, proving that the constructed groups
 are exact.
 
-\paragraph{Prime-power fields.}
+\ReaderScope{passage:prime-power-fields}{Prime-power fields}\paragraph{Prime-power fields.}
 Over \(q=p^e\), a local Clifford may act on Pauli labels by any
 trace-symplectic \(\F_p\)-linear map, so the four block equations involve
 additive rather than linear conductors.  Section~\ref{subsec:additive-labels}
@@ -107,7 +107,7 @@ Corollary~\ref{cor:prime-power-transversal-group} gives the exact
 transversal group over every prime power.  The hexacode over \(\F_4\) is the
 smallest Hermitian example, because Hermitian type needs \(q\geq4\) and
 length at least six, and every \([6,3,4]_4\) code is monomially equivalent
-to it; its label group is \(\mathrm{GU}_2(2)\).
+to it; its label group is \(\mathrm{GU}_2(2)\).\ReaderScopeEnd
 
 \paragraph{Prior results.}
 The result fits into a broad study of transversal and automorphism-induced
@@ -177,47 +177,47 @@ explicit.
 
 \begin{theorem}[Imported stabilizer-AME rigidity
 \cite{RuddAMEStabilizerRigidity2026}]
-\label{thm:lu-lc-rigidity}
+\label{thm:lu-lc-rigidity}\uses{sec:dictionary}
 For every prime power \(q\) and \(m\geq2\), every product-unitary
 intertwiner between two stabilizer \(\AME(2m,q)\) states is Clifford on each
 tensor factor.
-\end{theorem}
+\end{theorem}\ReaderCites{RuddAMEStabilizerRigidity2026}
 
 \begin{corollary}[Imported transversal Clifford no-go
 \cite{RuddAMEStabilizerRigidity2026}]
-\label{cor:transversal-clifford}
+\label{cor:transversal-clifford}\uses{thm:lu-lc-rigidity,sec:dictionary}
 Every tensor-product conversion between the associated stabilizer
 \([[2m-1,1,m]]_q\) encoders is Clifford on every physical factor and on the
 logical factor.  In particular, no code in this family admits a transversal
 non-Clifford logical unitary.
-\end{corollary}
+\end{corollary}\ReaderCites{RuddAMEStabilizerRigidity2026}
 
 We also use one state-level consequence.  A Clifford map of two stabilizer
 label groups need not preserve the chosen stabilizer characters, but a Pauli
 correction removes that discrepancy.
 \begin{lemma}[Imported stabilizer-character correction
 \cite{RuddAMEStabilizerRigidity2026}]
-\label{lem:pauli-phase-correction}
+\label{lem:pauli-phase-correction}\uses{sec:dictionary}
 For stabilizer states in the standard finite-field Weyl convention, every
 product-Clifford map of their stabilizer label groups can be corrected by a
 product Pauli to map one state ray to the other.
-\end{lemma}
+\end{lemma}\ReaderCites{RuddAMEStabilizerRigidity2026}
 
 \begin{theorem}[Imported minimum-support transitions
 \cite{RuddAMEStabilizerRigidity2026}]
-\label{thm:minimum-support-transitions}
+\label{thm:minimum-support-transitions}\uses{sec:dictionary}
 For a stabilizer \(\AME(2m,q)\) state, projection from the Pauli labels
 supported on any \((m+1)\)-coordinate set to the local Pauli-label plane at
 each retained coordinate is bijective.  These supported subgroups span the
 full stabilizer label group.  Under local-Clifford equivalence, the resulting
 transition maps transform by the corresponding local trace-symplectic changes
 of basis.
-\end{theorem}
+\end{theorem}\ReaderCites{RuddAMEStabilizerRigidity2026}
 
-This is the consequence of Section~4 of the cited paper used here.  We do not use its quantitative results in the proofs here.  A revised
-version of the companion paper also bounds worst-case encoded error from
+This is the consequence of Section~4 of the cited paper used here.  We do not use its quantitative results in the proofs here.  The
+companion paper also bounds worst-case encoded error from
 average leakage alone, provided the leakage lies below an explicit radius
-\cite[Corollary~6.11]{RuddAMERounding2026}.
+\cite[Corollary~6.11]{RuddAMEStabilizerRigidity2026}.
 
 \paragraph{Fixed-party state equivalence.}
 For every prime power, Theorem~\ref{thm:association-css} classifies

@@ -1,0 +1,3491 @@
+% Scoped symbol definitions for "Exact Transversal Logical Groups of Quantum MDS--CSS Codes".
+
+% --- Abstract ---
+\ReaderSymbol{paper-start}{q}
+  {Field order}{Prime power}
+  {The number of elements of the finite field, which is also the dimension of one physical system.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\F_q}
+  {Finite field}{Field}
+  {The field with $q$ elements. A superscript that is a number gives vectors of that length, and $\times$ marks the nonzero elements.}
+  {}
+  {sec:introduction}
+\ReaderAlias{paper-start}{\F_q}{\F_q^\times}
+\ReaderSymbol{paper-start}{[2m,m,m+1]_q}
+  {Code parameters}{Length, dimension and distance}
+  {A linear code over $\F_q$ with length $2m$, dimension $m$ and minimum distance $m+1$. This is the largest distance possible.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{C}
+  {Classical code}{Linear subspace of $\F_q^{2m}$}
+  {The linear MDS code from which the quantum state and the encoders are built.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{C^\perp}
+  {Dual code}{Linear code}
+  {All vectors whose ordinary inner product with every word of $C$ is zero.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{C^{\star2}}
+  {Schur square}{Linear code}
+  {The linear span of all coordinatewise products of two words of $C$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{s}
+  {Conductor element}{Vector in $\F_q^{2m}$}
+  {A vector whose coordinatewise product with every word of $C$ lies in $C^\perp$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\Cond}
+  {Conductor}{Vector space}
+  {$\Cond(E,F)$ consists of the vectors whose coordinatewise product with every word of $E$ lies in $F$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{T}
+  {Split torus}{Subgroup of $\mathrm{SL}_2(q)$}
+  {The diagonal matrices of determinant one.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{paper-start}{a}
+  {Torus parameter}{Nonzero element of $\F_q$}
+  {The upper left entry of a diagonal matrix of determinant one.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{paper-start}{\diag}
+  {Diagonal matrix}{Matrix}
+  {The diagonal matrix with the listed entries.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{paper-start}{\mathrm{SL}_2}
+  {Special linear group}{Group}
+  {$\mathrm{SL}_2(q)$ consists of the two-by-two matrices of determinant one over $\F_q$.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{paper-start}{M_2}
+  {Matrix algebra}{Algebra}
+  {All two-by-two matrices with entries in the ring in brackets.}
+  {}
+  {prop:two-endomorphism-algebras}
+\ReaderSymbol{paper-start}{\F_{p^e}}
+  {Field of prime-power order}{Field}
+  {The field with $p^e$ elements, where $p$ is a prime.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\F_p}
+  {Prime field}{Field}
+  {The field with $p$ elements, where $p$ is the characteristic.}
+  {}
+  {sec:introduction}
+
+% --- Section 1 ---
+\ReaderUse{sec:introduction}{paper-start}{q}
+\ReaderUse{sec:introduction}{paper-start}{\F_q}
+\ReaderUse{sec:introduction}{paper-start}{[2m,m,m+1]_q}
+\ReaderUse{sec:introduction}{paper-start}{C}
+\ReaderUse{sec:introduction}{paper-start}{C^\perp}
+\ReaderUse{sec:introduction}{paper-start}{C^{\star2}}
+\ReaderUse{sec:introduction}{paper-start}{\Cond}
+\ReaderUse{sec:introduction}{paper-start}{T}
+\ReaderUse{sec:introduction}{paper-start}{a}
+\ReaderUse{sec:introduction}{paper-start}{\diag}
+\ReaderUse{sec:introduction}{paper-start}{\mathrm{SL}_2}
+\ReaderUse{sec:introduction}{paper-start}{\F_p}
+\ReaderSymbol{sec:introduction}{m}
+  {Half length}{Positive integer}
+  {The code has $2m$ coordinates and dimension $m$. The results on transversal groups and the imported rigidity theorem assume $m\ge2$.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{sec:introduction}{\F_4}
+  {Field with four elements}{Field}
+  {The smallest field over which the Hermitian case occurs.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{sec:introduction}{|\Psi_C\rangle}
+  {Equal-phase state}{State of $2m$ systems}
+  {The sum of the basis states of all words of $C$, with equal weights.}
+  {}
+  {eq:equal-phase-css-state}
+\ReaderSymbol{sec:introduction}{c}
+  {Codeword}{Word of $C$}
+  {The word over which the sum runs.}
+  {}
+  {eq:equal-phase-css-state}
+\ReaderSymbol{sec:introduction}{[[2m-1,1,m]]_q}
+  {Quantum code parameters}{Length, logical systems and distance}
+  {A quantum code with $2m-1$ physical systems, one logical system and distance $m$. Every system has dimension $q$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{U_1}
+  {Physical gate at one site}{Unitary operator}
+  {The factor of a transversal gate that acts on the coordinate in the subscript. The factors may differ.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{U_1}{U_{2m-1}}
+\ReaderSymbol{sec:introduction}{U}
+  {Uniform physical gate}{Unitary operator}
+  {One gate repeated on every coordinate.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{n}
+  {Number of coordinates}{Positive integer}
+  {The number of tensor factors of a uniform gate.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{S}
+  {Diagonal equivalence}{Nonsingular diagonal matrix}
+  {A matrix that carries $C$ onto $C^\perp$. Its diagonal is a conductor element without a zero entry.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{sec:introduction}{X}
+  {X-axis of the labels}{Pauli direction}
+  {The labels of the shift operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:introduction}{Z}
+  {Z-axis of the labels}{Pauli direction}
+  {The labels of the phase operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:introduction}{p}
+  {Characteristic}{Prime}
+  {The prime of which $q$ is a power.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{e}
+  {Degree over the prime field}{Positive integer}
+  {The exponent in $q=p^e$.}
+  {}
+  {passage:prime-power-fields}
+\ReaderSymbol{sec:introduction}{K_C}
+  {Cross-ratio field}{Subfield of $\F_q$}
+  {The smallest field over which $C$ is diagonally equivalent to a code.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{K_0}
+  {Fixed field}{Subfield of $K_C$}
+  {The elements of $K_C$ fixed by the involution that occurs in the Hermitian case.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{d}
+  {Degree over the cross-ratio field}{Positive integer}
+  {The dimension of $\F_q$ as a vector space over $K_C$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\mathrm{GL}_d}
+  {General linear group}{Group}
+  {All invertible matrices of size $d$ over the field in brackets.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{sec:introduction}{\mathrm{Sp}_{2d}}
+  {Symplectic group}{Group}
+  {The matrices of size $2d$ that preserve a nondegenerate alternating form over the field in brackets.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{sec:introduction}{\mathrm{GU}_{2d}}
+  {Unitary group}{Group}
+  {The full isometry group of a nondegenerate Hermitian form. The field in brackets is the fixed field, and the numerical subscript is the dimension.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{\mathrm{GU}_{2d}}{\mathrm{GU}, \mathrm{GU}_2}
+\ReaderSymbol{sec:introduction}{[6,3,4]_4}
+  {Hexacode parameters}{Length, dimension and distance}
+  {A linear code over $\F_4$ with length $6$, dimension $3$ and minimum distance $4$.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{sec:introduction}{V_F}
+  {Uniform Clifford gate}{Unitary operator}
+  {In the cited work, one Clifford gate repeated on every coordinate.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\AME}
+  {Absolutely maximally entangled}{Class of states}
+  {$\AME(n,q)$ names the states of $n$ systems of dimension $q$ in which every set of at most half of the systems is maximally mixed.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:introduction}{z}
+  {Pencil invariant}{Function of the parameter}
+  {The invariant of degree eight that separates the classes of the non-GRS pencil.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{passage:conductor}{E}
+  {Source code}{Linear code in $\F_q^n$}
+  {The code whose words are multiplied.}
+  {}
+  {passage:conductor}
+\ReaderSymbol{passage:conductor}{F}
+  {Target code}{Linear code in $\F_q^n$}
+  {In $\Cond(E,F)$, the code that must contain the products. In $E\star F$, the second factor.}
+  {}
+  {passage:conductor}
+\ReaderSymbol{passage:conductor}{n}
+  {Code length}{Positive integer}
+  {The common length of $E$ and $F$.}
+  {}
+  {passage:conductor}
+\ReaderSymbol{passage:conductor}{s}
+  {Conductor element}{Vector}
+  {A vector whose coordinatewise product with every word of the first code lies in the second.}
+  {}
+  {passage:conductor}
+\ReaderSymbol{passage:conductor}{e}
+  {Word of the first code}{Word of $E$}
+  {One factor of a coordinatewise product.}
+  {}
+  {passage:conductor}
+\ReaderSymbol{passage:conductor}{f}
+  {Word of the second code}{Word of $F$}
+  {The other factor of a coordinatewise product.}
+  {}
+  {passage:conductor}
+
+% --- Section 2 ---
+\ReaderUse{sec:dictionary}{paper-start}{q}
+\ReaderUse{sec:dictionary}{paper-start}{\F_q}
+\ReaderUse{sec:dictionary}{paper-start}{[2m,m,m+1]_q}
+\ReaderUse{sec:dictionary}{paper-start}{C^\perp}
+\ReaderUse{sec:dictionary}{paper-start}{\F_p}
+\ReaderUse{sec:dictionary}{sec:introduction}{m}
+\ReaderUse{sec:dictionary}{sec:introduction}{p}
+\ReaderUse{sec:dictionary}{sec:introduction}{|\Psi_C\rangle}
+\ReaderUse{sec:dictionary}{sec:introduction}{\AME}
+\ReaderSymbol{sec:dictionary}{e}
+  {Degree over the prime field}{Positive integer}
+  {The exponent in $q=p^e$. It is also the number of $p$-level factors of one system.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{|\Psi_C\rangle}{\lvert\Psi_C\rangle}
+\ReaderSymbol{sec:dictionary}{C}
+  {Classical code}{Linear code}
+  {A linear code of length $2m$ and dimension $m$ over $\F_q$. For a six-arc it is the kernel of $H$, with length $6$ and dimension $3$. In the converse of the six-point dictionary it is any linear code of that length and dimension.}
+  {}
+  {passage:css-lifts}
+\ReaderSymbol{sec:dictionary}{\chi}
+  {Additive character}{Map from $\F_q$ to the complex numbers of modulus one}
+  {The character $\chi(a)=\exp(2\pi i\,\Tr_{\F_q/\F_p}(a)/p)$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{2\pi i}
+  {Full turn}{Complex number}
+  {The circle constant times two times the imaginary unit.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\Tr_{\F_q/\F_p}}
+  {Field trace}{Map from $\F_q$ to $\F_p$}
+  {The sum of the images of an element under all automorphisms of $\F_q$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\mathbb C}
+  {Complex numbers}{Field}
+  {$\mathbb C^q$ is the state space of one system, and $\mathbb CW_v$ is the line through $W_v$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{X}
+  {Shift operator}{Pauli operator}
+  {$X(a)$ adds $a$ to the label of a basis state. With a vector as argument it acts coordinate by coordinate.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{Z}
+  {Phase operator}{Pauli operator}
+  {$Z(b)$ multiplies the basis state $x$ by $\chi(bx)$. With a vector as argument it acts coordinate by coordinate.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{a}
+  {Shift label}{Element of $\F_q$}
+  {The argument of the shift operator, and the argument of the character in its definition.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{b}
+  {Phase label}{Element of $\F_q$}
+  {The argument of the phase operator.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{x}
+  {Basis label}{Element of $\F_q$}
+  {The label of a standard basis state of one system.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{v}
+  {Pauli label}{Pair in $\F_q^2$}
+  {The pair $(a,b)$ of a shift label and a phase label.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{W_v}
+  {Weyl operator}{Unitary operator on one system}
+  {The product $X(a)Z(b)$ for $v=(a,b)$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\operatorname{PCliff}}
+  {Projective Clifford group}{Group}
+  {The unitaries of one system that permute the axes $\mathbb CW_v$ under conjugation, up to scalars.}
+  {}
+  {eq:projective-clifford-sequence}
+\ReaderSymbol{sec:dictionary}{\operatorname{Sp}_{2e}}
+  {Symplectic group}{Group}
+  {The $\F_p$-linear maps of the labels $\F_q^2$ that preserve the trace-symplectic form.}
+  {}
+  {eq:projective-clifford-sequence}
+\ReaderSymbol{sec:dictionary}{n}
+  {Number of parties}{Positive integer}
+  {The number of systems of a stabilizer state.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\mathcal S}
+  {Stabilizer group}{Abelian group of order $q^n$}
+  {The Pauli operators that fix the state.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{L}
+  {Label group}{Additive subgroup of $(\F_q^2)^n$}
+  {The labels of the stabilizer group. With a party set as argument, only the labels supported in that set.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\ell}
+  {Stabilizer label}{Element of the label group}
+  {One Pauli label for every party.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\widetilde W_\ell}
+  {Stabilizer lift}{Pauli operator}
+  {The multiple of $W_\ell$ that belongs to the stabilizer group.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{W_\ell}
+  {Weyl operator of a label}{Tensor product of Weyl operators}
+  {The Weyl operator with label $\ell$, one factor for each party.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\alpha_\ell}
+  {Lift scalar}{Nonzero complex number}
+  {The factor between $W_\ell$ and its stabilizer lift.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\psi}
+  {Stabilizer state}{State vector}
+  {The state fixed by the stabilizer group.}
+  {}
+  {eq:stabilizer-projector}
+\ReaderSymbol{sec:dictionary}{\supp}
+  {Support}{Set of parties}
+  {The parties at which a label is not zero.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{A}
+  {Party set}{Set of parties}
+  {The parties that are kept in a reduced state.}
+  {}
+  {eq:reduced-stabilizer-state}
+\ReaderSymbol{sec:dictionary}{\rho^\psi_A}
+  {Reduced state}{Density operator}
+  {The state of the parties in $A$, after the others are traced out.}
+  {}
+  {eq:reduced-stabilizer-state}
+\ReaderSymbol{sec:dictionary}{W_{(c,h)}}
+  {Stabilizer of the code state}{Pauli operator}
+  {The operator $X(c)Z(h)$, with one factor for each coordinate.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{c}
+  {Codeword}{Word of $C$}
+  {A word of the classical code.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{h}
+  {Dual word}{Word of $C^\perp$}
+  {A word of the dual code.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{c_i}
+  {Coordinate of a codeword}{Element of $\F_q$}
+  {The entry of $c$ at coordinate $i$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{h_i}
+  {Coordinate of a dual word}{Element of $\F_q$}
+  {The entry of $h$ at coordinate $i$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{i}
+  {Coordinate}{Integer from $1$ to $2m$}
+  {The coordinate over which the tensor product runs.}
+  {}
+  {passage:css-lifts}
+\ReaderSymbol{sec:dictionary}{L_C}
+  {Label group of the code state}{Subspace of $\F_q^{4m}$}
+  {The labels $(c,h)$ with $c$ in $C$ and $h$ in $C^\perp$. With a party set as argument, only the labels supported in that set.}
+  {}
+  {prop:mds-css-ame-dictionary}
+\ReaderSymbol{sec:dictionary}{I}
+  {Retained coordinates}{Set of $m$ coordinates}
+  {The coordinates to which the code is punctured.}
+  {}
+  {prop:mds-css-ame-dictionary}
+\ReaderSymbol{sec:dictionary}{q^{-m}I}
+  {Maximally mixed state}{Density operator}
+  {The identity operator on $m$ systems, divided by its trace.}
+  {}
+  {prop:mds-css-ame-dictionary}
+\ReaderSymbol{sec:dictionary}{\PP^2}
+  {Projective plane}{Set of points}
+  {The points are the lines through the origin of a three-dimensional space over the field in brackets.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{H}
+  {Parity-check matrix}{Three-by-six matrix over $\F_q$}
+  {Its columns are representatives of the six points of the arc.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{[6,3,4]_q}
+  {Six-point code parameters}{Length, dimension and distance}
+  {A linear code over $\F_q$ with length $6$, dimension $3$ and minimum distance $4$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{[6,3]_q}
+  {Length and dimension}{Code parameters}
+  {A linear code over $\F_q$ with length $6$ and dimension $3$. Nothing is said about its distance.}
+  {}
+  {thm:dictionary}
+\ReaderSymbol{sec:dictionary}{S}
+  {Party set}{Set of parties}
+  {The parties that are kept in the reduced state of a code state.}
+  {}
+  {eq:css-reduced-state}
+\ReaderSymbol{sec:dictionary}{\rho^C_S}
+  {Reduced code state}{Density operator}
+  {The state of the parties in $S$ when the whole system is in the state of the code $C$.}
+  {}
+  {eq:css-reduced-state}
+\ReaderSymbol{sec:dictionary}{C_X}
+  {X-part of the labels}{Subspace of $L_C$}
+  {The labels $(c,0)$ with $c$ in $C$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{C^\perp_Z}
+  {Z-part of the labels}{Subspace of $L_C$}
+  {The labels $(0,h)$ with $h$ in $C^\perp$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{H_t}
+  {Pencil matrix}{Three-by-six matrix}
+  {The parity-check matrix of the pencil at the parameter $t$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{proof-thm:dictionary}{c}
+  {Codeword of small weight}{Nonzero word of $C$}
+  {A word with at most three nonzero entries, assumed to exist.}
+  {}
+  {thm:dictionary}
+\ReaderSymbol{proof-thm:dictionary}{A}
+  {Party set}{Set of three parties}
+  {A set that contains the support of the word $c$.}
+  {}
+  {thm:dictionary}
+\ReaderSymbol{proof-thm:dictionary}{\rho_A}
+  {Reduced state}{Density operator}
+  {The state of the three parties in $A$.}
+  {}
+  {eq:reduced-stabilizer-state}
+\ReaderSymbol{proof-thm:dictionary}{a}
+  {Column multiplier}{Nonzero element of $\F_q$}
+  {The factor by which one coordinate is rescaled.}
+  {}
+  {thm:dictionary}
+\ReaderSymbol{proof-thm:dictionary}{b}
+  {Pauli label}{Element of $\F_q$}
+  {The argument of a shift or a phase operator before the rescaling.}
+  {}
+  {thm:dictionary}
+
+% --- Section 3, before the prime-power part ---
+\ReaderUse{sec:exact-logical}{paper-start}{q}
+\ReaderUse{sec:exact-logical}{paper-start}{\F_q}
+\ReaderUse{sec:exact-logical}{paper-start}{[2m,m,m+1]_q}
+\ReaderUse{sec:exact-logical}{paper-start}{C}
+\ReaderUse{sec:exact-logical}{paper-start}{C^\perp}
+\ReaderUse{sec:exact-logical}{paper-start}{C^{\star2}}
+\ReaderUse{sec:exact-logical}{paper-start}{T}
+\ReaderUse{sec:exact-logical}{paper-start}{\diag}
+\ReaderUse{sec:exact-logical}{paper-start}{\mathrm{SL}_2}
+\ReaderUse{sec:exact-logical}{paper-start}{\F_p}
+\ReaderUse{sec:exact-logical}{paper-start}{M_2}
+\ReaderUse{sec:exact-logical}{sec:introduction}{m}
+\ReaderUse{sec:exact-logical}{sec:introduction}{p}
+\ReaderUse{sec:exact-logical}{sec:introduction}{e}
+\ReaderUse{sec:exact-logical}{sec:introduction}{|\Psi_C\rangle}
+\ReaderAlias{sec:exact-logical}{|\Psi_C\rangle}{\lvert\Psi_C\rangle}
+\ReaderUse{sec:exact-logical}{sec:dictionary}{L_C}
+\ReaderUse{sec:exact-logical}{sec:dictionary}{C_X}
+\ReaderUse{sec:exact-logical}{sec:dictionary}{C^\perp_Z}
+\ReaderUse{sec:exact-logical}{sec:introduction}{X}
+\ReaderUse{sec:exact-logical}{sec:introduction}{Z}
+\ReaderAlias{sec:exact-logical}{C^\perp_Z}{C_Z^\perp}
+\ReaderSymbol{sec:exact-logical}{\Cond}
+  {Conductor}{Vector space over $\F_q$}
+  {$\Cond(E,F)$ consists of the vectors in $\F_q^n$ whose coordinatewise product with every word of $E$ lies in $F$.}
+  {}
+  {passage:conductor}
+\ReaderSymbol{sec:exact-logical}{\tau}
+  {Field automorphism}{Element of the Galois group of $\F_q$ over $\F_p$}
+  {It acts on a code by applying the automorphism to every coordinate of every word.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{sec:exact-logical}{k}
+  {Code dimension}{Integer with $1\le k<n$}
+  {The common dimension of the codes $E$ and $F$.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{n}
+  {Code length}{Integer}
+  {The common length of the codes $E$ and $F$.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{E}
+  {Source code}{Linear code in $\F_q^n$}
+  {The code whose words are multiplied or mapped.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{F}
+  {Target code}{Linear code in $\F_q^n$}
+  {The code in which the images must lie.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{F^\perp}
+  {Dual of the target code}{Linear code}
+  {All vectors orthogonal to every word of $F$.}
+  {}
+  {eq:conductor-schur-dual}
+\ReaderSymbol{sec:exact-logical}{[n,k,n-k+1]_q}
+  {Code parameters}{Length, dimension and distance}
+  {A linear MDS code over $\F_q$ with length $n$, dimension $k$ and the largest possible minimum distance $n-k+1$.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{s}
+  {Conductor element}{Vector}
+  {A nonzero vector of a conductor. For MDS codes with equal parameters it has no zero entry.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{s_i}
+  {Entry of a conductor element}{Nonzero element of $\F_q$}
+  {The entry of $s$ at the coordinate in the subscript.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderAlias{sec:exact-logical}{s_i}{s_j, s_1, s_{2m}}
+\ReaderSymbol{sec:exact-logical}{i}
+  {Coordinate}{Integer}
+  {A coordinate of the code.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{sec:exact-logical}{j}
+  {Input coordinate}{Integer from $1$ to $2m$}
+  {The coordinate that is regarded as the logical input of the encoder.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{L^{-T}}
+  {Inverse transpose of the logical gate}{Unitary operator}
+  {The factor at the input coordinate in the symmetry of the state that corresponds to the logical gate $L$.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{L}
+  {Logical gate}{Unitary operator}
+  {The gate that a transversal physical gate applies to the encoded system.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{F_i}
+  {Local symplectic block}{Two-by-two matrix over $\F_q$}
+  {The action of the Clifford gate at coordinate $i$ on Pauli labels.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{\alpha_i}
+  {Entry from X to X}{Element of $\F_q$}
+  {The upper left entry of the block at coordinate $i$.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{\beta_i}
+  {Entry from Z to X}{Element of $\F_q$}
+  {The upper right entry of the block at coordinate $i$.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{\gamma_i}
+  {Entry from X to Z}{Element of $\F_q$}
+  {The lower left entry of the block at coordinate $i$.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{\delta_i}
+  {Entry from Z to Z}{Element of $\F_q$}
+  {The lower right entry of the block at coordinate $i$.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{sec:exact-logical}{D_\alpha}
+  {Diagonal matrix of block entries}{Diagonal matrix of size $2m$}
+  {The entries with the letter in the subscript, one for each coordinate.}
+  {}
+  {sec:exact-logical}
+\ReaderAlias{sec:exact-logical}{D_\alpha}{D_\beta, D_\gamma, D_\delta}
+\ReaderSymbol{sec:exact-logical}{\mathcal A_C}
+  {Coordinatewise endomorphism algebra}{Algebra}
+  {The maps of Pauli labels that act at each coordinate by a matrix over $\F_q$ and preserve $L_C$.}
+  {}
+  {eq:css-endomorphism-algebra}
+\ReaderSymbol{sec:exact-logical}{S}
+  {Diagonal equivalence}{Nonsingular diagonal matrix}
+  {The matrix with diagonal $s$, which carries $C$ onto $C^\perp$.}
+  {}
+  {eq:diagonal-duality-witness}
+\ReaderSymbol{sec:exact-logical}{N}
+  {Normalizer}{Subgroup of $\mathrm{SL}_2(q)$}
+  {The matrices $g$ with $gTg^{-1}=T$.}
+  {}
+  {fig:symmetry-groups}
+\ReaderSymbol{proof-prop:diagonal-multiplier-line}{S}
+  {Support}{Set of coordinates}
+  {The coordinates at which $s$ is not zero.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{proof-prop:diagonal-multiplier-line}{w}
+  {Support size}{Positive integer}
+  {The number of coordinates at which $s$ is not zero.}
+  {}
+  {prop:diagonal-multiplier-line}
+\ReaderSymbol{prop:two-endomorphism-algebras}{a}
+  {Matrix entry}{Element of $\F_q$}
+  {The upper left entry of a two-by-two matrix.}
+  {}
+  {prop:two-endomorphism-algebras}
+\ReaderSymbol{prop:two-endomorphism-algebras}{b}
+  {Matrix entry}{Element of $\F_q$}
+  {The upper right entry of a two-by-two matrix.}
+  {}
+  {prop:two-endomorphism-algebras}
+\ReaderSymbol{prop:two-endomorphism-algebras}{c}
+  {Matrix entry}{Element of $\F_q$}
+  {The lower left entry of a two-by-two matrix.}
+  {}
+  {prop:two-endomorphism-algebras}
+\ReaderSymbol{prop:two-endomorphism-algebras}{d}
+  {Matrix entry}{Element of $\F_q$}
+  {The lower right entry of a two-by-two matrix.}
+  {}
+  {prop:two-endomorphism-algebras}
+\ReaderUse{proof-prop:two-endomorphism-algebras}{prop:two-endomorphism-algebras}{a}
+\ReaderUse{proof-prop:two-endomorphism-algebras}{prop:two-endomorphism-algebras}{b}
+\ReaderUse{proof-prop:two-endomorphism-algebras}{prop:two-endomorphism-algebras}{c}
+\ReaderUse{proof-prop:two-endomorphism-algebras}{prop:two-endomorphism-algebras}{d}
+\ReaderUse{proof-thm:diagonal-isodual-transversal-group}{sec:dictionary}{X}
+\ReaderUse{proof-thm:diagonal-isodual-transversal-group}{sec:dictionary}{Z}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{a}
+  {Field element}{Element of $\F_q$}
+  {In $\diag(a,a^{-1})$ a nonzero element, which gives one matrix of the torus. In $X(a)$ any element, the label of a shift operator.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{b}
+  {Phase label}{Element of $\F_q$}
+  {The argument of a phase operator.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{\lambda}
+  {Lower shear parameter}{Element of $\F_q$}
+  {It scales the lower left entries $\lambda s_i$.}
+  {}
+  {eq:duality-shears}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{\mu}
+  {Upper shear parameter}{Element of $\F_q$}
+  {It scales the upper right entries $\mu s_i^{-1}$.}
+  {}
+  {eq:duality-shears}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{F_i^-}
+  {Lower shear at one site}{Matrix in $\mathrm{SL}_2(q)$}
+  {It adds $\lambda s_i$ times the X-label to the Z-label at coordinate $i$.}
+  {}
+  {eq:duality-shears}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{F_i^+}
+  {Upper shear at one site}{Matrix in $\mathrm{SL}_2(q)$}
+  {It adds $\mu s_i^{-1}$ times the Z-label to the X-label at coordinate $i$.}
+  {}
+  {eq:duality-shears}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{c}
+  {Codeword}{Word of $C$}
+  {The X-part of a label in $L_C$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{h}
+  {Dual word}{Word of $C^\perp$}
+  {The Z-part of a label in $L_C$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{j}
+  {Input party}{Integer from $1$ to $2m$}
+  {In $s_i/s_j$ any coordinate. Elsewhere the party that is regarded as the logical input.}
+  {}
+  {sec:exact-logical}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{U^{-T}}
+  {Inverse transpose of the input unitary}{Unitary operator}
+  {The logical gate that corresponds to the factor $U$ at the input. For a unitary it is the complex conjugate of $U$.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{U}
+  {Input unitary}{Unitary operator}
+  {The factor of the state symmetry at the input party.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{A}
+  {Input block}{Matrix in $\mathrm{SL}_2(q)$}
+  {The action of the input unitary on Pauli labels.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderSymbol{proof-thm:diagonal-isodual-transversal-group}{R}
+  {Sign change}{Diagonal matrix}
+  {The matrix $\diag(1,-1)$, which changes the sign of the Z-label.}
+  {}
+  {thm:diagonal-isodual-transversal-group}
+\ReaderUse{prop:site-dependent-realization}{prop:two-endomorphism-algebras}{a}
+\ReaderUse{prop:site-dependent-realization}{prop:two-endomorphism-algebras}{b}
+\ReaderUse{prop:site-dependent-realization}{prop:two-endomorphism-algebras}{c}
+\ReaderUse{prop:site-dependent-realization}{prop:two-endomorphism-algebras}{d}
+\ReaderSymbol{prop:site-dependent-realization}{A}
+  {Block at the input}{Matrix in $\mathrm{SL}_2(q)$}
+  {The matrix that acts on the Pauli labels at the input coordinate $j$.}
+  {}
+  {prop:site-dependent-realization}
+\ReaderSymbol{prop:site-dependent-realization}{t_i}
+  {Conductor ratio}{Nonzero element of $\F_q$}
+  {The ratio $s_i/s_j$ of the conductor entries at coordinate $i$ and at the input.}
+  {}
+  {prop:site-dependent-realization}
+\ReaderSymbol{prop:site-dependent-realization}{\phi_i}
+  {Propagation to one site}{Automorphism of $\mathrm{SL}_2(q)$}
+  {It sends the block at the input to the block at coordinate $i$.}
+  {}
+  {eq:site-propagation}
+
+% --- Section 3.1 ---
+\ReaderSymbol{subsec:additive-labels}{e}
+  {Degree over the prime field}{Positive integer}
+  {The exponent in $q=p^e$, which is the dimension of $\F_q$ over $\F_p$.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\Gamma}
+  {Galois group}{Group of order $e$}
+  {All automorphisms of the field $\F_q$.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\F_4}
+  {Field with four elements}{Field}
+  {The field of the hexacode.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{subsec:additive-labels}{c}
+  {Codeword}{Word of $E$}
+  {A word with coordinates $c_1,\ldots,c_n$.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{c_1}
+  {Coordinate of a codeword}{Element of $\F_q$}
+  {The entry at the coordinate in the subscript.}
+  {}
+  {subsec:additive-labels}
+\ReaderAlias{subsec:additive-labels}{c_1}{c_n}
+\ReaderSymbol{subsec:additive-labels}{s}
+  {Diagonal equivalence}{Vector over $\F_q$}
+  {A vector that multiplies words coordinate by coordinate. In $F=s\star E$ it has no zero entry. In the Galois decomposition it is any element of the conductor of the sector.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\Cond_{\F_p}}
+  {Additive conductor}{Vector space over $\F_p$}
+  {All coordinatewise $\F_p$-linear maps that carry the first code into the second.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\End_{\F_p}}
+  {Additive endomorphisms}{Ring}
+  {The $\F_p$-linear maps from $\F_q$ to itself.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\alpha}
+  {Coordinatewise additive map}{Element of $\End_{\F_p}(\F_q)^n$}
+  {One $\F_p$-linear map of $\F_q$ for each coordinate.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\alpha_i}
+  {Map at one coordinate}{$\F_p$-linear map of $\F_q$}
+  {The component of $\alpha$ at the coordinate in the subscript.}
+  {}
+  {subsec:additive-labels}
+\ReaderAlias{subsec:additive-labels}{\alpha_i}{\alpha_1, \alpha_n}
+\ReaderSymbol{subsec:additive-labels}{I_k}
+  {Identity matrix}{Square matrix of size $k$}
+  {The left block of a systematic generator matrix.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{I}
+  {Information set}{Set of $k$ coordinates}
+  {The coordinates on which the generator matrix is the identity.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{A}
+  {Systematic block}{Matrix over $\F_q$ without zero entries}
+  {The part of the systematic generator matrix outside the information set. It has $k$ rows and $n-k$ columns.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{A_{ij}}
+  {Entry of the systematic block}{Nonzero element of $\F_q$}
+  {The entry in the row and the column given by the subscript.}
+  {}
+  {subsec:additive-labels}
+\ReaderAlias{subsec:additive-labels}{A_{ij}}{A_{11}, A_{i1}, A_{1j}}
+\ReaderSymbol{subsec:additive-labels}{i}
+  {Row or coordinate}{Positive integer}
+  {A row of the systematic block in the normalized matrix, and a coordinate of the code elsewhere.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{j}
+  {Column or input coordinate}{Positive integer}
+  {A column of the systematic block in the normalized matrix. In the statement on transversal groups it is the input coordinate.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{N_E}
+  {Normalized matrix}{Matrix over $\F_q$}
+  {The systematic block after rows and columns are rescaled so that its first row and first column consist of ones. The subscript names the code.}
+  {}
+  {subsec:additive-labels}
+\ReaderAlias{subsec:additive-labels}{N_E}{N_F, N_{\tau E}, N_{E_0}}
+\ReaderSymbol{subsec:additive-labels}{K_E}
+  {Cross-ratio field}{Subfield of $\F_q$}
+  {The field generated over $\F_p$ by the entries of the normalized matrix of the code in the subscript.}
+  {}
+  {subsec:additive-labels}
+\ReaderAlias{subsec:additive-labels}{K_E}{K_F, K_{E^\perp}}
+\ReaderSymbol{subsec:additive-labels}{K_C}
+  {Cross-ratio field of the code}{Subfield of $\F_q$}
+  {The smallest field over which $C$ is diagonally equivalent to a code.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{subsec:additive-labels}{E^\perp}
+  {Dual of the source code}{Linear code}
+  {All vectors orthogonal to every word of $E$.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{subsec:additive-labels}{E_0}
+  {Code over a subfield}{Linear code over a subfield}
+  {A code whose extension of scalars to $\F_q$ is $E$ or is diagonally equivalent to $E$.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{subsec:additive-labels}{F_0}
+  {Target code over a subfield}{Linear code over $K$}
+  {A code whose extension of scalars to $\F_q$ is $F$.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{subsec:additive-labels}{K}
+  {Cross-ratio field}{Subfield of $\F_q$}
+  {The subfield over which the maps are linear or semilinear. For a pair of equivalent codes it is their common cross-ratio field, and for one code $C$ it is $K_C$.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{subsec:additive-labels}{\sigma}
+  {Automorphism of the subfield}{Element of the Galois group of $K$ over $\F_p$}
+  {An automorphism of the subfield $K$. For a conductor it is the common restriction to $K$ of the field automorphisms that occur in it.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\End_K^\sigma}
+  {Semilinear maps}{Vector space}
+  {The additive maps $\nu$ of $\F_q$ with $\nu(\lambda u)=\sigma(\lambda)\nu(u)$ for $\lambda$ in $K$.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\End_{K_C}}
+  {Linear endomorphisms}{Ring}
+  {The maps of a space to itself that are linear over the field in the subscript.}
+  {}
+  {prop:additive-conductor}
+\ReaderAlias{subsec:additive-labels}{\End_{K_C}}{\End_K}
+\ReaderSymbol{subsec:additive-labels}{\nu}
+  {Semilinear map}{Additive map of $\F_q$}
+  {A $\sigma$-semilinear map over $K$, applied in the same way at every coordinate.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\lambda}
+  {Scalar of the subfield}{Element of $K$}
+  {A scalar that is taken out of a linear or semilinear map.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{u}
+  {Argument of a map}{Element of $\F_q$}
+  {The element to which a semilinear map is applied.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{K_0}
+  {Fixed field}{Subfield of $K_C$}
+  {The elements of $K_C$ fixed by $\sigma$. A superscript $\times$ marks the nonzero elements. In the Hermitian type $K_C$ has degree two over it.}
+  {}
+  {subsec:additive-labels}
+\ReaderAlias{subsec:additive-labels}{K_0}{K_0^\times}
+\ReaderSymbol{subsec:additive-labels}{G^{\mathrm{add}}_C}
+  {Additive label group}{Group}
+  {The coordinatewise $\F_p$-linear maps of Pauli labels that preserve $L_C$ and, at every coordinate, the trace-symplectic form.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\omega}
+  {Trace-symplectic form}{$\F_p$-bilinear form on $\F_q^2$}
+  {$\omega((x,z),(x',z'))$ is the trace to $\F_p$ of $xz'-x'z$.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{\Tr_{\F_q/\F_p}}
+  {Field trace}{Map from $\F_q$ to $\F_p$}
+  {The sum of the images of an element under all automorphisms of $\F_q$.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{x}
+  {X-label}{Element of $\F_q$}
+  {The first component of the Pauli label at one coordinate.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{z}
+  {Z-label}{Element of $\F_q$}
+  {The second component of the Pauli label at one coordinate.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{x'}
+  {X-label of a second label}{Element of $\F_q$}
+  {The first component of the second argument of a form.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{z'}
+  {Z-label of a second label}{Element of $\F_q$}
+  {The second component of the second argument of a form.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{subsec:additive-labels}{d}
+  {Degree over the cross-ratio field}{Positive integer}
+  {The dimension of $\F_q$ over $K=K_C$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{subsec:additive-labels}{\mathrm{GL}_d}
+  {General linear group}{Group}
+  {All invertible matrices of size $d$ over the field in brackets.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{subsec:additive-labels}{\mathrm{Sp}_{2d}}
+  {Symplectic group}{Group}
+  {The isometries of a nondegenerate alternating form in dimension $2d$ over the field in brackets.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{subsec:additive-labels}{\mathrm{GU}_{2d}}
+  {Unitary group}{Group}
+  {The isometries of a nondegenerate Hermitian form. The field in brackets is the fixed field, and the numerical subscript is the dimension.}
+  {}
+  {thm:additive-label-groups}
+\ReaderAlias{subsec:additive-labels}{\mathrm{GU}_{2d}}{\mathrm{GU}_2}
+\ReaderSymbol{subsec:additive-labels}{M_{2d}}
+  {Matrix algebra}{Algebra}
+  {All square matrices of size $2d$ over the field in brackets.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{subsec:additive-labels}{\mathrm{Sp}_{2e}}
+  {Symplectic group of the labels}{Group}
+  {The $\F_p$-linear maps of the label plane $\F_q^2$ that preserve the trace-symplectic form.}
+  {}
+  {eq:projective-clifford-sequence}
+\ReaderSymbol{subsec:additive-labels}{\operatorname{PCliff}}
+  {Projective Clifford group}{Group}
+  {The Clifford unitaries of one system, up to scalars.}
+  {}
+  {eq:projective-clifford-sequence}
+\ReaderSymbol{subsec:additive-labels}{\pi_j}
+  {Projection to the input}{Group homomorphism}
+  {It keeps only the label map at the coordinate $j$.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{subsec:additive-labels}{R}
+  {Sign change}{Map of Pauli labels}
+  {It sends $(x,z)$ to $(x,-z)$.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{subsec:additive-labels}{[6,3,4]_4}
+  {Hexacode parameters}{Length, dimension and distance}
+  {A linear code over $\F_4$ with length $6$, dimension $3$ and minimum distance $4$.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{subsec:additive-labels}{[4,2,3]_q}
+  {Code parameters for four coordinates}{Length, dimension and distance}
+  {A linear code over $\F_q$ with length $4$, dimension $2$ and minimum distance $3$.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{lem:cross-ratio-field}{L}
+  {Subfield}{Subfield of $\F_q$}
+  {A field over which a diagonally equivalent code can be defined.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{prop:additive-conductor}{x}
+  {Codeword}{Word of $E$}
+  {The vector to which a coordinatewise map is applied.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{prop:additive-conductor}{r}
+  {Diagonal twist}{Vector in $(K^\times)^n$}
+  {It carries $\sigma(E_0)$ onto $F_0$ by coordinatewise multiplication.}
+  {}
+  {prop:additive-conductor}
+\ReaderUse{proof-lem:cross-ratio-field}{lem:cross-ratio-field}{L}
+\ReaderSymbol{proof-lem:cross-ratio-field}{s_I}
+  {Entries on the information set}{Vector of length $k$}
+  {The entries of $s$ at the coordinates in $I$.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{proof-lem:cross-ratio-field}{s_J}
+  {Entries off the information set}{Vector of length $n-k$}
+  {The entries of $s$ at the coordinates in $J$.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{proof-lem:cross-ratio-field}{J}
+  {Complement of the information set}{Set of $n-k$ coordinates}
+  {The coordinates outside $I$.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderSymbol{proof-lem:cross-ratio-field}{E_0^\perp}
+  {Dual over the subfield}{Linear code over $L$}
+  {The dual code of $E_0$.}
+  {}
+  {lem:cross-ratio-field}
+\ReaderUse{proof-prop:additive-conductor}{prop:additive-conductor}{r}
+\ReaderSymbol{proof-prop:additive-conductor}{\phi}
+  {Additive map}{$\F_p$-linear map of $\F_q$}
+  {Any element of $\End_{\F_p}(\F_q)$.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{c_\tau}
+  {Coefficient of an automorphism}{Element of $\F_q$}
+  {The coefficient of $\tau$ in the expansion of an additive map.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{c}
+  {Constant}{Element of $\F_q$}
+  {A scalar by which a map is multiplied from the left.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{s_\tau}
+  {Component of an automorphism}{Vector in $\F_q^n$}
+  {The coefficients of $\tau$ in the expansion of $\alpha$, one for each coordinate.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{s_{\tau,i}}
+  {Entry of a component}{Element of $\F_q$}
+  {The coefficient of $\tau$ at coordinate $i$.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{a}
+  {Field generator}{Element of $\F_q$}
+  {An element that generates $\F_q$ over $\F_p$.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{m_a}
+  {Multiplication map}{Linear map of $\F_q$}
+  {Multiplication by the element in the subscript.}
+  {}
+  {prop:additive-conductor}
+\ReaderAlias{proof-prop:additive-conductor}{m_a}{m_c, m_{\rho(a)}}
+\ReaderSymbol{proof-prop:additive-conductor}{\rho}
+  {Another automorphism}{Element of $\Gamma$}
+  {An automorphism different from $\tau$ whose component is removed.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-prop:additive-conductor}{\tau'}
+  {Second automorphism}{Element of $\Gamma$}
+  {An automorphism that is compared with $\tau$.}
+  {}
+  {prop:additive-conductor}
+\ReaderSymbol{proof-thm:additive-label-groups}{\mathrm{GL}_K}
+  {Linear automorphisms}{Group}
+  {The invertible $K$-linear maps of the space in brackets.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\lambda}
+  {Scalar of the subfield}{Element of $K$}
+  {A scalar by which a label is multiplied. In the rescaling of $r$ it is the nonzero scalar with $\sigma(r)=\lambda r$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{D}
+  {Diagonal reduction}{Invertible diagonal matrix}
+  {It carries a code defined over $K$ onto $C$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{C_0}
+  {Code over the cross-ratio field}{Linear code over $K$}
+  {A code whose extension of scalars is $C$ after the diagonal reduction.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{C_0^\perp}
+  {Dual over the cross-ratio field}{Linear code over $K$}
+  {The dual code of $C_0$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{L_{C_0\otimes\F_q}}
+  {Label group after reduction}{Subspace of labels}
+  {The label group of the code obtained from $C_0$ by extending scalars to $\F_q$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\mu}
+  {Block from X to X}{$K$-linear map of $\F_q$}
+  {The first diagonal block of a label map, the same at every coordinate.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\mu'}
+  {Block from Z to Z}{$K$-linear map of $\F_q$}
+  {The second diagonal block of a label map, the same at every coordinate.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\nu}
+  {Block from Z to X}{$\sigma$-semilinear map of $\F_q$}
+  {The upper off-diagonal block of a label map, up to the twist by $r^{-1}$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\nu'}
+  {Block from X to Z}{$\sigma$-semilinear map of $\F_q$}
+  {The lower off-diagonal block of a label map, up to the twist by $r$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{T_K}
+  {Trace to the subfield}{Map from $\F_q$ to $K$}
+  {The trace of $\F_q$ over $K$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\Tr_{\F_q/K}}
+  {Trace to the subfield}{Map from $\F_q$ to $K$}
+  {The sum of the images of an element under the automorphisms of $\F_q$ that fix $K$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\Tr_{K/\F_p}}
+  {Trace of the subfield}{Map from $K$ to $\F_p$}
+  {The sum of the images of an element under all automorphisms of $K$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\Tr_{K/K_0}}
+  {Trace to the fixed field}{Map from $K$ to $K_0$}
+  {The sum of an element and its image under $\sigma$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{r}
+  {Diagonal twist}{Vector in $(K^\times)^{2m}$}
+  {It carries $\sigma(C_0)$ onto $C_0^\perp$. After rescaling, its entries lie in $K_0$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{r_i}
+  {Entry of the twist}{Nonzero element of $K_0$}
+  {The entry of $r$ at coordinate $i$, after rescaling.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\kappa}
+  {Rescaling factor}{Nonzero element of $K$}
+  {An element with $\lambda=\kappa/\sigma(\kappa)$, supplied by Hilbert's Theorem 90.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{W}
+  {Label space of one coordinate}{$K$-space of dimension $2d$}
+  {The space $\F_q\oplus\F_q$ on which $\lambda$ in $K$ acts by $\lambda$ on the first part and by $\sigma(\lambda)$ on the second.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{h}
+  {Common label map}{$K$-linear map of $W$}
+  {The one map, with blocks $\mu,\nu,\nu',\mu'$, from which the label maps at all coordinates arise.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\Delta_i}
+  {Rescaling at one coordinate}{Map of $W$}
+  {It sends $(x,z)$ to $(x,r_iz)$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{H}
+  {Skew-Hermitian form}{Form on $W$ with values in $K$}
+  {Linear in the first variable and $\sigma$-semilinear in the second. For $\sigma=1$ it is alternating.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{w}
+  {Label}{Element of $W$}
+  {A label, that is, a vector of $W$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{w'}
+  {Second label}{Element of $W$}
+  {A second label, that is, another vector of $W$.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{proof-thm:additive-label-groups}{\varepsilon}
+  {Skew scalar}{Nonzero element of $K$}
+  {An element with $\sigma(\varepsilon)=-\varepsilon$. It turns the skew-Hermitian form into a Hermitian one.}
+  {}
+  {thm:additive-label-groups}
+\ReaderSymbol{passage:polarization}{h}
+  {Hermitian form}{Form with values in $K$}
+  {Any Hermitian form over $K$ with respect to $\sigma$.}
+  {}
+  {passage:polarization}
+\ReaderSymbol{passage:polarization}{u}
+  {First vector}{Vector}
+  {A vector of the space on which the form is defined.}
+  {}
+  {passage:polarization}
+\ReaderSymbol{passage:polarization}{v}
+  {Second vector}{Vector}
+  {A vector of the space on which the form is defined.}
+  {}
+  {passage:polarization}
+\ReaderSymbol{passage:polarization}{N_{K/K_0}}
+  {Norm to the fixed field}{Map from $K$ to $K_0$}
+  {The product of an element and its image under $\sigma$.}
+  {}
+  {passage:polarization}
+\ReaderSymbol{passage:scalar-blocks}{a}
+  {Coefficient of the first diagonal block}{Element of $\F_q$}
+  {The map $\mu$ is multiplication by $a$.}
+  {}
+  {passage:scalar-blocks}
+\ReaderSymbol{passage:scalar-blocks}{b}
+  {Coefficient of the upper block}{Element of $\F_q$}
+  {The map $\nu$ is $\sigma$ followed by multiplication by $b$.}
+  {}
+  {passage:scalar-blocks}
+\ReaderSymbol{passage:scalar-blocks}{c}
+  {Coefficient of the lower block}{Element of $\F_q$}
+  {The map $\nu'$ is $\sigma$ followed by multiplication by $c$.}
+  {}
+  {passage:scalar-blocks}
+\ReaderSymbol{passage:scalar-blocks}{d}
+  {Degree or coefficient}{Integer or element of $\F_q$}
+  {In $d=1$ the degree of $\F_q$ over $K$. Later in this passage the map $\mu'$ is multiplication by $d$.}
+  {}
+  {passage:scalar-blocks}
+\ReaderUse{proof-cor:prime-power-transversal-group}{sec:dictionary}{X}
+\ReaderUse{proof-cor:prime-power-transversal-group}{sec:dictionary}{Z}
+\ReaderSymbol{proof-cor:prime-power-transversal-group}{U}
+  {Input unitary}{Unitary operator}
+  {The factor of the state symmetry at the input coordinate.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{proof-cor:prime-power-transversal-group}{g}
+  {Label symmetry}{Element of $G^{\mathrm{add}}_C$}
+  {The action of a symmetry of the state on Pauli labels.}
+  {}
+  {cor:prime-power-transversal-group}
+\ReaderSymbol{proof-cor:prime-power-transversal-group}{a}
+  {Shift label}{Element of $\F_q$}
+  {The argument of a shift operator.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-cor:prime-power-transversal-group}{b}
+  {Phase label}{Element of $\F_q$}
+  {The argument of a phase operator.}
+  {}
+  {sec:dictionary}
+
+% --- Section 4 ---
+\ReaderUse{sec:association}{paper-start}{q}
+\ReaderUse{sec:association}{paper-start}{\F_q}
+\ReaderUse{sec:association}{paper-start}{[2m,m,m+1]_q}
+\ReaderUse{sec:association}{paper-start}{C}
+\ReaderUse{sec:association}{paper-start}{C^\perp}
+\ReaderUse{sec:association}{paper-start}{\F_p}
+\ReaderUse{sec:association}{sec:introduction}{p}
+\ReaderUse{sec:association}{sec:introduction}{e}
+\ReaderUse{sec:association}{sec:introduction}{|\Psi_C\rangle}
+\ReaderAlias{sec:association}{|\Psi_C\rangle}{\lvert\Psi_C\rangle, \Psi_C}
+\ReaderSymbol{sec:association}{m}
+  {Half length}{Integer, at least $2$}
+  {The number of rows of the generator matrix. The configuration has $2m$ points.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{\PP^{m-1}}
+  {Projective space}{Set of points}
+  {The projective space of dimension $m-1$ in which the marked points lie.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{G}
+  {Generator matrix}{Matrix with $m$ rows and $2m$ columns}
+  {Its rows form an ordered basis of the code $C$.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{\Delta_S}
+  {Maximal minor}{Nonzero element of $\F_q$}
+  {The determinant of the $m$ columns of the generator matrix that the subscript names.}
+  {}
+  {sec:association}
+\ReaderAlias{sec:association}{\Delta_S}{\Delta_{S^c}, \Delta_B, \Delta_{B^c}}
+\ReaderSymbol{sec:association}{S}
+  {Chosen coordinates}{Set of $m$ coordinates}
+  {The set that indexes one entry of the association tensor.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{S^c}
+  {Complementary coordinates}{Set of $m$ coordinates}
+  {The coordinates outside $S$.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{\epsilon}
+  {Shuffle sign}{Sign}
+  {The sign of the permutation that lists first the chosen set and then its complement, each in increasing order.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{\alpha}
+  {Association tensor}{Projective vector}
+  {Its entries are the signed products of complementary maximal minors of the code in brackets.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{v_i}
+  {Column of the generator matrix}{Vector in $\F_q^m$}
+  {The column with the number in the subscript.}
+  {}
+  {sec:association}
+\ReaderAlias{sec:association}{v_i}{v_1, v_{2m}}
+\ReaderSymbol{sec:association}{w}
+  {Auxiliary vectors}{Vectors with two components}
+  {The vectors $w_1,\ldots,w_{2m}$ that are paired with the columns.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{w_i}
+  {Auxiliary vector}{Vector with two components}
+  {The pair $(x_i,y_i)$.}
+  {}
+  {sec:association}
+\ReaderAlias{sec:association}{w_i}{w_1, w_{2m}}
+\ReaderSymbol{sec:association}{x_i}
+  {First component}{Field element}
+  {The first component of $w_i$.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{y_i}
+  {Second component}{Field element}
+  {The second component of the auxiliary vector with the number in the subscript.}
+  {}
+  {sec:association}
+\ReaderAlias{sec:association}{y_i}{y_j}
+\ReaderSymbol{sec:association}{i}
+  {Coordinate}{Integer from $1$ to $2m$}
+  {A coordinate of the code.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{j}
+  {Complementary coordinate}{Integer from $1$ to $2m$}
+  {A coordinate outside the set $S$.}
+  {}
+  {sec:association}
+\ReaderSymbol{sec:association}{D}
+  {Second code}{Linear MDS code}
+  {The code that is compared with $C$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{sec:association}{\lvert\Psi_D\rangle}
+  {State of the second code}{State of $2m$ systems}
+  {The equal-phase state of the code $D$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{sec:association}{\tau}
+  {Field automorphism}{Automorphism of $\F_q$}
+  {It acts on codes and tensors by acting on every entry.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{sec:association}{n}
+  {Matrix size}{Integer, at least $4$}
+  {The size of the square matrices in Loewy's theorem.}
+  {}
+  {sec:association}
+\ReaderSymbol{proof-thm:association-css}{B}
+  {First half}{Set of $m$ coordinates}
+  {The first $m$ coordinates, where the generator matrix is the identity.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{[I\mid A]}
+  {Systematic generator matrix}{Matrix with $m$ rows and $2m$ columns}
+  {The identity matrix followed by the block after the bar.}
+  {}
+  {thm:association-css}
+\ReaderAlias{proof-thm:association-css}{[I\mid A]}{[I\mid A^{-1}], [I\mid LAR]}
+\ReaderSymbol{proof-thm:association-css}{\operatorname{diag}(I,A)}
+  {Block diagonal matrix}{Square matrix of size $2m$}
+  {The identity matrix of size $m$ in the first block and the second argument in the other block.}
+  {}
+  {thm:association-css}
+\ReaderAlias{proof-thm:association-css}{\operatorname{diag}(I,A)}{\operatorname{diag}(I,-I)}
+\ReaderSymbol{proof-thm:association-css}{A}
+  {Systematic block}{Invertible square matrix of size $m$}
+  {The right half of the systematic generator matrix of $C$. All its square minors are nonzero.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{A'}
+  {Block of the second code}{Invertible square matrix of size $m$}
+  {The right half of the systematic generator matrix of $D$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{A^{-T}}
+  {Inverse transpose}{Square matrix of size $m$}
+  {The transpose of the inverse of $A$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{M}
+  {Two-block matrix}{Square matrix of size $2m$}
+  {It has zero diagonal blocks, the given matrix above and its inverse below. Subscripts select rows and columns, and a superscript $T$ marks the transpose.}
+  {}
+  {thm:association-css}
+\ReaderAlias{proof-thm:association-css}{M}{M(A)_{I\cup(m+J),I\cup(m+J)}, M(A)_{T,T^c}, M(A)^T}
+\ReaderSymbol{proof-thm:association-css}{C(A)}
+  {Systematic code}{Linear code of length $2m$}
+  {The words $(u,uA)$ for all $u$, with the block in brackets in the place of $A$. A superscript $\perp$ marks its dual.}
+  {}
+  {thm:association-css}
+\ReaderAlias{proof-thm:association-css}{C(A)}{C(A'), C(A)^\perp, C(-A^{-T}), C(\tau A)}
+\ReaderSymbol{proof-thm:association-css}{I}
+  {Chosen rows}{Subset of $B$}
+  {The indices in the first half that belong to $T$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{J}
+  {Chosen columns}{Subset of $B$}
+  {The indices of the second half that belong to $T$, each reduced by $m$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{T}
+  {Principal index set}{Set of coordinates}
+  {The rows and columns of a principal minor.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{T^c}
+  {Complement of the index set}{Set of coordinates}
+  {The coordinates outside $T$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{a}
+  {Size in the first half}{Nonnegative integer}
+  {The number of indices of $T$ in the first half.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{b}
+  {Size in the second half}{Nonnegative integer}
+  {The number of indices of $T$ in the second half.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{u}
+  {Message vector}{Vector of length $m$}
+  {The first half of a word of a systematic code.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{\mathbb F_q}
+  {Finite field}{Field}
+  {The field with $q$ elements.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{L}
+  {Row scaling}{Invertible diagonal matrix of size $m$}
+  {The left factor in $A'=LAR$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{R}
+  {Column scaling}{Invertible diagonal matrix of size $m$}
+  {The right factor in $A'=LAR$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{x}
+  {First half of a word}{Vector of length $m$}
+  {The entries at the first $m$ coordinates. In $\tau(x)=x^{p^j}$ it is a field element.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{y}
+  {Second half of a word}{Vector of length $m$}
+  {The entries at the last $m$ coordinates.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{x^T}
+  {Transposed vector}{Column vector}
+  {The half of a word named by the letter, written as a column.}
+  {}
+  {thm:association-css}
+\ReaderAlias{proof-thm:association-css}{x^T}{y^T}
+\ReaderSymbol{proof-thm:association-css}{p_S}
+  {Signed complementary product}{Element of $\F_q$}
+  {The entry for $S$ of the association tensor of the systematic code with the block in brackets.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{j}
+  {Frobenius exponent}{Integer from $0$ to $e-1$}
+  {The automorphism $\tau$ raises to the power $p^j$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{proof-thm:association-css}{D^\perp}
+  {Dual of the second code}{Linear code}
+  {All vectors orthogonal to every word of $D$.}
+  {}
+  {thm:association-css}
+\ReaderSymbol{passage:fourier}{C}
+  {Code}{Linear subspace of dimension $m$ in $\F_q^{2m}$}
+  {Any such subspace. It need not be MDS.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{\chi}
+  {Additive character}{Map from $\F_q$ to complex numbers}
+  {A nontrivial character of the additive group of $\F_q$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{F}
+  {Local Fourier transform}{Unitary matrix of size $q$}
+  {The matrix with entry $q^{-1/2}\chi(xy)$ in row $y$ and column $x$.}
+  {}
+  {passage:fourier}
+\ReaderAlias{passage:fourier}{F}{F_{y,x}}
+\ReaderSymbol{passage:fourier}{x}
+  {Input label}{Element of $\F_q$ or vector in $\F_q^{2m}$}
+  {A column label of the Fourier matrix. In the sum over the code it is a codeword.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{y}
+  {Output label}{Element of $\F_q$ or vector in $\F_q^{2m}$}
+  {A row label of the Fourier matrix. In the formula for the state it is a vector with one label for each coordinate.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{passage:fourier}{\Psi_{C^\perp}}
+  {State of the dual code}{State of $2m$ systems}
+  {The equal-phase state of $C^\perp$.}
+  {}
+  {passage:fourier}
+\ReaderSymbol{rem:association-example}{\F_7}
+  {Field with seven elements}{Field}
+  {The field of the example.}
+  {}
+  {rem:association-example}
+\ReaderSymbol{rem:association-example}{[I_3\mid A]}
+  {Systematic generator matrix}{Matrix with $3$ rows and $6$ columns}
+  {The identity matrix of size $3$ followed by $A$.}
+  {}
+  {rem:association-example}
+\ReaderSymbol{rem:association-example}{A}
+  {Cauchy block}{Three-by-three matrix over $\F_7$}
+  {The displayed matrix with entries $(x_i-y_j)^{-1}$.}
+  {}
+  {rem:association-example}
+\ReaderSymbol{rem:association-example}{A_{ij}}
+  {Entry of the Cauchy block}{Element of $\F_7$}
+  {The entry in the row and the column given by the subscript.}
+  {}
+  {rem:association-example}
+\ReaderAlias{rem:association-example}{A_{ij}}{A_{11}}
+\ReaderSymbol{rem:association-example}{x_i}
+  {Row value}{Element of $\F_7$}
+  {One of the values $0,1,2$.}
+  {}
+  {rem:association-example}
+\ReaderSymbol{rem:association-example}{y_j}
+  {Column value}{Element of $\F_7$}
+  {One of the values $3,4,5$.}
+  {}
+  {rem:association-example}
+
+% --- Section 5 ---
+\ReaderUse{sec:logical}{paper-start}{\F_q}
+\ReaderUse{sec:logical}{paper-start}{C}
+\ReaderUse{sec:logical}{paper-start}{C^\perp}
+\ReaderUse{sec:logical}{paper-start}{\Cond}
+\ReaderUse{sec:logical}{paper-start}{T}
+\ReaderUse{sec:logical}{paper-start}{\diag}
+\ReaderUse{sec:logical}{paper-start}{\mathrm{SL}_2}
+\ReaderUse{sec:logical}{sec:introduction}{\AME}
+\ReaderUse{sec:logical}{sec:introduction}{X}
+\ReaderUse{sec:logical}{sec:introduction}{Z}
+\ReaderUse{sec:logical}{sec:dictionary}{L_C}
+\ReaderSymbol{sec:logical}{q}
+  {Field order}{Odd prime}
+  {The number of elements of the field, and the dimension of one system.}
+  {}
+  {sec:logical}
+\ReaderSymbol{sec:logical}{[[5,1,3]]_q}
+  {Quantum code parameters}{Length, logical systems and distance}
+  {A quantum code with five physical systems, one logical system and distance $3$. Every system has dimension $q$.}
+  {}
+  {sec:logical}
+\ReaderSymbol{sec:logical}{\mathcal K_C}
+  {Local stabilizer of the label space}{Subgroup of $\mathrm{SL}_2(q)^6$}
+  {The tuples of six blocks that carry $L_C$ onto itself.}
+  {}
+  {sec:logical}
+\ReaderSymbol{sec:logical}{F_i}
+  {Local block}{Matrix in $\mathrm{SL}_2(q)$}
+  {The action on Pauli labels at the coordinate in the subscript.}
+  {}
+  {sec:logical}
+\ReaderAlias{sec:logical}{F_i}{F_1, F_6}
+\ReaderSymbol{sec:logical}{i}
+  {Coordinate}{Integer from $1$ to $6$}
+  {One of the six coordinates or points.}
+  {}
+  {sec:logical}
+\ReaderSymbol{sec:logical}{H}
+  {Parity-check matrix}{Three-by-six matrix of rank three}
+  {Its kernel is $C$, and its columns are the six points of the arc.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{sec:logical}{S}
+  {Diagonal equivalence}{Nonsingular diagonal matrix}
+  {A matrix that carries $C$ onto $C^\perp$.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{sec:logical}{a}
+  {Torus parameter}{Nonzero element of $\F_q$}
+  {The upper left entry of a diagonal matrix of determinant one.}
+  {}
+  {eq:six-point-linear-logical-group}
+\ReaderSymbol{proof-lem:six-arc-self-association}{G}
+  {Generator matrix}{Three-by-six matrix}
+  {Its rows form a basis of $C$, and its columns are the labelled Gale transform of the points.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{A}
+  {Projective change of coordinates}{Invertible three-by-three matrix}
+  {It carries the rescaled columns of $G$ to the columns of $H$.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{\mathrm{GL}_3}
+  {General linear group}{Group}
+  {All invertible three-by-three matrices over the field with the number of elements in brackets.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{V_i}
+  {Quadratic monomials of a point}{Vector of length six}
+  {The values of the six monomials of degree two at the point $i$.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{V}
+  {Monomial matrix}{Square matrix of size six}
+  {The matrix with rows $V_1,\ldots,V_6$. Its determinant vanishes exactly when the points lie on a conic.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{x_i}
+  {Coordinate of a point}{Element of $\F_q$}
+  {One of the three homogeneous coordinates of the point $i$.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderAlias{proof-lem:six-arc-self-association}{x_i}{y_i, z_i}
+\ReaderSymbol{proof-lem:six-arc-self-association}{D}
+  {Diagonal matrix of coefficients}{Diagonal matrix}
+  {Its entries are the nonzero coefficients of a linear relation among rows of $V$.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{I}
+  {Support of a relation}{Set of points}
+  {The points whose rows occur in the relation.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{H_I}
+  {Columns on the support}{Matrix with three rows}
+  {The columns of $H$ whose points lie in $I$. A superscript $T$ marks the transpose.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderAlias{proof-lem:six-arc-self-association}{H_I}{H_I^T}
+\ReaderSymbol{proof-lem:six-arc-self-association}{H^T}
+  {Transpose of the parity-check matrix}{Six-by-three matrix}
+  {The matrix $H$ with rows and columns exchanged.}
+  {}
+  {lem:six-arc-self-association}
+\ReaderSymbol{proof-lem:six-arc-self-association}{d_i}
+  {Coefficient of a relation}{Nonzero element of $\F_q$}
+  {The coefficient of the row $V_i$.}
+  {}
+  {lem:six-arc-self-association}
+
+% --- Section 6 ---
+\ReaderUse{sec:pencil}{paper-start}{\F_q}
+\ReaderUse{sec:pencil}{paper-start}{\F_p}
+\ReaderSymbol{sec:pencil}{q}
+  {Field order}{Odd prime power}
+  {The number of elements of the field. The statements say when it must be prime.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{t}
+  {Pencil parameter}{Element of the field}
+  {The parameter of the family of six-point codes.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{u}
+  {Second parameter}{Element of the field}
+  {Another value of the pencil parameter.}
+  {}
+  {thm:lc-pencil}
+\ReaderSymbol{sec:pencil}{H_t}
+  {Pencil matrix}{Three-by-six matrix}
+  {The parity-check matrix at the parameter in the subscript. The display lists its six columns.}
+  {}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{H_t}{H_u}
+\ReaderSymbol{sec:pencil}{A}
+  {First pencil polynomial}{Polynomial in $t$}
+  {The polynomial $-4t(t-1)^2$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{B}
+  {Second pencil polynomial}{Polynomial in $t$}
+  {The polynomial $(t^2-t+1)(t^2-3t+1)$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{z}
+  {Pencil invariant}{Rational function of $t$}
+  {The square of $B(t)/A(t)$. It has degree eight in $t$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{y}
+  {Intermediate coordinate}{Rational function of $t$}
+  {The function $(t-1)^2/t$, which is generically two-to-one.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{G}
+  {Conic polynomial}{Polynomial in $t$}
+  {Among the parameters that give an arc, its zeros are those at which the six points lie on a conic.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{\mathcal U}
+  {Regular non-GRS set}{Set of parameters}
+  {The parameters at which none of the five listed factors vanishes.}
+  {}
+  {eq:regular-pencil-locus}
+\ReaderSymbol{sec:pencil}{C_t}
+  {Pencil code}{Linear code of length six and dimension three}
+  {The kernel of the pencil matrix at the parameter in the subscript.}
+  {}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{C_t}{C_u, C_{\tau(t)}}
+\ReaderSymbol{sec:pencil}{\Psi_t}
+  {Pencil state}{State of six systems}
+  {The equal-phase state of the pencil code at the parameter in the subscript.}
+  {}
+  {sec:pencil}
+\ReaderAlias{sec:pencil}{\Psi_t}{\Psi_u, \Psi_{C_t}}
+\ReaderSymbol{sec:pencil}{\LC}
+  {Local-Clifford equivalence}{Subscript of a relation}
+  {Equivalence by a permutation of the tensor factors followed by a product of Clifford operators.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{\LU}
+  {Local-unitary equivalence}{Subscript of a relation}
+  {Equivalence by a permutation of the tensor factors followed by a product of unitary operators.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:pencil}{[ijk]}
+  {Bracket of three columns}{Element of the field}
+  {The determinant of the columns $i$, $j$ and $k$ of the pencil matrix.}
+  {}
+  {thm:lc-pencil}
+\ReaderSymbol{sec:pencil}{[\ell mn]}
+  {Complementary bracket}{Element of the field}
+  {The determinant of the three columns that remain.}
+  {}
+  {thm:lc-pencil}
+\ReaderSymbol{sec:pencil}{i}
+  {Column number}{Integer from $1$ to $6$}
+  {One of the three columns of a bracket.}
+  {}
+  {thm:lc-pencil}
+\ReaderAlias{sec:pencil}{i}{j, k}
+\ReaderSymbol{sec:pencil}{M}
+  {Loop of transitions}{Endomorphism of a local label plane}
+  {The composition of transition maps along a closed chain.}
+  {}
+  {thm:lc-pencil}
+\ReaderSymbol{sec:pencil}{r}
+  {Conjugacy invariant}{Function of an endomorphism}
+  {The square of the trace divided by the determinant.}
+  {}
+  {thm:lc-pencil}
+\ReaderSymbol{sec:pencil}{\Tr}
+  {Trace}{Function of an endomorphism}
+  {The trace of a linear map of the two-dimensional label plane.}
+  {}
+  {thm:lc-pencil}
+\ReaderSymbol{sec:pencil}{\tau}
+  {Field automorphism}{Element of the Galois group of $\F_q$ over $\F_p$}
+  {An automorphism that is applied to the parameter or to the invariant.}
+  {}
+  {cor:pencil-frobenius-orbits}
+
+% --- Section 7 ---
+\ReaderSymbol{sec:invariants}{r}
+  {Number of copies}{Positive integer}
+  {The number of ket copies, which equals the number of bra copies.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{\sigma_i}
+  {Permutation at one party}{Element of $S_r$}
+  {It says which bra copy is contracted with each ket copy at party $i$.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{S_r}
+  {Symmetric group}{Group}
+  {All permutations of the $r$ copies.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{i}
+  {Party}{Integer from $1$ to $n$}
+  {One of the tensor factors.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{a}
+  {Ket copy}{Integer from $1$ to $r$}
+  {The number of a copy.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{G}
+  {Generator matrix}{Matrix with $d$ rows and $n$ columns}
+  {Its rows form a basis of the code. It may depend on a parameter $x$.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{d}
+  {Code dimension}{Positive integer}
+  {The number of rows of the generator matrix.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{n}
+  {Number of parties}{Positive integer}
+  {The length of the code.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{M_{\boldsymbol\sigma}}
+  {Matching system}{Homogeneous linear system}
+  {The equations that a contraction pattern puts on the message vectors.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{G)_i}
+  {Entry of a word}{Field element}
+  {The entry at party $i$ of the word that the generator matrix $G$ makes from the message vector before it.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{u_a}
+  {Message of a ket copy}{Vector of length $d$}
+  {The message vector of the ket copy in the subscript.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{v_{\sigma_i(a)}}
+  {Message of a bra copy}{Vector of length $d$}
+  {The message vector of the bra copy that is matched with ket copy $a$ at party $i$.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{sec:invariants}{I_{\boldsymbol\sigma}}
+  {Permutation contraction}{Function of a state}
+  {The normalized scalar obtained by contracting copies of a state according to the pattern.}
+  {}
+  {eq:permutation-contraction}
+\ReaderSymbol{sec:invariants}{\Psi_C}
+  {Equal-phase state}{State of $n$ systems}
+  {The equal-phase state of the code $C$.}
+  {}
+  {eq:permutation-contraction}
+\ReaderSymbol{sec:invariants}{q}
+  {Field order}{Prime power}
+  {The number of elements of the field, and the dimension of one system.}
+  {}
+  {thm:fixed-copy-boundary}
+\ReaderSymbol{sec:invariants}{\rank}
+  {Rank}{Nonnegative integer}
+  {The rank of a linear system over the field of the code.}
+  {}
+  {eq:permutation-contraction}
+\ReaderSymbol{sec:invariants}{k}
+  {Base field}{Field with $q$ elements}
+  {The field over which the codes and their parameter variety are defined.}
+  {}
+  {thm:fixed-copy-boundary}
+\ReaderSymbol{sec:invariants}{X}
+  {Parameter variety}{Irreducible reduced variety over $k$}
+  {Its points are the parameters of the family of codes.}
+  {}
+  {thm:fixed-copy-boundary}
+\ReaderSymbol{sec:invariants}{U}
+  {Dense open part}{Open subscheme of $X$}
+  {The part of the parameter variety on which a contraction has one value.}
+  {}
+  {thm:fixed-copy-boundary}
+\ReaderSymbol{sec:invariants}{\mathbb C}
+  {Complex numbers}{Field}
+  {$\mathbb C^q$ is the state space of one system.}
+  {}
+  {thm:fixed-copy-boundary}
+\ReaderSymbol{thm:fixed-copy-boundary}{x}
+  {Point of the family}{Point of $X$}
+  {The parameter on which the generator matrix depends.}
+  {}
+  {thm:fixed-copy-boundary}
+
+% --- Section 8 ---
+\ReaderUse{sec:conclusion}{paper-start}{q}
+\ReaderSymbol{sec:conclusion}{\F_q}
+  {Finite field}{Field with $q$ elements}
+  {The field over which the code is defined. In $\F_q\times\F_q$ the sign $\times$ is the direct product.}
+  {}
+  {sec:conclusion}
+\ReaderUse{sec:conclusion}{paper-start}{C}
+\ReaderUse{sec:conclusion}{paper-start}{C^\perp}
+\ReaderUse{sec:conclusion}{paper-start}{C^{\star2}}
+\ReaderUse{sec:conclusion}{paper-start}{\Cond}
+\ReaderUse{sec:conclusion}{paper-start}{\mathrm{SL}_2}
+\ReaderUse{sec:conclusion}{paper-start}{M_2}
+\ReaderUse{sec:conclusion}{sec:introduction}{K_C}
+\ReaderUse{sec:conclusion}{sec:introduction}{K_0}
+\ReaderUse{sec:conclusion}{sec:introduction}{\mathrm{GL}_d}
+\ReaderUse{sec:conclusion}{sec:introduction}{\mathrm{Sp}_{2d}}
+\ReaderUse{sec:conclusion}{sec:introduction}{\mathrm{GU}_{2d}}
+\ReaderSymbol{sec:conclusion}{\tau}
+  {Field automorphism}{Automorphism of $\F_q$}
+  {It acts on a code by acting on every coordinate.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{sec:conclusion}{H_3}
+  {Icosahedral type}{Name of a reflection group}
+  {It names the family of six-point codes that comes from the icosahedron.}
+  {}
+  {thm:lu-h3-grs}
+
+% --- Appendix A ---
+\ReaderSymbol{sec:lift-refinements}{\F_q}
+  {Finite field}{Field}
+  {The field with $q$ elements. A superscript $2$ gives pairs, and $\times$ marks the nonzero elements. In $(\F_q^\times)^2$ the outer $2$ marks the subgroup of nonzero squares.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:lift-refinements}{\F_q}{\F_q^\times}
+\ReaderUse{sec:lift-refinements}{paper-start}{C}
+\ReaderUse{sec:lift-refinements}{paper-start}{C^\perp}
+\ReaderUse{sec:lift-refinements}{paper-start}{\diag}
+\ReaderUse{sec:lift-refinements}{paper-start}{\mathrm{SL}_2}
+\ReaderSymbol{sec:lift-refinements}{q}
+  {Field order}{Odd prime}
+  {The number of elements of the field. The existence of the Weil representation is also stated for odd prime powers.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{S}
+  {Diagonal equivalence}{Nonsingular diagonal matrix}
+  {A matrix that carries $C$ onto $C^\perp$.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{s_i}
+  {Diagonal entry}{Nonzero element of $\F_q$}
+  {The entry of $S$ at the coordinate in the subscript.}
+  {}
+  {sec:lift-refinements}
+\ReaderAlias{sec:lift-refinements}{s_i}{s_1, s_{2m}, s_j}
+\ReaderSymbol{sec:lift-refinements}{i}
+  {Coordinate}{Integer from $1$ to $2m$}
+  {One of the coordinates of the code.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{j}
+  {Input coordinate}{Integer from $1$ to $2m$}
+  {The coordinate that is regarded as the logical input.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{t_i}
+  {Conductor ratio}{Nonzero element of $\F_q$}
+  {The diagonal entry at the coordinate in the subscript, divided by the entry at the input.}
+  {}
+  {sec:lift-refinements}
+\ReaderAlias{sec:lift-refinements}{t_i}{t_j}
+\ReaderSymbol{sec:lift-refinements}{A}
+  {Block at the input}{Matrix in $\mathrm{SL}_2(q)$}
+  {The matrix that acts on Pauli labels at the input coordinate.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{a}
+  {Matrix entry}{Element of $\F_q$}
+  {The upper left entry of the matrix $A$.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{b}
+  {Matrix entry}{Element of $\F_q$}
+  {The upper right entry of the matrix $A$.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{c}
+  {Matrix entry}{Element of $\F_q$}
+  {The lower left entry of the matrix $A$.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{d}
+  {Matrix entry}{Element of $\F_q$}
+  {The lower right entry of the matrix $A$.}
+  {}
+  {sec:lift-refinements}
+\ReaderSymbol{sec:lift-refinements}{\phi_i}
+  {Propagation to one site}{Automorphism of $\mathrm{SL}_2(q)$}
+  {It sends the block at the input to the block at the coordinate in the subscript.}
+  {}
+  {sec:lift-refinements}
+\ReaderAlias{sec:lift-refinements}{\phi_i}{\phi_j}
+\ReaderSymbol{sec:lift-refinements}{\mathrm{PGL}_2}
+  {Projective linear group}{Group}
+  {The invertible two-by-two matrices over $\F_q$, up to scalars.}
+  {}
+  {prop:uniform-local-frames}
+\ReaderSymbol{sec:lift-refinements}{\mathrm{PSL}_2}
+  {Projective special linear group}{Group}
+  {The image of $\mathrm{SL}_2(q)$ in $\mathrm{PGL}_2(q)$.}
+  {}
+  {prop:uniform-local-frames}
+\ReaderSymbol{passage:coherent-lifts}{H_q}
+  {Heisenberg group}{Group}
+  {The central extension of the Pauli translations $\F_q^2$ whose representation is given by the Weyl operators.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{D_{a,b}}
+  {Symmetric Weyl operator}{Unitary operator}
+  {The operator $\chi(ab/2)X(a)Z(b)$.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{\bigotimes_i}
+  {Tensor product}{Product over coordinates}
+  {One factor for each coordinate $i$ of the code.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{D_{c_i,h_i}}
+  {Symmetric Weyl operator at one site}{Unitary operator}
+  {The symmetric Weyl operator with the label of coordinate $i$.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{\chi}
+  {Additive character}{Map from $\F_q$ to complex numbers}
+  {The fixed additive character of the Weyl operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{passage:coherent-lifts}{X}
+  {Shift operator}{Pauli operator}
+  {$X(a)$ adds $a$ to the label of a basis state. In the commutator argument $X$ alone stands for $X(a)$.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{Z}
+  {Phase operator}{Pauli operator}
+  {$Z(b)$ multiplies the basis state $x$ by $\chi(bx)$. In the commutator argument $Z$ alone stands for $Z(b)$.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{a}
+  {Shift label}{Element of $\F_q$}
+  {The argument of a shift operator.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{b}
+  {Phase label}{Element of $\F_q$}
+  {The argument of a phase operator.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{c}
+  {Codeword}{Word of $C$}
+  {The X-part of a label of the code state.}
+  {}
+  {passage:coherent-lifts}
+\ReaderSymbol{passage:coherent-lifts}{h}
+  {Dual word}{Word of $C^\perp$}
+  {The Z-part of a label of the code state.}
+  {}
+  {passage:coherent-lifts}
+
+% --- Appendix B ---
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{q}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{t}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{u}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{H_t}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{A}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{B}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{z}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{y}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{G}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{\mathcal U}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{C_t}
+\ReaderUse{sec:pencil-calculations}{sec:pencil}{\Psi_t}
+\ReaderUse{sec:pencil-calculations}{paper-start}{\F_q}
+\ReaderUse{sec:pencil-calculations}{paper-start}{\F_p}
+\ReaderUse{sec:pencil-calculations}{paper-start}{\diag}
+\ReaderUse{sec:pencil-calculations}{paper-start}{\F_{p^e}}
+\ReaderUse{sec:pencil-calculations}{sec:introduction}{p}
+\ReaderUse{sec:pencil-calculations}{sec:introduction}{e}
+\ReaderSymbol{sec:pencil-calculations}{C_t^\perp}
+  {Dual pencil code}{Linear code of length six and dimension three}
+  {The dual of the pencil code at the parameter in the subscript. It is spanned by the rows of the pencil matrix.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderAlias{sec:pencil-calculations}{C_t^\perp}{C_u^\perp}
+\ReaderSymbol{sec:pencil-calculations}{\sigma}
+  {Field automorphism}{Automorphism of the field}
+  {An automorphism of the finite field that contains the parameter $t$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{sec:pencil-calculations}{\tau}
+  {Field automorphism}{Element of the Galois group of $\F_q$ over $\F_p$}
+  {An automorphism that is applied to codes and parameters.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{sec:pencil-calculations}{E_\sigma}
+  {Collision divisor}{Function of $t$}
+  {The product $(\sigma(t)-t)(1-\sigma(t)t)$. It vanishes exactly when $\sigma$ fixes $y(t)$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{sec:pencil-calculations}{D_\sigma}
+  {Hermitian–Gale divisor}{Function of $t$}
+  {The function $((1-\sigma(t))(1-t))^2+\sigma(t)t$, with the automorphism in the subscript in the place of $\sigma$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderAlias{sec:pencil-calculations}{D_\sigma}{D_\tau, D_{\mathrm{id}}}
+\ReaderSymbol{sec:pencil-calculations}{K_{C_t}}
+  {Cross-ratio field}{Subfield of $\F_q$}
+  {The smallest field over which the code in the subscript is diagonally equivalent to a code.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderAlias{sec:pencil-calculations}{K_{C_t}}{K_{C_t^\perp}}
+\ReaderSymbol{sec:pencil-calculations}{\Cond_{\F_p}}
+  {Additive conductor}{Vector space over $\F_p$}
+  {All coordinatewise $\F_p$-linear maps that carry the first code into the second.}
+  {}
+  {subsec:additive-labels}
+\ReaderSymbol{passage:signed-refinement}{w}
+  {Signed refinement}{Rational function of $t$}
+  {The quotient $B/A$, whose square is $z$.}
+  {}
+  {passage:signed-refinement}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{m}
+  {Half length}{Integer}
+  {Here $m=3$, because there are six coordinates.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{L_{C_t}}
+  {Label group of the pencil state}{Subspace of labels}
+  {The stabilizer labels of the state $\Psi_t$. With a four-set as argument, only the labels supported in that set.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{K_T}
+  {Label plane of a four-set}{Two-dimensional space over $\F_q$}
+  {The stabilizer labels of the pencil state that are supported in the four-set $T$.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{T}
+  {Four-set}{Set of four coordinates}
+  {The support of a plane of stabilizer labels.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{U}
+  {Second four-set}{Set of four coordinates}
+  {A four-set different from $T$ that also contains $i$ and $j$.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{i}
+  {Start coordinate}{Element of the four-sets}
+  {The coordinate at which a loop starts and ends. As a subscript of a bracket it names the plane at that coordinate.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{j}
+  {Second coordinate}{Element of the four-sets}
+  {The coordinate that a loop visits between the two four-sets.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{p_i}
+  {Projection to one coordinate}{Isomorphism onto $\F_q^2$}
+  {It keeps the Pauli label at the coordinate in the subscript.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderAlias{proof-prop:pencil-holonomy-recovery}{p_i}{p_j}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{(\F_q^2)_i}
+  {Label plane of one coordinate}{Two-dimensional space over $\F_q$}
+  {The Pauli labels of the system in the subscript.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderAlias{proof-prop:pencil-holonomy-recovery}{(\F_q^2)_i}{(\F_q^2)_j}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{M_T}
+  {Transition map}{Linear isomorphism}
+  {It compares the label planes of two coordinates through the plane of the four-set in the subscript.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderAlias{proof-prop:pencil-holonomy-recovery}{M_T}{M_U}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{M}
+  {Holonomy}{Endomorphism of a label plane}
+  {One of the maps that go from $i$ to $j$ through one four-set and back through another.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{r}
+  {Conjugacy invariant}{Function of an endomorphism}
+  {The square of the trace divided by the determinant.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{proof-prop:pencil-holonomy-recovery}{\Tr}
+  {Trace}{Function of an endomorphism}
+  {The trace of a linear map of the label plane.}
+  {}
+  {prop:pencil-holonomy-recovery}
+\ReaderSymbol{prop:frobenius-sector-divisors}{h}
+  {Auxiliary product}{Field element}
+  {The product $(1-\sigma(t))(1-t)$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{prop:frobenius-sector-divisors}{w}
+  {Multiplier vector}{Vector of length six}
+  {The vector $(-h,-h,1,1,-1,-1)$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{prop:frobenius-sector-divisors}{H_t^{\mathsf T}}
+  {Transposed pencil matrix}{Six-by-three matrix}
+  {The matrix $H_t$ with rows and columns exchanged.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{prop:frobenius-sector-divisors}{H_{\sigma(t)}}
+  {Conjugate pencil matrix}{Three-by-six matrix}
+  {The pencil matrix at the parameter $\sigma(t)$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{proof-prop:frobenius-sector-divisors}{t'}
+  {Conjugate parameter}{Field element}
+  {The image $\sigma(t)$ of the parameter.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{passage:frobenius-example}{x}
+  {Basis label}{Field element}
+  {The label of a basis state of one system.}
+  {}
+  {passage:frobenius-example}
+\ReaderSymbol{passage:frobenius-example}{\Psi_{t^p}}
+  {Conjugate pencil state}{State of six systems}
+  {The pencil state at the parameter $t^p$.}
+  {}
+  {passage:frobenius-example}
+\ReaderSymbol{passage:frobenius-example}{\F_{25}}
+  {Field with 25 elements}{Field}
+  {The field $\F_5[s]/(s^2-2)$.}
+  {}
+  {passage:frobenius-example}
+\ReaderSymbol{passage:frobenius-example}{\F_5}
+  {Field with five elements}{Field}
+  {The prime field of characteristic five.}
+  {}
+  {passage:frobenius-example}
+\ReaderSymbol{passage:frobenius-example}{s}
+  {Generator of the field}{Element of $\F_{25}$}
+  {An element whose square is $2$.}
+  {}
+  {passage:frobenius-example}
+\ReaderSymbol{prop:pencil-hermitian-gale}{w}
+  {Multiplier vector}{Vector of length six}
+  {A vector that carries $C_t^\perp$ onto the conjugate code by coordinatewise multiplication.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{w}
+  {Multiplier vector}{Vector of length six}
+  {The unknown vector of the linear system.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{w_1}
+  {Entry of the multiplier}{Field element}
+  {The entry of $w$ at the coordinate in the subscript.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderAlias{proof-prop:pencil-hermitian-gale}{w_1}{w_2, w_3, w_4, w_5, w_6}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{N_{C_t}}
+  {Normalized matrix}{Three-by-three matrix}
+  {The systematic block of $C_t$ after rescaling, with ones in the first row and the first column.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{N_{33}}
+  {Last entry of the normalized matrix}{Field element}
+  {The entry $2/(y+1)$ in the lower right corner.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{H_t^{\mathsf T}}
+  {Transposed pencil matrix}{Six-by-three matrix}
+  {The matrix $H_t$ with rows and columns exchanged.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{H_{\tau(t)}}
+  {Conjugate pencil matrix}{Three-by-six matrix}
+  {The pencil matrix at the parameter $\tau(t)$.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderAlias{proof-prop:pencil-hermitian-gale}{H_{\tau(t)}}{H_{t'}}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{t'}
+  {Conjugate parameter}{Element of $\F_q$}
+  {The image $\tau(t)$ of the parameter.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{u}
+  {First difference}{Element of $\F_q$}
+  {The difference $1-t$.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-hermitian-gale}{v}
+  {Second difference}{Element of $\F_q$}
+  {The difference $1-t'$.}
+  {}
+  {prop:pencil-hermitian-gale}
+\ReaderSymbol{proof-prop:pencil-semilinear-intertwiners}{\pi}
+  {Party permutation}{Permutation of six coordinates}
+  {The permutation of tensor factors that comes with the intertwiner.}
+  {}
+  {prop:pencil-semilinear-intertwiners}
+\ReaderSymbol{proof-prop:pencil-semilinear-intertwiners}{[6,3,4]_q}
+  {Code parameters}{Length, dimension and distance}
+  {A linear code over $\F_q$ with length $6$, dimension $3$ and minimum distance $4$.}
+  {}
+  {prop:pencil-semilinear-intertwiners}
+\ReaderSymbol{proof-prop:pencil-semilinear-intertwiners}{\rho}
+  {Field automorphism of a block}{Element of the Galois group}
+  {An automorphism for which a block is semilinear, or a quotient of two such automorphisms.}
+  {}
+  {prop:pencil-semilinear-intertwiners}
+\ReaderSymbol{proof-prop:pencil-semilinear-intertwiners}{D_\rho}
+  {Hermitian–Gale divisor}{Function of $t$}
+  {The function $D_\sigma$ with the automorphism $\rho$ in the place of $\sigma$.}
+  {}
+  {prop:frobenius-sector-divisors}
+\ReaderSymbol{proof-prop:pencil-semilinear-intertwiners}{\tau_1}
+  {Automorphism of one block}{Element of the Galois group}
+  {$\tau_1$ and $\tau_4$ belong to the two diagonal blocks, and $\tau_3$ to an off-diagonal block.}
+  {}
+  {prop:pencil-semilinear-intertwiners}
+\ReaderAlias{proof-prop:pencil-semilinear-intertwiners}{\tau_1}{\tau_3, \tau_4}
+\ReaderSymbol{passage:zero-type-example}{a}
+  {Generator of the field}{Element of $\F_{49}$}
+  {A root of $a^2+6a+3$ over $\F_7$.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\F_{49}}
+  {Field with 49 elements}{Field}
+  {The field $\F_7[a]/(a^2+6a+3)$.}
+  {}
+  {passage:zero-type-example}
+\ReaderAlias{passage:zero-type-example}{\F_{49}}{\F_{49}^\times}
+\ReaderSymbol{passage:zero-type-example}{\F_7}
+  {Field with seven elements}{Field}
+  {The prime field of characteristic seven.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\F_9}
+  {Field with nine elements}{Field}
+  {A field over which the paper counts the Hermitian points in $\mathcal U$.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{E_{\mathrm{Frob}}}
+  {Collision divisor for Frobenius}{Function of $t$}
+  {The function $E_\sigma$ for the Frobenius automorphism.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{D_{\mathrm{Frob}}}
+  {Hermitian–Gale divisor for Frobenius}{Function of $t$}
+  {The function $D_\sigma$ for the Frobenius automorphism.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\mathrm{GL}_2}
+  {General linear group}{Group}
+  {All invertible two-by-two matrices over the field with the number of elements in brackets.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\mathrm{GL}_{\F_7}}
+  {Linear automorphisms}{Group}
+  {The invertible $\F_7$-linear maps of the space in brackets.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\mathrm{GU}_2}
+  {Unitary group}{Group}
+  {The isometries of a nondegenerate Hermitian form in dimension two. The fixed field has the number of elements in brackets.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\mu}
+  {Block from X to X}{Invertible $\F_7$-linear map of $\F_{49}$}
+  {The first block of a label map, the same at every coordinate.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\mu^*}
+  {Adjoint}{$\F_7$-linear map of $\F_{49}$}
+  {The adjoint of $\mu$ for the trace form on $\F_{49}$.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\Tr_{\F_{49}/\F_7}}
+  {Field trace}{Map from $\F_{49}$ to $\F_7$}
+  {The sum of an element and its image under Frobenius.}
+  {}
+  {passage:zero-type-example}
+\ReaderAlias{passage:zero-type-example}{\Tr_{\F_{49}/\F_7}}{\Tr}
+\ReaderSymbol{passage:zero-type-example}{x}
+  {First argument}{Element of $\F_{49}$}
+  {An argument of the trace form.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{xz}
+  {Product of the arguments}{Element of $\F_{49}$}
+  {The product of the two arguments of the trace form.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{z}
+  {Second argument}{Element of $\F_{49}$}
+  {An argument of the trace form.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{c}
+  {Scalar}{Nonzero element of $\F_{49}$}
+  {The factor of a semilinear map.}
+  {}
+  {passage:zero-type-example}
+\ReaderSymbol{passage:zero-type-example}{\rho}
+  {Field automorphism}{Automorphism of $\F_{49}$}
+  {The identity or the Frobenius automorphism.}
+  {}
+  {passage:zero-type-example}
+
+% --- Appendix C ---
+\ReaderUse{sec:six-point-example}{paper-start}{\F_q}
+\ReaderUse{sec:six-point-example}{paper-start}{T}
+\ReaderUse{sec:six-point-example}{paper-start}{\mathrm{SL}_2}
+\ReaderSymbol{sec:six-point-example}{q}
+  {Field order}{Prime power}
+  {The number of elements of the field. In the Clebsch example it is $11$.}
+  {}
+  {sec:six-point-example}
+\ReaderSymbol{sec:six-point-example}{\F_{11}}
+  {Field with eleven elements}{Field}
+  {The field of the Clebsch code.}
+  {}
+  {sec:six-point-example}
+\ReaderSymbol{sec:six-point-example}{t}
+  {Pencil parameter}{Element of $\F_{11}$}
+  {The parameter of the pencil of six-point codes. The Clebsch code has $t=2$.}
+  {}
+  {sec:six-point-example}
+\ReaderSymbol{sec:six-point-example}{z}
+  {Pencil invariant}{Element of $\F_{11}$}
+  {The value of the pencil invariant at the parameter.}
+  {}
+  {sec:six-point-example}
+\ReaderSymbol{sec:six-point-example}{H_3}
+  {Icosahedral type}{Name of a reflection group}
+  {It is another name for the Clebsch code, which comes from the icosahedron.}
+  {}
+  {sec:six-point-example}
+\ReaderSymbol{sec:six-point-example}{H}
+  {Parity-check matrix}{Three-by-six matrix of rank three}
+  {Its six columns are the points of the arc.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{C}
+  {Six-point code}{Linear code of length six and dimension three}
+  {The kernel of $H$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{C^\perp}
+  {Dual code}{Linear code}
+  {The code spanned by the rows of $H$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{|\Psi_e\rangle}
+  {Translated state}{State of six systems}
+  {The code state after the shift by the vector in the subscript.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderAlias{sec:six-point-example}{|\Psi_e\rangle}{|\Psi_f\rangle}
+\ReaderSymbol{sec:six-point-example}{|\Psi_C\rangle}
+  {Code state}{State of six systems}
+  {The equal-phase state of the code $C$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{c}
+  {Codeword}{Word of $C$}
+  {The word over which the sum runs.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{e}
+  {Error vector}{Vector of length six}
+  {The shift that is applied to the code state.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{e^{\mathsf T}}
+  {Error vector as a column}{Column vector}
+  {The transpose of $e$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{X}
+  {Shift operator}{Pauli operator}
+  {$X(e)$ adds $e$ to the label of every basis state. The word also names the direction of such operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:six-point-example}{Z}
+  {Phase operator}{Pauli operator}
+  {$Z(h)$ multiplies the basis state with label $x$ by $\chi(h\cdot x)$. $Z(C^\perp)$ is the group of these operators for all $h$ in $C^\perp$. The letter alone names the direction of such operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:six-point-example}{I}
+  {Three-party set}{Set of three coordinates}
+  {The set in which the error vector is supported.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{sec:six-point-example}{\PP^2}
+  {Projective plane}{Set of points}
+  {The projective plane over the field in brackets.}
+  {}
+  {prop:clebsch-x-syndrome}
+\ReaderSymbol{sec:six-point-example}{C_{10}}
+  {Cyclic group}{Group}
+  {The cyclic group whose order is the subscript.}
+  {}
+  {prop:clebsch-x-syndrome}
+\ReaderAlias{sec:six-point-example}{C_{10}}{C_5}
+\ReaderSymbol{sec:six-point-example}{A_5}
+  {Alternating group}{Group of order $60$}
+  {The even permutations of five objects.}
+  {}
+  {prop:clebsch-x-syndrome}
+\ReaderSymbol{sec:six-point-example}{S_5}
+  {Symmetric group}{Group of order $120$}
+  {All permutations of five objects.}
+  {}
+  {rem:syndrome-coordinate-permutations}
+\ReaderSymbol{sec:six-point-example}{[[5,1,3]]_{11}}
+  {Quantum code parameters}{Length, logical systems and distance}
+  {A quantum code with five physical systems of dimension $11$, one logical system and distance $3$.}
+  {}
+  {rem:clebsch-x-syndrome-boundary}
+\ReaderSymbol{lem:coset-syndrome-charts}{f}
+  {Second error vector}{Vector of length six}
+  {A shift that is compared with $e$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{lem:coset-syndrome-charts}{s}
+  {Syndrome}{Vector in $\F_q^3$}
+  {The value of the parity checks on an error vector.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderUse{proof-lem:coset-syndrome-charts}{lem:coset-syndrome-charts}{f}
+\ReaderUse{proof-lem:coset-syndrome-charts}{lem:coset-syndrome-charts}{s}
+\ReaderSymbol{proof-lem:coset-syndrome-charts}{h}
+  {Row of the parity-check matrix}{Word of $C^\perp$}
+  {One of the three rows of $H$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{proof-lem:coset-syndrome-charts}{\chi}
+  {Additive character}{Map from $\F_q$ to complex numbers}
+  {The fixed additive character of the phase operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-lem:coset-syndrome-charts}{H_I}
+  {Columns in the set}{Invertible three-by-three matrix}
+  {The columns of $H$ at the coordinates in $I$.}
+  {}
+  {lem:coset-syndrome-charts}
+\ReaderSymbol{proof-lem:coset-syndrome-charts}{e_I}
+  {Error on the set}{Vector of length three}
+  {The entries of $e$ at the coordinates in $I$.}
+  {}
+  {lem:coset-syndrome-charts}
+
+% --- Appendix D ---
+\ReaderUse{sec:scalar-certificates}{paper-start}{\F_q}
+\ReaderSymbol{sec:scalar-certificates}{t}
+  {Pencil parameter}{Element of the field, or a variable}
+  {The parameter of the family of six-point codes. In $\mathbb Q(t)$ it is a variable over the rational numbers.}
+  {}
+  {sec:pencil}
+\ReaderUse{sec:scalar-certificates}{sec:pencil}{H_t}
+\ReaderUse{sec:scalar-certificates}{sec:pencil}{A}
+\ReaderUse{sec:scalar-certificates}{sec:pencil}{B}
+\ReaderUse{sec:scalar-certificates}{sec:pencil}{z}
+\ReaderUse{sec:scalar-certificates}{sec:pencil}{G}
+\ReaderUse{sec:scalar-certificates}{sec:pencil}{\mathcal U}
+\ReaderSymbol{sec:scalar-certificates}{S_6}
+  {Symmetric group}{Group}
+  {All permutations of the six coordinates.}
+  {}
+  {sec:scalar-certificates}
+\ReaderSymbol{sec:scalar-certificates}{H_3}
+  {Icosahedral type}{Name of a reflection group}
+  {It names the six-point configuration that comes from the icosahedron.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderSymbol{sec:scalar-certificates}{q}
+  {Field order}{Prime power}
+  {The number of elements of the field, and the dimension of one system.}
+  {}
+  {sec:scalar-certificates}
+\ReaderSymbol{sec:scalar-certificates}{L_C}
+  {Label group of the code state}{Subspace of $\F_q^{12}$}
+  {The Pauli labels of the stabilizer. With a party set as argument, only the labels supported in that set.}
+  {}
+  {prop:mds-css-ame-dictionary}
+\ReaderSymbol{sec:scalar-certificates}{\Tr}
+  {Trace}{Function of a linear map}
+  {The trace of an operator or of an endomorphism.}
+  {}
+  {sec:scalar-certificates}
+\ReaderSymbol{sec:scalar-certificates}{\rank}
+  {Rank}{Nonnegative integer}
+  {The rank over $\F_q$ of a label space or of a matching system.}
+  {}
+  {eq:marginal-moment-rank}
+\ReaderSymbol{sec:scalar-certificates}{C}
+  {Six-point code}{Linear code of length six and dimension three}
+  {The code of the state that is considered.}
+  {}
+  {prop:mds-css-ame-dictionary}
+\ReaderSymbol{sec:scalar-certificates}{C^\perp}
+  {Dual code}{Linear code}
+  {All vectors orthogonal to every word of $C$.}
+  {}
+  {prop:mds-css-ame-dictionary}
+\ReaderSymbol{sec:scalar-certificates}{X}
+  {X-type label or operator}{Pauli type}
+  {It marks the shift operators, whose labels come from $C$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:scalar-certificates}{Z}
+  {Z-type label or operator}{Pauli type}
+  {It marks the phase operators, whose labels come from $C^\perp$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:scalar-certificates}{K_6}
+  {Complete graph}{Graph with $15$ edges}
+  {Its six vertices are the coordinates. An edge is the pair that a four-set leaves out.}
+  {}
+  {eq:marginal-moment-rank}
+\ReaderSymbol{sec:scalar-certificates}{A_4}
+  {Alternating group}{Group}
+  {The even permutations of as many objects as the subscript says.}
+  {}
+  {lem:conic-matchings}
+\ReaderAlias{sec:scalar-certificates}{A_4}{A_5}
+\ReaderSymbol{sec:scalar-certificates}{S_4}
+  {Symmetric group}{Group}
+  {All permutations of as many objects as the subscript says.}
+  {}
+  {lem:conic-matchings}
+\ReaderAlias{sec:scalar-certificates}{S_4}{S_5, S_3}
+\ReaderSymbol{sec:scalar-certificates}{\Psi_C}
+  {Equal-phase state}{State of six systems}
+  {The equal-phase state of the code in the subscript.}
+  {}
+  {eq:equal-phase-css-state}
+\ReaderAlias{sec:scalar-certificates}{\Psi_C}{\Psi_{C^\perp}}
+\ReaderSymbol{sec:scalar-certificates}{\boldsymbol\sigma}
+  {Contraction pattern}{Tuple of six permutations}
+  {One permutation of the four copies for each party.}
+  {}
+  {thm:q13-lu}
+\ReaderSymbol{sec:scalar-certificates}{I_{\boldsymbol\sigma}}
+  {Permutation contraction}{Function of a state}
+  {The normalized contraction of copies of the state by the pattern in the subscript.}
+  {}
+  {eq:permutation-contraction}
+\ReaderAlias{sec:scalar-certificates}{I_{\boldsymbol\sigma}}{I_{\pi\boldsymbol\sigma}}
+\ReaderSymbol{sec:scalar-certificates}{M_{\boldsymbol\sigma}}
+  {Matching system}{Homogeneous linear system}
+  {The equations that the contraction pattern puts on the message vectors.}
+  {}
+  {eq:permutation-contraction}
+\ReaderSymbol{sec:scalar-certificates}{\mathbb Q}
+  {Rational numbers}{Field}
+  {$\mathbb Q(t)$ is the field of rational functions in the pencil parameter.}
+  {}
+  {sec:scalar-certificates}
+\ReaderSymbol{sec:holonomy-certificate}{\mathcal P}
+  {Three pairs}{Partition of six coordinates}
+  {The pairs $\{1,2\}$, $\{3,4\}$ and $\{5,6\}$.}
+  {}
+  {sec:holonomy-certificate}
+\ReaderSymbol{sec:holonomy-certificate}{W}
+  {Group of the three pairs}{Subgroup of $S_6$}
+  {The permutations of the coordinates that preserve the partition into pairs.}
+  {}
+  {sec:holonomy-certificate}
+\ReaderSymbol{sec:holonomy-certificate}{C_2}
+  {Cyclic group}{Group of order $2$}
+  {It exchanges the two members of a pair.}
+  {}
+  {sec:holonomy-certificate}
+\ReaderSymbol{lem:holonomy-orbit-formula}{\lambda_\pm}
+  {Roots of the quadratic}{Elements of an algebraic closure}
+  {The two roots of the displayed quadratic polynomial.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderAlias{lem:holonomy-orbit-formula}{\lambda_\pm}{\lambda_+, \lambda_-}
+\ReaderSymbol{lem:holonomy-orbit-formula}{X}
+  {Polynomial variable}{Variable}
+  {The variable of the quadratic polynomial.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderUse{proof-lem:holonomy-orbit-formula}{lem:holonomy-orbit-formula}{\lambda_\pm}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{e}
+  {Base pair}{Pair of coordinates}
+  {The two coordinates that a loop connects.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{i}
+  {Coordinate of the base pair}{Integer from $1$ to $6$}
+  {One of the two coordinates of the pair $e=ij$.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderAlias{proof-lem:holonomy-orbit-formula}{i}{j}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{a}
+  {First omitted pair}{Integer from $1$ to $6$}
+  {One of the two coordinates that the first four-set leaves out.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderAlias{proof-lem:holonomy-orbit-formula}{a}{b}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{c}
+  {Second omitted pair}{Integer from $1$ to $6$}
+  {One of the two coordinates that the second four-set leaves out.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderAlias{proof-lem:holonomy-orbit-formula}{c}{d}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{r}
+  {Conjugacy invariant}{Function of an endomorphism}
+  {The square of the trace divided by the determinant.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{M}
+  {Holonomy}{Endomorphism of a label plane}
+  {The map obtained by following a loop.}
+  {}
+  {lem:holonomy-orbit-formula}
+\ReaderSymbol{proof-lem:holonomy-orbit-formula}{X}
+  {X-type generator}{Pauli type}
+  {It marks the generators that are shift operators.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{passage:marginal-moments}{T}
+  {Four-party set}{Set of four coordinates}
+  {The parties that are kept in a reduced state.}
+  {}
+  {passage:marginal-moments}
+\ReaderSymbol{passage:marginal-moments}{U}
+  {Second four-party set}{Set of four coordinates}
+  {A four-set different from $T$ and $V$.}
+  {}
+  {passage:marginal-moments}
+\ReaderSymbol{passage:marginal-moments}{V}
+  {Third four-party set}{Set of four coordinates}
+  {A four-set different from $T$ and $U$.}
+  {}
+  {passage:marginal-moments}
+\ReaderSymbol{passage:marginal-moments}{\rho_T}
+  {Reduced state}{Density operator}
+  {The state of the four parties in $T$.}
+  {}
+  {passage:marginal-moments}
+\ReaderSymbol{passage:marginal-moments}{A_T}
+  {Embedded reduced state}{Operator on six systems}
+  {The reduced state of the four-set in the subscript, extended by the identity on the other two parties.}
+  {}
+  {passage:marginal-moments}
+\ReaderAlias{passage:marginal-moments}{A_T}{A_U, A_V}
+\ReaderSymbol{passage:marginal-moments}{I_{T^c}}
+  {Identity on the complement}{Operator on two systems}
+  {The identity on the parties outside $T$.}
+  {}
+  {passage:marginal-moments}
+\ReaderSymbol{passage:marginal-moments}{r}
+  {Rank of the sum}{Integer}
+  {The rank over $\F_q$ of the sum of the three label planes.}
+  {}
+  {eq:marginal-moment-rank}
+\ReaderSymbol{passage:marginal-moments}{\mathcal A}
+  {Six-arc}{Six points of the projective plane}
+  {The points given by the columns of the parity-check matrix.}
+  {}
+  {eq:marginal-moment-rank}
+\ReaderSymbol{passage:marginal-moments}{\mathcal A^*}
+  {Gale dual}{Six points of the projective plane}
+  {The points given by a basis of the kernel of the arc matrix.}
+  {}
+  {eq:marginal-moment-rank}
+\ReaderSymbol{passage:marginal-moments}{b}
+  {Common concurrent matchings}{Nonnegative integer}
+  {The number of perfect matchings whose chords concur in both configurations.}
+  {}
+  {eq:marginal-moment-count}
+\ReaderSymbol{lem:conic-matchings}{S}
+  {Six points of a conic}{Set of six points}
+  {Distinct points on a nonsingular conic.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{lem:conic-matchings}{k}
+  {Ground field}{Finite field}
+  {A finite field of odd characteristic other than $5$.}
+  {}
+  {lem:conic-matchings}
+\ReaderUse{proof-lem:conic-matchings}{lem:conic-matchings}{S}
+\ReaderUse{proof-lem:conic-matchings}{lem:conic-matchings}{k}
+\ReaderSymbol{proof-lem:conic-matchings}{\mathbb P^1}
+  {Projective line}{Set of points}
+  {The conic is identified with the projective line.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{proof-lem:conic-matchings}{H}
+  {Stabilizer of the points}{Subgroup of $\mathrm{PGL}_2(k)$}
+  {The projective maps of the line that permute the six points.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{proof-lem:conic-matchings}{\mathrm{PGL}_2}
+  {Projective linear group}{Group}
+  {The projective maps of the line over the field in brackets. A number in brackets stands for the field with that many elements.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{proof-lem:conic-matchings}{\mathrm{PSL}_2}
+  {Projective special linear group}{Group}
+  {The image of the matrices of determinant one in the projective linear group. The number in brackets is the number of elements of the field.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{proof-lem:conic-matchings}{p}
+  {Characteristic}{Odd prime}
+  {The characteristic of the field $k$.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{proof-lem:conic-matchings}{C_3}
+  {Cyclic group}{Group of order $3$}
+  {The normal subgroup in the case of characteristic three.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{thm:lu-h3-grs}{\tau}
+  {Golden root}{Algebraic integer or its residue}
+  {A root of $\tau^2=\tau+1$.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderSymbol{thm:lu-h3-grs}{\mathfrak p}
+  {Prime ideal}{Prime ideal of $\mathbb Z[\tau]$}
+  {The ideal modulo which the six integral points are reduced.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderSymbol{thm:lu-h3-grs}{\mathbb Z}
+  {Integers}{Ring}
+  {$\mathbb Z[\tau]$ is the ring generated by $\tau$.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderSymbol{thm:lu-h3-grs}{k}
+  {Residue field}{Finite field}
+  {The quotient of $\mathbb Z[\tau]$ by the prime ideal.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderUse{proof-thm:lu-h3-grs}{thm:lu-h3-grs}{\tau}
+\ReaderUse{proof-thm:lu-h3-grs}{thm:lu-h3-grs}{\mathbb Z}
+\ReaderSymbol{proof-thm:lu-h3-grs}{\mathrm{PGL}_2}
+  {Projective linear group}{Group}
+  {The projective maps of the line over the field with the number of elements in brackets.}
+  {}
+  {lem:conic-matchings}
+\ReaderSymbol{proof-thm:lu-h3-grs}{X}
+  {Polynomial variable}{Variable}
+  {The variable of the polynomial with root $\tau$.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderSymbol{passage:four-copy-system}{G}
+  {Generator matrix}{Three-by-six matrix}
+  {Its rows form a basis of the code whose copies are contracted.}
+  {}
+  {sec:invariants}
+\ReaderSymbol{proof-thm:q13-lu}{\pi}
+  {Permutation of the parties}{Element of $S_6$}
+  {It reorders the six tensor factors.}
+  {}
+  {thm:q13-lu}
+\ReaderSymbol{proof-thm:q13-lu}{(\pi\boldsymbol\sigma)_i}
+  {Reordered pattern}{Permutation of four copies}
+  {The permutation that the reordered pattern puts at party $i$.}
+  {}
+  {thm:q13-lu}
+\ReaderAlias{proof-thm:q13-lu}{(\pi\boldsymbol\sigma)_i}{\sigma_{\pi^{-1}(i)}}
+\ReaderSymbol{proof-thm:q13-lu}{J_{\boldsymbol\sigma}}
+  {Party-orbit sum}{Function of a state}
+  {The sum of the contraction over all orders of the six parties.}
+  {}
+  {thm:q13-lu}
+\ReaderSymbol{proof-thm:q13-lu}{\Psi}
+  {State}{State of six systems}
+  {The state whose copies are contracted.}
+  {}
+  {thm:q13-lu}
+\ReaderSymbol{proof-thm:q13-lu}{\F_{13}}
+  {Field with thirteen elements}{Field}
+  {The field of the example.}
+  {}
+  {thm:q13-lu}
+
+% --- Appendix E ---
+\ReaderSymbol{sec:transport}{t}
+  {Pencil parameter}{Element of the field, or a variable}
+  {The parameter of the family of six-point codes. In the polynomial entries it is a variable.}
+  {}
+  {sec:pencil}
+\ReaderUse{sec:transport}{sec:pencil}{z}
+\ReaderUse{sec:transport}{sec:pencil}{A}
+\ReaderUse{sec:transport}{sec:pencil}{B}
+\ReaderUse{sec:transport}{sec:pencil}{G}
+\ReaderSymbol{sec:transport}{\eta}
+  {Coordinate assignment}{Element of $S_6$}
+  {It says which coordinate covector is used for each colour.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{S_6}
+  {Symmetric group}{Group of order $720$}
+  {All permutations of the six coordinate labels.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{i}
+  {Colour or row}{Integer}
+  {One of the six edge colours. In the block operator it runs from $0$ to $2$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{k}
+  {Ground field}{Finite field of odd characteristic}
+  {The field over which the pencil and its codes are defined.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{k=0}
+  {Index of a systematic coordinate}{Integer from $0$ to $2$}
+  {The index $k$ numbers the last three coordinates of the chosen order. It is not the field.}
+  {}
+  {eq:transport-systematic}
+\ReaderSymbol{sec:transport}{U}
+  {Reduced copy space}{Three-dimensional space over $k$}
+  {The space of functions on the four copies, modulo the constant functions.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{\rho_i}
+  {Action on the copy space}{Linear map of $U$}
+  {The action of the copy permutation with the number in the subscript.}
+  {}
+  {sec:transport}
+\ReaderAlias{sec:transport}{\rho_i}{\rho_{3+k}}
+\ReaderSymbol{sec:transport}{\sigma_i}
+  {Copy permutation}{Permutation of four copies}
+  {The permutation of the contraction pattern at colour $i$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{g_{\eta(i)}}
+  {Assigned covector}{Linear form on $V$}
+  {The coordinate covector that the assignment gives to a colour.}
+  {}
+  {sec:transport}
+\ReaderAlias{sec:transport}{g_{\eta(i)}}{g_{\eta(3)}, g_{\eta(4)}, g_{\eta(5)}, g_{\eta(3+k)}}
+\ReaderSymbol{sec:transport}{V^*}
+  {Dual message space}{Three-dimensional space over $k$}
+  {The linear forms on the message space $V$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{Q_\eta}
+  {Systematic block}{Three-by-three matrix}
+  {It expresses the first three assigned covectors in terms of the last three. Subscripts after the bracket select an entry.}
+  {}
+  {eq:transport-systematic}
+\ReaderAlias{sec:transport}{Q_\eta}{(Q_\eta)_{ik}}
+\ReaderSymbol{sec:transport}{\widetilde Q_\eta}
+  {Rescaled systematic block}{Three-by-three matrix}
+  {The matrix $2(t-1)Q_\eta$. The subscript $1$ stands for the identity assignment.}
+  {}
+  {sec:transport}
+\ReaderAlias{sec:transport}{\widetilde Q_\eta}{(\widetilde Q_\eta)_{ik}, \widetilde Q_1}
+\ReaderSymbol{sec:transport}{a}
+  {First polynomial entry}{Polynomial in $t$}
+  {The polynomial $-2(t-1)^2$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{b}
+  {Second polynomial entry}{Polynomial in $t$}
+  {The polynomial $-(t^2-t+1)$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{c}
+  {Third polynomial entry}{Polynomial in $t$}
+  {The polynomial $-(t^2-3t+1)$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{d}
+  {Fourth polynomial entry}{Polynomial in $t$}
+  {The polynomial $-2(t-1)$.}
+  {}
+  {sec:transport}
+\ReaderSymbol{sec:transport}{\widetilde T_\eta}
+  {Transport operator}{Square matrix of size nine}
+  {The block operator for the coordinate assignment in the subscript.}
+  {}
+  {eq:transport-operator}
+\ReaderSymbol{sec:transport}{\rank}
+  {Rank}{Nonnegative integer}
+  {The rank over the field $k$.}
+  {}
+  {eq:transport-rank-bridge}
+\ReaderSymbol{sec:transport}{G(t)}
+  {Generator matrix}{Three-by-six matrix over $k$}
+  {Its rows form a basis of the pencil code at the parameter $t$.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{sec:transport}{M_{\pi\boldsymbol\sigma}}
+  {Matching system}{Homogeneous system of $24$ equations in $24$ unknowns}
+  {The matching system of the reordered contraction pattern, before the constant solutions are removed. Its rank is at most $21$.}
+  {}
+  {eq:transport-rank-bridge}
+\ReaderSymbol{sec:transport}{\pi}
+  {Permutation from colours to coordinates}{Element of $S_6$}
+  {It sends each colour to a coordinate. In the rank comparison it is the assignment $\eta$.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{sec:transport}{H_s}
+  {Signed symmetry group}{Subgroup of $S_6$}
+  {$H_s$ acts from the left and $K_s$ from the right on assignments. Two of their double cosets hold the assignments that drop rank on the two signed components.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderAlias{sec:transport}{H_s}{K_s}
+\ReaderSymbol{sec:transport}{H_a}
+  {Axial symmetry group}{Subgroup of $S_6$}
+  {$H_a$ acts from the left and $K_a$ from the right on assignments. One of their double cosets holds the assignments that drop rank on the axial component.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderAlias{sec:transport}{H_a}{K_a}
+\ReaderSymbol{passage:cover}{\boldsymbol\sigma}
+  {Contraction pattern}{Tuple of six permutations}
+  {One permutation of the four copies for each colour.}
+  {}
+  {passage:cover}
+\ReaderSymbol{passage:cover}{V}
+  {Message space}{Three-dimensional space over $k$}
+  {The space of messages of the six-point code.}
+  {}
+  {passage:cover}
+\ReaderSymbol{passage:cover}{g_1}
+  {Coordinate covector}{Linear form on $V$}
+  {It reads one code coordinate from a message. The subscript is the number of the coordinate, from $1$ to $6$.}
+  {}
+  {passage:cover}
+\ReaderAlias{passage:cover}{g_1}{g_6}
+\ReaderSymbol{passage:cover}{L_a}
+  {Left vertex}{Vertex of the cover}
+  {The vertex for ket copy $a$.}
+  {}
+  {passage:cover}
+\ReaderSymbol{passage:cover}{R_b}
+  {Right vertex}{Vertex of the cover}
+  {The vertex for the bra copy in the subscript.}
+  {}
+  {passage:cover}
+\ReaderAlias{passage:cover}{R_b}{R_{\sigma_i(a)}}
+\ReaderSymbol{passage:cover}{a}
+  {Ket copy}{Integer from $0$ to $3$}
+  {The number of a left vertex.}
+  {}
+  {passage:cover}
+\ReaderSymbol{passage:cover}{b}
+  {Bra copy}{Integer from $0$ to $3$}
+  {The number of a right vertex.}
+  {}
+  {passage:cover}
+\ReaderSymbol{passage:cover}{x_a}
+  {Vector at a left vertex}{Vector in $V$}
+  {The message at the vertex $L_a$.}
+  {}
+  {passage:cover}
+\ReaderSymbol{passage:cover}{y_b}
+  {Vector at a right vertex}{Vector in $V$}
+  {The message at the right vertex in the subscript.}
+  {}
+  {passage:cover}
+\ReaderAlias{passage:cover}{y_b}{y_{\sigma_i(a)}}
+\ReaderSymbol{passage:rank-bridge}{g_1}
+  {Coordinate covector}{Column with three entries in $\mathcal O$}
+  {A column of the generator matrix. It reads one code coordinate from a message, and the subscript is the number of the coordinate, from $1$ to $6$.}
+  {}
+  {passage:rank-bridge}
+\ReaderAlias{passage:rank-bridge}{g_1}{g_6}
+\ReaderSymbol{passage:rank-bridge}{U}
+  {Reduced copy space}{Free module of rank three over $\mathcal O$}
+  {The vectors with four entries in $\mathcal O$, modulo the constant vectors. Over the field $k$ it is the space $U$ defined above.}
+  {}
+  {passage:rank-bridge}
+\ReaderUse{passage:rank-bridge}{sec:pencil}{C_t}
+\ReaderSymbol{passage:rank-bridge}{\mathcal O}
+  {Coefficient ring}{Commutative ring}
+  {A ring in which $2$ and the three-by-three minors of the generator matrix are invertible. It is the field, or the ring $R$ of the determinant factorization.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{passage:rank-bridge}{X_k}
+  {Values at the left vertices}{Vector with four entries in $\mathcal O$}
+  {The values of one free coordinate covector on the vectors $x_a$. The subscript runs from $0$ to $2$.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{passage:rank-bridge}{Y_k}
+  {Values at the right vertices}{Vector with four entries in $\mathcal O$}
+  {The values of one free coordinate covector on the vectors $y_b$. The subscript runs from $0$ to $2$.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{passage:rank-bridge}{0\leq k<3}
+  {Index of a free coordinate}{Integer from $0$ to $2$}
+  {Here $k$ numbers the last three assigned coordinates. It is not the field.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{passage:rank-bridge}{P_i}
+  {Permutation matrix}{Linear map of $\mathcal O^4$}
+  {It moves the four entries of a vector by the copy permutation of the colour in the subscript.}
+  {}
+  {passage:rank-bridge}
+\ReaderAlias{passage:rank-bridge}{P_i}{P_{3+k}}
+\ReaderSymbol{passage:rank-bridge}{Y_{\sigma_i(a)}}
+  {Entry of a permuted vector}{Element of $\mathcal O$}
+  {The entry of a vector $Y$ with four entries at the copy $\sigma_i(a)$.}
+  {}
+  {passage:rank-bridge}
+\ReaderSymbol{passage:rank-bridge}{\sigma_{\pi^{-1}(i)}}
+  {Copy permutation of a coordinate}{Permutation of four copies}
+  {The permutation of the contraction pattern at the colour that $\pi$ sends to the coordinate $i$.}
+  {}
+  {passage:rank-bridge}
+\ReaderAlias{passage:rank-bridge}{X_k}{\bigl(g_{\eta(3+k)}(x_a)\bigr)_a}
+\ReaderAlias{passage:rank-bridge}{Y_k}{\bigl(g_{\eta(3+k)}(y_b)\bigr)_b}
+\ReaderAlias{passage:rank-bridge}{Y_{\sigma_i(a)}}{(P_iY)_a}
+\ReaderAlias{passage:rank-bridge}{\sigma_{\pi^{-1}(i)}}{(\pi\boldsymbol\sigma)_i}
+\ReaderSymbol{proof-lem:transport-double-cosets}{H}
+  {Left group}{Subgroup of $S_6$}
+  {The group that acts from the left, $H_s$ or $H_a$.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-lem:transport-double-cosets}{K}
+  {Right group}{Subgroup of $S_6$}
+  {The group that acts from the right, $K_s$ or $K_a$.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-lem:transport-double-cosets}{r}
+  {Representative}{Element of $S_6$}
+  {A member of the double coset whose size is counted.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-lem:transport-double-cosets}{F_-}
+  {First set of assignments}{Subset of $S_6$}
+  {The $192$ assignments whose determinant has the factor $f_-$.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-lem:transport-double-cosets}{F_+}
+  {Second set of assignments}{Subset of $S_6$}
+  {The $192$ assignments whose determinant has the factor $f_+$.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-lem:transport-double-cosets}{F_0}
+  {Third set of assignments}{Subset of $S_6$}
+  {The $96$ assignments whose determinant has the factor $f_0$.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-lem:transport-double-cosets}{\Lambda_0}
+  {Subgroup that fixes the first factor}{Group of order eight}
+  {The part of $\Lambda$ that lies in $H_s$. Its substitutions keep $f_-$ up to units.}
+  {}
+  {lem:transport-double-cosets}
+\ReaderSymbol{proof-cor:transport-characteristics}{k}
+  {Field}{Field of characteristic other than two}
+  {Any such field that contains the parameter $t$. It need not be finite.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{y}
+  {Quotient coordinate}{Element of $k$ or variable}
+  {The value $(t-1)^2/t$. Up to rescaling the coordinates, the code depends on $t$ only through it.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{y_0}
+  {Value of the quotient coordinate}{Element of $k$}
+  {The coordinate $y$ of the regular point under study.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{g_1}
+  {Rescaled coordinate covector}{Vector of linear polynomials in $y$}
+  {A column of the displayed three-by-six matrix. The subscript is the coordinate label.}
+  {}
+  {eq:transport-linear-generator}
+\ReaderAlias{proof-cor:transport-characteristics}{g_1}{g_6}
+\ReaderSymbol{proof-cor:transport-characteristics}{T_\eta}
+  {Transport operator in the quotient coordinate}{Square matrix of size nine over $R$}
+  {The transport operator formed from the rescaled covectors, without the factor $2(t-1)$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{R}
+  {Coefficient ring}{Localized polynomial ring}
+  {Polynomials in $y$ over the integers, with $2$, $y$, $y^2-1$ and $y^2+1$ inverted.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{R^\times}
+  {Units of the coefficient ring}{Multiplicative group}
+  {The invertible elements of $R$. None of them vanishes at a regular point of odd characteristic.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{f_-}
+  {First rank-drop factor}{Polynomial in $y$}
+  {The polynomial $3y^2+8y-3$. It equals $(3B-2A)/t^2$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{f_+}
+  {Second rank-drop factor}{Polynomial in $y$}
+  {The polynomial $3y^2-8y-3$. It equals $(3B+2A)/t^2$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{f_\mp}
+  {Pair of rank-drop factors}{Polynomials in $y$}
+  {The factor $f_-$ belongs to the upper sign and $f_+$ to the lower sign.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{f_0}
+  {Third rank-drop factor}{Polynomial in $y$}
+  {The polynomial $y^4-34y^2+1$. It equals $(B^2-2A^2)/t^4$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{f_\eta}
+  {Rank-drop factor of an assignment}{One of $1,f_-,f_+,f_0$}
+  {The part of the determinant that can vanish at a regular point.}
+  {}
+  {eq:transport-factorization}
+\ReaderSymbol{proof-cor:transport-characteristics}{u_\eta}
+  {Unit factor of an assignment}{Unit of $R$}
+  {The part of the determinant that vanishes at no regular point.}
+  {}
+  {eq:transport-factorization}
+\ReaderSymbol{proof-cor:transport-characteristics}{k[y]_{(y-y_0)}}
+  {Local ring at a point}{Principal ideal domain}
+  {Rational functions in $y$ over $k$ whose denominator is nonzero at $y_0$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{e_1}
+  {Coordinate vector}{Column of the displayed matrix}
+  {One of the last three columns, numbered by the subscript.}
+  {}
+  {cor:transport-characteristics}
+\ReaderAlias{proof-cor:transport-characteristics}{e_1}{e_2, e_3}
+\ReaderSymbol{proof-cor:transport-characteristics}{\Lambda}
+  {Group of coordinate permutations}{Subgroup of $S_6$ of order $16$}
+  {It is generated by the four permutations in the table and acts on assignments from the left.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{\lambda}
+  {Coordinate permutation}{Element of $\Lambda$}
+  {A permutation of the coordinate labels.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{\alpha}
+  {Relabelling of the copies}{Permutation of four copies}
+  {It relates the inverse contraction pattern to the pattern with its colours permuted.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{\kappa}
+  {Colour permutation}{Permutation of the six colours}
+  {It is an exchange of two colours that comes from a relabelling of the cover.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{\mathrm K}
+  {Group of colour permutations}{Group of order four}
+  {It is generated by the two exchanges $\kappa$ and acts on assignments from the right.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{|\Lambda\eta\mathrm K|}
+  {Size of a double coset}{Integer}
+  {The number of assignments that the two groups join to $\eta$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderUse{lem:transport-double-cosets}{sec:pencil}{\mathcal U}
+\ReaderUse{proof-lem:transport-double-cosets}{sec:pencil}{\mathcal U}
+\ReaderUse{proof-thm:transport-divisor}{sec:pencil}{\mathcal U}
+\ReaderUse{cor:transport-characteristics}{sec:pencil}{\mathcal U}
+\ReaderUse{proof-cor:transport-characteristics}{sec:pencil}{\mathcal U}
+\ReaderSymbol{proof-cor:transport-characteristics}{\mathbb Z}
+  {Integers}{Ring}
+  {The ring of whole numbers.}
+  {}
+  {cor:transport-characteristics}
+\ReaderSymbol{proof-cor:transport-characteristics}{dz}
+  {Differential in a derivative}{Part of a derivative}
+  {The letter $d$ marks the derivative of $z$ in $y$ or of $y$ in $t$. It is not the polynomial $-2(t-1)$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderAlias{proof-cor:transport-characteristics}{dz}{dy, dt}
+\ReaderUse{proof-cor:transport-characteristics}{passage:cover}{L_a}
+\ReaderUse{proof-cor:transport-characteristics}{passage:cover}{R_b}
+\ReaderSymbol{proof-cor:transport-characteristics}{\sigma_{\kappa(i)}}
+  {Copy permutation of the exchanged colour}{Permutation of four copies}
+  {The permutation of the contraction pattern at the colour $\kappa(i)$.}
+  {}
+  {cor:transport-characteristics}
+\ReaderUse{proof-lem:transport-double-cosets}{proof-cor:transport-characteristics}{y}
+\ReaderUse{proof-lem:transport-double-cosets}{proof-cor:transport-characteristics}{f_-}
+\ReaderUse{proof-lem:transport-double-cosets}{proof-cor:transport-characteristics}{f_+}
+\ReaderUse{proof-lem:transport-double-cosets}{proof-cor:transport-characteristics}{f_0}
+\ReaderUse{proof-lem:transport-double-cosets}{proof-cor:transport-characteristics}{\Lambda}
+\ReaderUse{proof-lem:transport-double-cosets}{proof-cor:transport-characteristics}{\mathrm K}
+\ReaderUse{proof-cor:transport-characteristics}{passage:rank-bridge}{\mathcal O}
+
+% --- Appendix F ---
+\ReaderSymbol{sec:party-extensions}{\Gamma}
+  {Fixed-coordinate symmetry group}{Group}
+  {The projective product unitaries that preserve the state, with every coordinate in place.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{\widetilde\Gamma}
+  {Extended symmetry group}{Group}
+  {The symmetries of the state when coordinates may also be permuted.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{\Pi}
+  {Realized permutations}{Permutation group}
+  {The coordinate permutations that occur in a symmetry of the state.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{\pi}
+  {Coordinate permutation}{Permutation of the coordinates}
+  {A realized permutation, except that in $(\pi;g_1,\ldots,g_6)$ it is any permutation of the six coordinates.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{\rho}
+  {Second permutation}{Element of $\Pi$}
+  {A realized permutation.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{\upsilon}
+  {Third permutation}{Element of $\Pi$}
+  {A realized permutation.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{s}
+  {Section}{Map from $\Pi$ to the extended group}
+  {It chooses one symmetry for each realized permutation, and the identity for the identity.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{s'}
+  {Second section}{Map from $\Pi$ to the extended group}
+  {Another choice of symmetries, equal to $b(\pi)s(\pi)$.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{f_s}
+  {Factor set}{Map from $\Pi\times\Pi$ to $\Gamma$}
+  {It measures how far the section in the subscript is from respecting products.}
+  {}
+  {sec:party-extensions}
+\ReaderAlias{sec:party-extensions}{f_s}{f_{s'}}
+\ReaderSymbol{sec:party-extensions}{\alpha_\pi}
+  {Conjugation by a lift}{Automorphism of $\Gamma$}
+  {Conjugation by the chosen symmetry $s(\pi)$.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{b}
+  {Change of section}{Map from $\Pi$ to $\Gamma$}
+  {It compares two sections and sends the identity to the identity.}
+  {}
+  {sec:party-extensions}
+\ReaderSymbol{sec:party-extensions}{H_3}
+  {Icosahedral type}{Name of a reflection group}
+  {It names the six-point configuration that comes from the icosahedron.}
+  {}
+  {thm:lu-h3-grs}
+\ReaderSymbol{thm:h3-party-extension}{k}
+  {Ground field}{Odd prime field}
+  {A prime field of odd characteristic that contains a root of $\tau^2=\tau+1$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{thm:h3-party-extension}{\tau}
+  {Golden root}{Element of $k$}
+  {A root of $\tau^2=\tau+1$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{thm:h3-party-extension}{S_5}
+  {Symmetric group}{Group of order $120$}
+  {All permutations of five objects, here acting on six coordinates.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{thm:h3-party-extension}{T}
+  {Split torus}{Subgroup of $\mathrm{SL}_2(k)$}
+  {The diagonal matrices of determinant one, placed at all coordinates.}
+  {}
+  {thm:h3-party-extension}
+\ReaderUse{proof-thm:h3-party-extension}{thm:h3-party-extension}{k}
+\ReaderUse{proof-thm:h3-party-extension}{thm:h3-party-extension}{S_5}
+\ReaderUse{proof-thm:h3-party-extension}{thm:h3-party-extension}{T}
+\ReaderSymbol{proof-thm:h3-party-extension}{\tau}
+  {Golden root}{Element of $k$ or of $\mathbb Z[\tau]$}
+  {A root of $\tau^2=\tau+1$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{\bar\tau}
+  {Conjugate root}{Element of $k$ or of $\mathbb Z[\tau]$}
+  {The other root $1-\tau$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{J}
+  {First exchange block}{Matrix in $\mathrm{SL}_2(k)$}
+  {The displayed antidiagonal matrix with entries $1$ and $-1$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{K}
+  {Second exchange block}{Matrix in $\mathrm{SL}_2(k)$}
+  {The displayed antidiagonal matrix with entries $1-\tau$ and $\tau$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{L}
+  {Third exchange block}{Matrix in $\mathrm{SL}_2(k)$}
+  {The displayed antidiagonal matrix with entries $\tau-2$ and $\tau+1$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{I}
+  {Identity block}{Identity matrix of size two}
+  {The block that leaves the Pauli labels of a coordinate unchanged.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{\mathrm{SL}_2}
+  {Special linear group}{Group}
+  {The two-by-two matrices of determinant one over the field in brackets.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{\widehat x}
+  {First lift}{Permutation with six blocks}
+  {The symmetry of the label space that lies over $x$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{\widehat y}
+  {Second lift}{Permutation with six blocks}
+  {The symmetry of the label space that lies over $y$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{\widehat u}
+  {Lifted words}{Permutation with six blocks}
+  {The products of $\widehat x$ and $\widehat y$ that lie over $u$ and $v$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderAlias{proof-thm:h3-party-extension}{\widehat u}{\widehat v}
+\ReaderSymbol{proof-thm:h3-party-extension}{x}
+  {First permutation}{Permutation of six coordinates}
+  {The coordinate permutation of $\widehat x$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{y}
+  {Second permutation}{Permutation of six coordinates}
+  {The coordinate permutation of $\widehat y$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{u}
+  {Element of order five}{Permutation of six coordinates}
+  {The product $xyxy^{-1}$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{v}
+  {Element of order four}{Permutation of six coordinates}
+  {The product $y^{-1}xy^2$.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{C_5}
+  {Cyclic group}{Group}
+  {The cyclic group whose order is the subscript.}
+  {}
+  {thm:h3-party-extension}
+\ReaderAlias{proof-thm:h3-party-extension}{C_5}{C_4}
+\ReaderSymbol{proof-thm:h3-party-extension}{\mathbb Z}
+  {Integers}{Ring}
+  {$\mathbb Z[\tau]$ is the ring over which the blocks are defined.}
+  {}
+  {thm:h3-party-extension}
+\ReaderSymbol{proof-thm:h3-party-extension}{c}
+  {Codeword}{Word of the code}
+  {The X-part of a label of the code state.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-thm:h3-party-extension}{h}
+  {Dual word}{Word of the dual code}
+  {The Z-part of a label of the code state.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{proof-thm:h3-party-extension}{g_i}
+  {Block at one coordinate}{Matrix in $\mathrm{SL}_2(k)$}
+  {The matrix that acts on the label at coordinate $i$ before the permutation moves it.}
+  {}
+  {thm:h3-party-extension}
+\ReaderAlias{proof-thm:h3-party-extension}{g_i}{g_1, g_6}
+\ReaderSymbol{proof-thm:h3-party-extension}{i}
+  {Coordinate}{Integer from $1$ to $6$}
+  {The number of a coordinate.}
+  {}
+  {thm:h3-party-extension}
+
+% --- Appendix G ---
+\ReaderUse{sec:verification}{sec:pencil}{z}
+\ReaderSymbol{sec:verification}{S_5}
+  {Symmetric group}{Group of order $120$}
+  {The group of coordinate permutations in the icosahedral family.}
+  {}
+  {thm:h3-party-extension}

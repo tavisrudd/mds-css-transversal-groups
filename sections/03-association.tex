@@ -1,5 +1,5 @@
 \section{Association and fixed-party CSS equivalence}
-\label{sec:association}
+\label{sec:association}\ReaderCites{RuddEllipticHodge2026,DolgachevOrtland1988,HowardMillsonSnowdenVakil2012,GalganoHolweck2024,BallDixon2021}
 
 A marked configuration of \(2m\) points in \(\PP^{m-1}\) is represented by
 an \(m\)-by-\(2m\) matrix of full rank, modulo row operations and independent
@@ -34,7 +34,7 @@ Thus the projective coefficient vector of that determinant is precisely
 connection motivates the tensor independently of its quantum interpretation.
 
 \begin{theorem}[Association classifies marked CSS states]
-\label{thm:association-css}
+\label{thm:association-css}\uses{sec:association,subsec:additive-labels,eq:equal-phase-css-state}
 Let \(m\geq2\), \(q=p^e\), and let \(C,D\leq\F_q^{2m}\) be linear
 \([2m,m,m+1]_q\) MDS codes.  The following are equivalent:
 \begin{enumerate}
@@ -49,7 +49,7 @@ Thus for prime \(q\), equality of the projective tensors is the exact
 fixed-party LU test.  For prime powers, their Frobenius orbits are the exact
 test.  The statement concerns equal-phase linear CSS states; it neither
 allows party permutations nor classifies arbitrary phase-decorated supports.
-\end{theorem}
+\end{theorem}\ReaderCites{Loewy1986,ChatterjeeGhoshGurjarRaj2024}
 
 We use Loewy's no-cut principal-minor theorem
 \cite[Theorem~1]{Loewy1986}: over any field, if an irreducible
@@ -157,7 +157,7 @@ has full support and gives diagonal equivalence
 (Proposition~\ref{prop:diagonal-multiplier-line}).  Taking duals where
 necessary yields item 3.
 
-Conversely, coordinate multiplication and common Frobenius are local
+\ReaderScope{passage:fourier}{Local Fourier transforms}Conversely, coordinate multiplication and common Frobenius are local
 permutation Cliffords. Choose a nontrivial additive character \(\chi\) of
 \(\F_q\), and let the local Fourier matrix have entries
 \(F_{y,x}=q^{-1/2}\chi(xy)\). For any \(m\)-dimensional linear subspace
@@ -172,10 +172,10 @@ For \(y\in C^\perp\), the sum is \(q^m\). Otherwise the nonzero
 \(\F_q\), so the pullback of \(\chi\) is nontrivial and the sum is zero.
 The equality is exact, with phase one, and uses no MDS hypothesis. A coordinate
 scaling completes the dual case, proving item 3 implies item 1. The reverse implication uses the conductor and rigidity
-arguments above.
+arguments above.\ReaderScopeEnd\uses{thm:lu-lc-rigidity,prop:additive-conductor,prop:diagonal-multiplier-line,eq:block-preservation,sec:dictionary}
 \end{proof}
 
-\begin{remark}[Six-party calculation]\label{rem:association-example}
+\begin{remark}[Six-party calculation]\label{rem:association-example}\uses{thm:association-css}
 Over \(\F_7\), take \(C=\operatorname{row}[I_3\mid A]\), where
 \[
  A=\begin{pmatrix}2&5&4\\3&2&5\\6&3&2\end{pmatrix},

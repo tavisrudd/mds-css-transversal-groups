@@ -1,0 +1,629 @@
+{
+ "conventions": {
+  "double_root": "t = -1, where t -> z is ramified",
+  "elements": "base-p digits are polynomial coefficients, constant term first",
+  "matrix": "24 equations, 21 unknowns, v_0 = 0"
+ },
+ "fields": {
+  "11": {
+   "modulus": null,
+   "points": {
+    "10": {
+     "double_root": true,
+     "ranks": {
+      "20": 192,
+      "21": 528
+     },
+     "z": 9
+    },
+    "2": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "3": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "4": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "6": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "7": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "8": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    }
+   },
+   "scope": "all regular t"
+  },
+  "13": {
+   "modulus": null,
+   "points": {
+    "11": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 4
+    },
+    "12": {
+     "double_root": true,
+     "ranks": {
+      "20": 192,
+      "21": 528
+     },
+     "z": 12
+    },
+    "2": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 4
+    },
+    "3": {
+     "double_root": false,
+     "ranks": {
+      "20": 192,
+      "21": 528
+     },
+     "z": 12
+    },
+    "5": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 4
+    },
+    "6": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 4
+    },
+    "7": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 4
+    },
+    "8": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 4
+    },
+    "9": {
+     "double_root": false,
+     "ranks": {
+      "20": 192,
+      "21": 528
+     },
+     "z": 12
+    }
+   },
+   "scope": "all regular t"
+  },
+  "25": {
+   "modulus": [
+    3,
+    0
+   ],
+   "points": {
+    "10": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 13
+    },
+    "11": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 13
+    },
+    "14": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 3
+    },
+    "15": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 18
+    },
+    "16": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 18
+    },
+    "19": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 3
+    },
+    "20": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 13
+    },
+    "21": {
+     "double_root": false,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    },
+    "22": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 18
+    },
+    "23": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 3
+    },
+    "24": {
+     "double_root": false,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    },
+    "5": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 18
+    },
+    "6": {
+     "double_root": false,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    },
+    "7": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 13
+    },
+    "8": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 3
+    },
+    "9": {
+     "double_root": false,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    }
+   },
+   "scope": "all regular t"
+  },
+  "27": {
+   "modulus": [
+    1,
+    2,
+    0
+   ],
+   "points": {
+    "10": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 7
+    },
+    "11": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 7
+    },
+    "12": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 8
+    },
+    "13": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 8
+    },
+    "14": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 8
+    },
+    "15": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 6
+    },
+    "16": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 6
+    },
+    "17": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 6
+    },
+    "18": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 8
+    },
+    "19": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 11
+    },
+    "20": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 6
+    },
+    "21": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 15
+    },
+    "22": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 8
+    },
+    "23": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 7
+    },
+    "24": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 12
+    },
+    "25": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 7
+    },
+    "26": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 6
+    },
+    "3": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 11
+    },
+    "4": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 15
+    },
+    "5": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 12
+    },
+    "6": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 7
+    },
+    "7": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 8
+    },
+    "8": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 6
+    },
+    "9": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 7
+    }
+   },
+   "scope": "all regular t"
+  },
+  "3": {
+   "modulus": null,
+   "points": {},
+   "scope": "all regular t"
+  },
+  "41": {
+   "modulus": null,
+   "points": {
+    "10": {
+     "double_root": false,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    },
+    "17": {
+     "double_root": false,
+     "ranks": {
+      "20": 192,
+      "21": 528
+     },
+     "z": 5
+    },
+    "29": {
+     "double_root": false,
+     "ranks": {
+      "20": 192,
+      "21": 528
+     },
+     "z": 5
+    },
+    "37": {
+     "double_root": false,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    },
+    "40": {
+     "double_root": true,
+     "ranks": {
+      "20": 96,
+      "21": 624
+     },
+     "z": 2
+    }
+   },
+   "scope": "regular t with (z-2)(9z-4)=0"
+  },
+  "49": {
+   "modulus": [
+    1,
+    0
+   ],
+   "points": {
+    "16": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "2": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "37": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "4": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "42": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "6": {
+     "double_root": true,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "7": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    }
+   },
+   "scope": "regular t with (z-2)(9z-4)=0"
+  },
+  "5": {
+   "modulus": null,
+   "points": {},
+   "scope": "all regular t"
+  },
+  "7": {
+   "modulus": null,
+   "points": {
+    "2": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "4": {
+     "double_root": false,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    },
+    "6": {
+     "double_root": true,
+     "ranks": {
+      "20": 288,
+      "21": 432
+     },
+     "z": 2
+    }
+   },
+   "scope": "all regular t"
+  },
+  "9": {
+   "modulus": [
+    1,
+    0
+   ],
+   "points": {
+    "4": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "5": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "7": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    },
+    "8": {
+     "double_root": false,
+     "ranks": {
+      "21": 720
+     },
+     "z": 1
+    }
+   },
+   "scope": "all regular t"
+  }
+ },
+ "schema": "transport-rank-replay-v1"
+}

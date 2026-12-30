@@ -1,0 +1,357 @@
+{
+ "conventions": {
+  "assignments": "eta as the word eta(1)...eta(6); colour i uses the covector g_eta(i)",
+  "degree_bound": 27,
+  "drop_factors": "f- = 3y^2+8y-3 = (3B-2A)/t^2, f+ = 3y^2-8y-3 = (3B+2A)/t^2, f0 = y^4-34y^2+1 = (B^2-2A^2)/t^4",
+  "evaluation_points": [
+   -20,
+   20,
+   36
+  ],
+  "factorizations": "sign * 2^two * product of the named factors to the given powers",
+  "letters": "1: no drop factor, m: f-, p: f+, z: f0"
+ },
+ "drop_factor_histogram": {
+  "1": 240,
+  "f+": 192,
+  "f-": 192,
+  "f0": 96
+ },
+ "drop_factor_word_lexicographic": "mpp1m1pmm1p11m1ppm1p1mmp11mppmpmzpzm1m11zp1p11zm11pmmpmpzmzp1p11zm1m11zpmppm11p1zm11m1zp11mpzmzppmmp11m1zp11p1zm11pmzpzmpmm1p1mpp1m11p1mmp1m1ppm11pmmpmpzmzp1p11zm1m11zp11mppmpmzpzm1m11zp1p11zmpmmp11m1zp11p1zm11pmzpzmmppm11p1zm11m1zp11mpzmzpmpzmzp11pmmp111pmz111mpzpmzpzm11mppm111mpz111pmzpmm1p1mpp1m11p1mmp1m1ppmzpm111zmp111pmmp11pzmzpmzmp111zpm111mppm11mzpzmppmzpzm11mppm111mpz111pmzmpzmzp11pmmp111pmz111mpzmpp1m1pmm1p11m1ppm1p1mmpzmp111zpm111mppm11mzpzmpzpm111zmp111pmmp11pzmzpmpzmzpm11pz1m11mz1p11mppmmzpzmp11mz1p11pz1m11pmmpmz11p1pz11m1mzpzmpmppm11pz11m1mz11p1pzmzpmpmmp11mpp1m1pmm1p11m1ppm1p1mmpmzpzmp11mz1p11pz1m11pmmppzmzpm11pz1m11mz1p11mppmpz11m1mz11p1pzmzpmpmmp11mz11p1pz11m1mzpzmpmppm11pmm1p1mpp1m11p1mmp1m1ppm",
+ "left_group_order": 16,
+ "orbits": [
+  {
+   "det_T": {
+    "f-": 1,
+    "sign": 1,
+    "two": 2,
+    "y": 1,
+    "y+1": 1,
+    "y-1": 1
+   },
+   "drop_factors": {
+    "f+": 32,
+    "f-": 32
+   },
+   "representative": "156234",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "f-": 1,
+    "sign": -1,
+    "two": 2,
+    "y": 1,
+    "y+1": 1,
+    "y-1": 1
+   },
+   "drop_factors": {
+    "f+": 32,
+    "f-": 32
+   },
+   "representative": "156342",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "f-": 1,
+    "sign": -1,
+    "two": 2,
+    "y": 1,
+    "y+1": 1,
+    "y-1": 1
+   },
+   "drop_factors": {
+    "f+": 32,
+    "f-": 32
+   },
+   "representative": "561234",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "f-": 1,
+    "sign": -1,
+    "two": 4,
+    "y": 2
+   },
+   "drop_factors": {
+    "f+": 32,
+    "f-": 32
+   },
+   "representative": "516324",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "f-": 1,
+    "sign": 1,
+    "two": 4,
+    "y": 2
+   },
+   "drop_factors": {
+    "f+": 32,
+    "f-": 32
+   },
+   "representative": "516432",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "f-": 1,
+    "sign": 1,
+    "two": 4,
+    "y": 2
+   },
+   "drop_factors": {
+    "f+": 32,
+    "f-": 32
+   },
+   "representative": "561423",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "f0": 1,
+    "sign": -1,
+    "two": 2,
+    "y": 1
+   },
+   "drop_factors": {
+    "f0": 32
+   },
+   "representative": "156324",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "f0": 1,
+    "sign": -1,
+    "two": 8,
+    "y": 1
+   },
+   "drop_factors": {
+    "f0": 32
+   },
+   "representative": "312546",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "f0": 1,
+    "sign": 1,
+    "two": 8,
+    "y": 1,
+    "y-1": -6
+   },
+   "drop_factors": {
+    "f0": 32
+   },
+   "representative": "315642",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "sign": -1,
+    "two": 10,
+    "y": 2,
+    "y+1": 1,
+    "y-1": 1
+   },
+   "drop_factors": {
+    "1": 64
+   },
+   "representative": "123564",
+   "size": 64
+  },
+  {
+   "det_T": {
+    "sign": -1,
+    "two": 4,
+    "y": 2,
+    "y+1": 1,
+    "y-1": 1
+   },
+   "drop_factors": {
+    "1": 32
+   },
+   "representative": "561342",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "sign": 1,
+    "two": 12,
+    "y": 3
+   },
+   "drop_factors": {
+    "1": 32
+   },
+   "representative": "132456",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "sign": 1,
+    "two": 6,
+    "y": 3
+   },
+   "drop_factors": {
+    "1": 32
+   },
+   "representative": "516234",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "sign": 1,
+    "y": -3
+   },
+   "drop_factors": {
+    "1": 32
+   },
+   "representative": "354612",
+   "size": 32
+  },
+  {
+   "det_T": {
+    "sign": 1,
+    "two": 10,
+    "y": 1,
+    "y-1": -6,
+    "y^2+1": 2
+   },
+   "drop_factors": {
+    "1": 16
+   },
+   "representative": "135426",
+   "size": 16
+  },
+  {
+   "det_T": {
+    "sign": -1,
+    "two": 10,
+    "y": 1,
+    "y-1": -6,
+    "y^2+1": 2
+   },
+   "drop_factors": {
+    "1": 16
+   },
+   "representative": "315246",
+   "size": 16
+  },
+  {
+   "det_T": {
+    "sign": 1,
+    "two": 10,
+    "y": 1,
+    "y-1": -6,
+    "y^2+1": 2
+   },
+   "drop_factors": {
+    "1": 16
+   },
+   "representative": "351642",
+   "size": 16
+  }
+ ],
+ "pivot_minors": {
+  "123": {
+   "sign": -1,
+   "two": 2,
+   "y": 1
+  },
+  "124": {
+   "sign": 1,
+   "two": 2,
+   "y": 1
+  },
+  "125": {
+   "sign": -1,
+   "two": 2,
+   "y": 1
+  },
+  "126": {
+   "sign": -1,
+   "two": 2,
+   "y": 1
+  },
+  "134": {
+   "sign": 1,
+   "two": 1
+  },
+  "135": {
+   "sign": -1,
+   "two": 0,
+   "y+1": 1
+  },
+  "136": {
+   "sign": 1,
+   "two": 0,
+   "y-1": 1
+  },
+  "145": {
+   "sign": 1,
+   "two": 0,
+   "y-1": 1
+  },
+  "146": {
+   "sign": -1,
+   "two": 0,
+   "y+1": 1
+  },
+  "156": {
+   "sign": 1,
+   "two": 1,
+   "y": 1
+  },
+  "234": {
+   "sign": -1,
+   "two": 1
+  },
+  "235": {
+   "sign": -1,
+   "two": 0,
+   "y-1": 1
+  },
+  "236": {
+   "sign": 1,
+   "two": 0,
+   "y+1": 1
+  },
+  "245": {
+   "sign": 1,
+   "two": 0,
+   "y+1": 1
+  },
+  "246": {
+   "sign": -1,
+   "two": 0,
+   "y-1": 1
+  },
+  "256": {
+   "sign": 1,
+   "two": 1,
+   "y": 1
+  },
+  "345": {
+   "sign": 1,
+   "two": 0
+  },
+  "346": {
+   "sign": -1,
+   "two": 0
+  },
+  "356": {
+   "sign": 1,
+   "two": 0
+  },
+  "456": {
+   "sign": 1,
+   "two": 0
+  }
+ },
+ "right_group_order": 4,
+ "schema": "transport-determinant-factorization-v1"
+}

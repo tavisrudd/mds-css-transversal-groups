@@ -19,7 +19,7 @@ The three pairs in \(\mathcal P\) are visible in the displayed columns of
 \(H_t\).  They reduce the apparent \(450\)-case calculation to ten orbit
 representatives.
 
-\begin{lemma}[Holonomy orbit formula]\label{lem:holonomy-orbit-formula}
+\begin{lemma}[Holonomy orbit formula]\label{lem:holonomy-orbit-formula}\uses{sec:pencil,eq:regular-pencil-locus,eq:minimum-support-holonomy}
 On the regular pencil locus, the minimum-support holonomy multiset is
 \begin{equation}\label{eq:holonomy-invariant-multiset}
  \{4^{[90]},\ (-1/z)^{[144]},\ ((2z+1)^2/z^2)^{[24]},\
@@ -65,7 +65,7 @@ For the final two representatives, their sum is
 Reversing the two four-supports replaces the holonomy by its inverse and
 does not change \(r(M)=\Tr(M)^2/\det M\).  Each unoriented orbit is therefore
 counted twice in the ordered \(15\cdot6\cdot5=450\) multiset.  The orbit sizes
-give \(90,144,24,96,96\), proving \eqref{eq:holonomy-invariant-multiset}.
+give \(90,144,24,96,96\), proving \eqref{eq:holonomy-invariant-multiset}.\uses{eq:minimum-support-holonomy,sec:holonomy-certificate}
 \end{proof}
 
 The paper-local certificate independently replays the ten representative
@@ -90,9 +90,9 @@ multiplicity is \(144\), \(168\), \(240\), or \(264\).  No other bin has one
 of these multiplicities.  Thus the multiset canonically recovers \(-1/z\),
 including every modular collision.
 
-\subsection{A marginal-moment separator}
+\subsection{A marginal-moment separator}\label{subsec:marginal-moments}\ReaderFocus{thm:lu-h3-grs}
 
-For a four-party set \(T\), let \(\rho_T\) be the reduced state and embed
+\ReaderScope{passage:marginal-moments}{Marginal moments}For a four-party set \(T\), let \(\rho_T\) be the reduced state and embed
 it into all six parties as
 \[
  A_T=\rho_T\otimes I_{T^c}.
@@ -131,13 +131,13 @@ matching.  Hence
 \begin{equation}\label{eq:marginal-moment-count}
 \#\{q^{-4}\text{ moments}\}=60+b(\mathcal A,\mathcal A^*),
 \end{equation}
-where \(b\) counts perfect matchings concurrent in both configurations.
+where \(b\) counts perfect matchings concurrent in both configurations.\ReaderScopeEnd
 
 \begin{lemma}[Concurrent matchings on a conic]\label{lem:conic-matchings}
 Let \(S\) be six distinct points on a nonsingular conic over a finite
 field \(k\) of odd characteristic other than \(5\).  At most six perfect
 matchings of \(S\) have concurrent joining chords.
-\end{lemma}
+\end{lemma}\ReaderCites{Dickson1901,Faber2023}
 
 \begin{proof}
 Identify the conic with \(\mathbb P^1\).  Projection from a point off the
@@ -176,7 +176,7 @@ characteristic-five subfield possibilities are excluded by the
 hypothesis.  Thus every case is bounded by six.
 \end{proof}
 
-\begin{theorem}[Uniform \(H_3\)/GRS separation]\label{thm:lu-h3-grs}
+\begin{theorem}[Uniform \(H_3\)/GRS separation]\label{thm:lu-h3-grs}\uses{sec:dictionary,eq:equal-phase-css-state}
 Let \(\tau^2=\tau+1\), and let \(\mathfrak p\) be a prime ideal of
 \(\mathbb Z[\tau]\) of odd residue characteristic for which the reduction
 of the integral \(H_3\) (icosahedral) sextuple
@@ -210,7 +210,7 @@ characteristic five no subgroup bound is needed:
 substitution gives \(G(\tau)=0\).  The \(H_3\) reduction is therefore GRS,
 contrary to the theorem's non-GRS hypothesis.
 Equation~\eqref{eq:marginal-moment-rank} is
-LU-invariant, so the gap proves the claim.
+LU-invariant, so the gap proves the claim.\uses{lem:conic-matchings,eq:marginal-moment-rank,eq:marginal-moment-count,sec:pencil,subsec:marginal-moments}
 \end{proof}
 
 The five nonconcurrent \(H_3\) matchings form a one-factorization of \(K_6\),
@@ -225,13 +225,13 @@ choice, so it does not define a separate local-unitary class.
 
 \subsection{The exact dimension-thirteen four-copy witness}
 
-Use the permutation contraction
+\ReaderScope{passage:four-copy-system}{Contraction and matching system}Use the permutation contraction
 \(I_{\boldsymbol\sigma}\) and matching system
 \(M_{\boldsymbol\sigma}(G)\) from
-\eqref{eq:permutation-contraction}.
+\eqref{eq:permutation-contraction}.\ReaderScopeEnd
 
 \begin{theorem}[Exact four-copy separator at \(q=13\)]
-\label{thm:q13-lu}
+\label{thm:q13-lu}\uses{sec:pencil,eq:regular-pencil-locus}
 The two regular \(q=13\) pencil classes with \(z=4\) and \(z=12\) are
 not local-unitary equivalent, even after an arbitrary tensor-factor permutation.
 \end{theorem}
@@ -252,9 +252,10 @@ over all tensor-factor permutations:
    =\sum_{\pi\in S_6}I_{\pi\boldsymbol\sigma}(\Psi).
 \]
 In \(\F_{13}\), one has \(4/9=12\), while \(4\) lies on neither component
-of the transport divisor.  Theorem~\ref{thm:transport-divisor} therefore
-gives rank \(21\) for all \(720\) terms at \(z=4\), and ranks \(20\) and
-\(21\) with multiplicities \(192\) and \(528\) at \(z=12\).
+of the transport divisor.  Corollary~\ref{cor:transport-characteristics},
+which holds at every regular parameter, therefore gives rank \(21\) for all
+\(720\) terms at \(z=4\), and ranks \(20\) and \(21\) with multiplicities
+\(192\) and \(528\) at \(z=12\).
 Therefore
 \begin{equation}\label{eq:q13-values}
  J_{\boldsymbol\sigma}(z=4)=720\cdot13^{-9},\qquad
@@ -263,7 +264,7 @@ Therefore
 This proves arbitrary-LU inequivalence directly.  The complete two- and
 three-copy contraction sets do not separate this pair;
 \eqref{eq:q13-values} makes no
-claim that four copies are globally minimal.
+claim that four copies are globally minimal.\uses{eq:permutation-contraction,cor:transport-characteristics}
 \end{proof}
 
 Over \(\mathbb Q(t)\), every fixed four-copy matching matrix has generically

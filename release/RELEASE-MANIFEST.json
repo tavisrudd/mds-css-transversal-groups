@@ -14,9 +14,9 @@
         "sha256": "f95873cbec94d7d6d626b2b72985747216937c8ab84a1fc5d7da8792405a8b03"
       },
       {
-        "bytes": 1511,
+        "bytes": 1514,
         "path": "figures/03-symmetry-groups.tex",
-        "sha256": "f5d4bed4dbbcf93c97a395c96c215ec01025eac031ca2afd1ae6aa93ce186270"
+        "sha256": "6d979eb5be9a20ba3f7777e7f8d7873723708588077466f89c14f80ce6b02d56"
       },
       {
         "bytes": 2074,
@@ -29,19 +29,19 @@
         "sha256": "49f98d78f6f6f0cdfb8c76f388398efa07f00419f29bdd6940d904ff2cb85a85"
       },
       {
-        "bytes": 5589,
+        "bytes": 5567,
         "path": "main.tex",
-        "sha256": "3eeda1a0bde141f3618bd7bb9ca1426f49a4756139ec4fdbc586093c3deb29a5"
+        "sha256": "e94949fa6f48a56ebb61216bb6de078e08fc0d3a4d07f55617477fea33fa74cd"
       },
       {
-        "bytes": 320748,
+        "bytes": 338806,
         "path": "mds-css-transversal-groups.pdf",
-        "sha256": "b6b4a6bf4f0d39daf0926d8da72f0f32a3ed738db2b0d42e8ed6d062f02540d5"
+        "sha256": "16a0a05dfbff8fcad5b77eb13546506fe1fe0b9c627e9d778d935ea30029141d"
       },
       {
-        "bytes": 25429,
+        "bytes": 25257,
         "path": "refs.bib",
-        "sha256": "860b54ad11f4be3ab30e151ae866e87f9fc62eb89627c1efdb01d233aaa0ba49"
+        "sha256": "c9557779ede6420cab9be6ec7baa71307f9b18563130bb6d44ab85d2b6288209"
       },
       {
         "bytes": 7646,
@@ -49,82 +49,82 @@
         "sha256": "de5c0d284eb673d72d003b894eee13306d294415c9e236203bef7cb9fc8eb76a"
       },
       {
-        "bytes": 14332,
+        "bytes": 15267,
         "path": "sections/01-introduction.tex",
-        "sha256": "6bc451d6f8d620aad440b4d0a75df602948f8631a94915d0fd0e7bfe22d28f02"
+        "sha256": "ac8d455f977dffa249e25814ba664c0d5ce70a758a461dfc47c23c3a3b99c4de"
       },
       {
-        "bytes": 7535,
+        "bytes": 7890,
         "path": "sections/02-geometry-ame-dictionary.tex",
-        "sha256": "134e64980c72dc9101cc00798d3d8148d1475dcffe4881de51405e3f2af679f9"
+        "sha256": "a82ada0dc28c250fa0e7e153a3200314fb73a273cf4b9e07f5d4f85163642aca"
       },
       {
-        "bytes": 11135,
+        "bytes": 11588,
         "path": "sections/03-association.tex",
-        "sha256": "ac502ea05ba657e9128cb2601155c2fdf6be56fef44b849647c1c4581947cfeb"
+        "sha256": "27944afd44ee6454414ad6f38cde6c8de54265bfdcbd750213ee2fe26c6f5bf3"
       },
       {
-        "bytes": 30574,
+        "bytes": 32377,
         "path": "sections/03-diagonal-isoduality.tex",
-        "sha256": "fb044d93b9996fed1ebb2e2fbbd6b31975e201395feea7788f01af74b74bfd3b"
+        "sha256": "af39a721f0f18b51da64c85460548c04ea2ce6824dca044696ef37ee357d3484"
       },
       {
-        "bytes": 6412,
+        "bytes": 7386,
         "path": "sections/04-pencil-classification.tex",
-        "sha256": "d98b2d075750a71a627e747b907f042fe3b5c87cb7d59ae2229c92d97bbe8533"
+        "sha256": "e8a2207b9a2cde7de28079789eb81e3482faa151ac446cb926ae8caf577ecf68"
       },
       {
-        "bytes": 5371,
+        "bytes": 5585,
         "path": "sections/05-logical-clifford-phase.tex",
-        "sha256": "b04dc852fc2a0d858142f3f9c9d08a8ecaca513d8e20f0348c0058311a95b22a"
+        "sha256": "1f6148fcdac9a5e67b43353e67726e6a93b62b7a40715ac6630a80fc69ae874e"
       },
       {
-        "bytes": 4322,
+        "bytes": 4520,
         "path": "sections/06-lu-invariants.tex",
-        "sha256": "6f1b295cf81e9623c989f2cebdb3eb8a777ee0f2ea4c710748dfa5165a6dd678"
+        "sha256": "f7e3c3e6d0ff2a76f7925d1c33c8df37f3838fbeae799f23847feebc78017373"
       },
       {
-        "bytes": 2224,
+        "bytes": 2298,
         "path": "sections/07-conclusion.tex",
-        "sha256": "a8cc274d6d628d32287175561e6f36e2e6796bfbde008d42008b0127d4d4e6a0"
+        "sha256": "de9e54380303da8e5aa0bec7502a11e7667be29c42598cfaa6a664a1a63a248b"
       },
       {
-        "bytes": 8014,
+        "bytes": 20702,
         "path": "sections/07-transport-sheaf.tex",
-        "sha256": "937218c855ae5dd511e7f1f398b80b25494e12a4faa334b6149e0f5521c993b1"
+        "sha256": "19d878d3b8296614b9686ec24d077fc710ffc4b2d5ff289b98fb62e4f14dec67"
       },
       {
-        "bytes": 6509,
+        "bytes": 6869,
         "path": "sections/08-verification-boundary.tex",
-        "sha256": "09d0659e73ca9836f089688d2130a24dd6990dc7a5c71de0f01ee5c103c3c3e7"
+        "sha256": "4cb7c031ec6d5d1a6e432e279ef5cca4b8508724500b2b1ac08263fc85848162"
       },
       {
-        "bytes": 5757,
+        "bytes": 6090,
         "path": "sections/09-party-extensions.tex",
-        "sha256": "16f8faa639ea13909815571332eb22e98f7b2ac282236676554d97dab31f436a"
+        "sha256": "9c46ec0c919841a52afc79a3f01a2e66dd1e942916d0839d5f27950496fa6bf6"
       },
       {
-        "bytes": 12845,
+        "bytes": 13534,
         "path": "sections/10-scalar-certificates.tex",
-        "sha256": "e3a22d25cb651b59794ccec391f11a9d86a5818890af0703647193fc2839fbfc"
+        "sha256": "18ffef00fc795b1ec25c566cb33e5c0ea13ea591da001ac38444fd1c74501b08"
       },
       {
-        "bytes": 4842,
+        "bytes": 5078,
         "path": "sections/11-lift-refinements.tex",
-        "sha256": "c3f8520f7da7b509e0241e67cf7a4f71b6671b3df28c40e5e026bd48a3a59e5f"
+        "sha256": "df7fc56233a9563155b215f525f2d56c19378bef8c653132d86197e3fe389dee"
       },
       {
-        "bytes": 5933,
+        "bytes": 6263,
         "path": "sections/12-six-point-syndrome-example.tex",
-        "sha256": "94e73d404623d5f590b760673cd29c7898d8449db0d1b6111f6e99c7d657ffc1"
+        "sha256": "d6adf73683b47e51fb7157ca089aecf860eaa3232967340308e463d58269ef42"
       },
       {
-        "bytes": 13762,
+        "bytes": 14810,
         "path": "sections/13-pencil-calculations.tex",
-        "sha256": "bcf603247b8d41aeb43442879cd75760917c77dcdfac0b30c7773e695b4a4120"
+        "sha256": "974430837f7bf2706148aee6bf1c14389ddf56fe590643e262c81513210c6da3"
       }
     ],
-    "tree_sha256": "531b6dab8023f3902954588d83a25f2e0fa3e340c5be266f045d0d77ee103d9c"
+    "tree_sha256": "0def83279fbf5119620a01ddb666846b95fa324f962e7629feba4d8ed38477c9"
   },
   "formal_companion": {
     "artifacts": [

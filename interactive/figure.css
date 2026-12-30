@@ -1,0 +1,14 @@
+.mds svg { max-width:560px; margin:.5em auto }
+.mds svg text { dominant-baseline:central }
+.mds svg .start { text-anchor:start }
+.mds svg .number { text-anchor:middle }
+.mds .frame { fill:none; stroke:var(--rule); stroke-width:1 }
+.mds .curve { fill:none; stroke:var(--blue); stroke-width:1.3 }
+.mds .point { fill:var(--ink); stroke:var(--ink); stroke-width:1 }
+.mds .point.on { fill:var(--blue); stroke:var(--blue) }
+.mds .point.off { fill:var(--rust); stroke:var(--rust) }
+.mds .value { min-width:1.6em; text-align:right }
+.mds .range { text-align:center }
+.mds .wide { overflow-x:auto }
+.mds tbody tr:last-child td { border-bottom:0 }
+.mds .input td { color:var(--rust) }
